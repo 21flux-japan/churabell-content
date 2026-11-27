@@ -1,7 +1,7 @@
 {
   "schema": "nuchi-ping-content",
   "version": 13,
-  "updated": "2026-11-27T23:59:00+09:00",
+  "updated": "2026-11-28T08:26:21+09:00",
   "example_data": false,
   "notes": "EXAMPLE DATA shipped with ChuraBell (formerly Nuchi Ping) v0.8. Replace with your own. Events are illustrative; place hours/fees need verification. RESTAURANTS (v0.18.0): all listed restaurants are REAL, from official chain store locators / official shop pages and OCVB okinawastory.jp gourmet pages (docs/restaurants_research.md). Fictional restaurant examples removed. example_data remains true because bundled events (and a few other example items) are still illustrative. Featured (PR) flags are examples. Kukuru Kids Play Dome is a FICTIONAL place. BEACHES (v0.10.0, schema 9): all 80 beaches are REAL, from official sources (OCVB VISIT OKINAWA JAPAN beach information and okinawastory.jp, municipalities, tourism associations, operators) checked 2026-10-22 (docs/beaches_research.md). The `beach` box (toilets, lifeguard, showers, jellyfish net, swimming season) only holds facts an official source states: a missing key means not confirmed, not \"no\". Korean beach texts are own translations (review deferred). Coordinates from OCVB, checked against OpenStreetMap beach/coastline data. MEDICAL (v0.9.2): medical facilities, phone_lines and kids_rotation are REAL, checked against official sources on 2026-10-21 (docs/medical_research.md); re-check at least every 3 months. Korean (_ko) medical texts are own translations and NEED NATIVE REVIEW. Coordinates geocoded from the official addresses (GSI). Holidays: Cabinet Office list 2026–2027. Korean/German (_ko/_de) texts on a few items are a demo (own translations). All structured `parking` boxes (lots, fees, spaces, stops, walk times, shuttles, closures) are ILLUSTRATIVE EXAMPLES. Check with the organiser/venue before publishing. Kadena Fall Fest dates (Nov 7–8) and Sunset Beach Fest are EXAMPLES. Entry & ID (`entry`) on Kadena Fall Fest and Flightline Fair is EXAMPLE data modelled on public notices for Kadena America Fest and the MCAS Futenma Flight Line Fair (see entry.sources): both events are fictional examples; re-check the organiser's notice before publishing. ISLANDS (v0.9.4, schema 8): island clinics and the islands list are REAL, from official pages checked 2026-10-21 (docs/islands_medical_research.md); clinic English names are our translations; clinic addresses/coordinates left out (district-level only).",
   "notices": [
@@ -2704,6 +2704,406 @@
           "weekends",
           "holidays",
           "events"
+        ]
+      }
+    },
+    {
+      "id": "mccs-winter-wonderland-2026",
+      "title_en": "MCCS Christmas Winter Wonderland Family Fun Night",
+      "title_ja": "MCCS クリスマス・ウィンターワンダーランド（ファミリーファンナイト）",
+      "title_ko": "MCCS 크리스마스 윈터 원더랜드 패밀리 펀 나이트",
+      "title_de": "MCCS Christmas Winter Wonderland Family Fun Night",
+      "category": "base_event",
+      "area": "Chatan",
+      "venue_en": "Ocean Breeze (Building 5906), Camp Foster",
+      "venue_ja": "オーシャンブリーズ（5906号棟）、キャンプ・フォスター",
+      "venue_ko": "오션 브리즈(5906동), 캠프 포스터",
+      "venue_de": "Ocean Breeze (Gebäude 5906), Camp Foster",
+      "lat": 26.30321,
+      "lng": 127.76867,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "time": "17:00–20:00",
+      "price_en": "Adults & teens $12.95 · ages 5–11 $6.95 · under 5 free",
+      "price_ja": "大人・ティーン $12.95 · 5〜11歳 $6.95 · 5歳未満無料",
+      "price_ko": "성인·청소년 $12.95 · 5–11세 $6.95 · 5세 미만 무료",
+      "price_de": "Erwachsene & Teens $12.95 · 5–11 Jahre $6.95 · unter 5 frei",
+      "price_yen": null,
+      "tags": [
+        "base_event",
+        "id_required",
+        "family_friendly"
+      ],
+      "desc_en": "Holiday Express Train, Christmas activities and a photo opportunity with Santa at Ocean Breeze, Camp Foster. Official prices: adults and teens $12.95, ages 5-11 $6.95, under 5 free. This is an on-base event. Entry rules for this event are not yet confirmed by MCCS. Check the official page before going.",
+      "desc_ja": "キャンプ・フォスターのオーシャンブリーズで、ホリデー・エクスプレス・トレイン、クリスマス向けの活動、サンタとの撮影。公式料金：大人・ティーン 12.95ドル、5〜11歳 6.95ドル、5歳未満無料。基地内の行事です。この行事の入場ルールは、MCCSからまだ確認されていません。行く前に公式ページを確認してください。",
+      "desc_ko": "캠프 포스터 오션 브리즈에서 홀리데이 익스프레스 트레인, 크리스마스 활동, 산타 사진. 공식 요금: 성인·청소년 12.95달러, 5–11세 6.95달러, 5세 미만 무료. 기지 안 행사입니다. 이 행사의 입장 규칙은 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하세요.",
+      "desc_de": "Holiday Express Train, Weihnachtsaktivitäten und ein Foto mit Santa im Ocean Breeze, Camp Foster. Offizielle Preise: Erwachsene und Teens $12.95, 5-11 Jahre $6.95, unter 5 frei. Veranstaltung auf dem Stützpunkt. Die Einlassregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen.",
+      "access_en": "Ocean Breeze, Building 5906, Camp Foster (Chatan). The official page does not name a gate. Entry rules for this event are not yet confirmed by MCCS. Check the official page before going, and bring photo ID.",
+      "access_ja": "キャンプ・フォスター（北谷）オーシャンブリーズ 5906号棟。公式ページにゲートの指定はありません。この行事の入場ルールは、MCCSからまだ確認されていません。行く前に公式ページを確認し、顔写真付き身分証を持参してください。",
+      "access_ko": "캠프 포스터(차탄) 오션 브리즈 5906동. 공식 페이지에 게이트가 명시되어 있지 않습니다. 이 행사의 입장 규칙은 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하고 사진 신분증을 지참하세요.",
+      "access_de": "Ocean Breeze, Gebäude 5906, Camp Foster (Chatan). Die offizielle Seite nennt kein Tor. Die Einlassregeln sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen und einen Lichtbildausweis mitbringen.",
+      "parking_en": "Parking not listed on the official MCCS page · follow gate and MCCS guidance",
+      "parking_ja": "公式MCCSページに駐車場案内なし・ゲートとMCCSの案内に従って",
+      "parking_ko": "공식 MCCS 페이지에 주차 안내 없음 · 게이트와 MCCS 안내에 따르세요",
+      "parking_de": "Parken steht nicht auf der offiziellen MCCS-Seite · Anweisungen am Tor und von MCCS folgen",
+      "source": "MCCS Okinawa official (okinawa.usmc-mccs.org)",
+      "url": "https://www.okinawa.usmc-mccs.org/activity/fc7fc4bc-3bb5-4807-9535-7bacb501273c",
+      "image": null,
+      "parking": {
+        "type": "limited",
+        "headline_en": "Parking not listed on the official page",
+        "headline_ja": "公式ページに駐車場の案内なし",
+        "headline_ko": "공식 페이지에 주차 안내 없음",
+        "headline_de": "Parken steht nicht auf der offiziellen Seite",
+        "detail_en": "The official MCCS page does not list parking for this event. Follow gate and MCCS guidance on the day. Ocean Breeze is Building 5906 on Camp Foster.",
+        "detail_ja": "公式のMCCSページに、この行事の駐車場案内はありません。当日はゲートとMCCSの案内に従ってください。会場はキャンプ・フォスター内のオーシャンブリーズ（5906号棟）です。",
+        "detail_ko": "공식 MCCS 페이지에 이 행사의 주차 안내가 없습니다. 당일에는 게이트와 MCCS 안내에 따르세요. 행사장은 캠프 포스터 안 오션 브리즈(5906동)입니다.",
+        "detail_de": "Die offizielle MCCS-Seite nennt keine Parkplätze für diese Veranstaltung. Am Tag den Anweisungen am Tor und von MCCS folgen. Der Veranstaltungsort ist Ocean Breeze (Gebäude 5906) auf Camp Foster.",
+        "tip_en": "Camp Foster is a US military installation. Bring photo ID and check the official page before going.",
+        "tip_ja": "キャンプ・フォスターは米軍施設です。顔写真付き身分証を持参し、行く前に公式ページを確認してください。",
+        "tip_ko": "캠프 포스터는 미군 시설입니다. 사진 신분증을 지참하고, 가기 전에 공식 페이지를 확인하세요.",
+        "tip_de": "Camp Foster ist eine US-Militäranlage. Lichtbildausweis mitbringen und vor dem Besuch die offizielle Seite prüfen."
+      },
+      "entry": {
+        "id_required": true,
+        "types": {
+          "japanese": {
+            "accepted": [
+              {
+                "name_en": "Driver’s licence",
+                "name_ja": "運転免許証",
+                "name_ko": "운전면허증",
+                "name_de": "Führerschein"
+              },
+              {
+                "name_en": "My Number card (with photo)",
+                "name_ja": "マイナンバーカード（顔写真付き）",
+                "name_ko": "마이넘버 카드(사진 있음)",
+                "name_de": "My-Number-Karte (mit Foto)"
+              },
+              {
+                "name_en": "Passport",
+                "name_ja": "パスポート",
+                "name_ko": "여권",
+                "name_de": "Reisepass"
+              }
+            ],
+            "not_accepted": [
+              {
+                "en": "Health insurance card",
+                "ja": "健康保険証",
+                "ko": "건강보험증",
+                "de": "Krankenversicherungskarte"
+              },
+              {
+                "en": "ID without a photo",
+                "ja": "顔写真のない証明書",
+                "ko": "사진 없는 신분증",
+                "de": "Ausweis ohne Foto"
+              },
+              {
+                "en": "Photo or copy of an ID (also on a phone)",
+                "ja": "身分証のコピー・スマホの写真",
+                "ko": "신분증 사본·휴대폰 사진",
+                "de": "Foto oder Kopie eines Ausweises (auch auf dem Handy)"
+              }
+            ],
+            "note_en": "Entry rules for this event are not yet confirmed by MCCS. Check the official page before going.",
+            "note_ja": "この行事の入場ルールは、MCCSからまだ確認されていません。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 입장 규칙은 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Die Einlassregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen."
+          },
+          "resident": {
+            "accepted": [
+              {
+                "name_en": "Residence card",
+                "name_ja": "在留カード",
+                "name_ko": "재류카드",
+                "name_de": "Aufenthaltskarte (Zairyu-Karte)"
+              },
+              {
+                "name_en": "Passport",
+                "name_ja": "パスポート",
+                "name_ko": "여권",
+                "name_de": "Reisepass",
+                "note_en": "With your latest landing permission.",
+                "note_ja": "最新の上陸許可があるもの。",
+                "note_ko": "최신 상륙 허가가 있는 것.",
+                "note_de": "Mit der letzten Landeerlaubnis."
+              }
+            ],
+            "not_accepted": [
+              {
+                "en": "Health insurance card or ID without a photo",
+                "ja": "健康保険証・顔写真のない証明書",
+                "ko": "건강보험증·사진 없는 신분증",
+                "de": "Krankenversicherungskarte oder Ausweis ohne Foto"
+              },
+              {
+                "en": "Photo or copy of an ID (also on a phone)",
+                "ja": "身分証のコピー・スマホの写真",
+                "ko": "신분증 사본·휴대폰 사진",
+                "de": "Foto oder Kopie eines Ausweises (auch auf dem Handy)"
+              }
+            ],
+            "note_en": "Entry rules for this event are not yet confirmed by MCCS. Check the official page before going.",
+            "note_ja": "この行事の入場ルールは、MCCSからまだ確認されていません。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 입장 규칙은 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Die Einlassregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen."
+          },
+          "tourist": {
+            "accepted": [
+              {
+                "name_en": "Passport",
+                "name_ja": "パスポート",
+                "name_ko": "여권",
+                "name_de": "Reisepass",
+                "note_en": "The original, with the landing permission sticker or stamp from arrival.",
+                "note_ja": "原本。入国時の上陸許可シール・スタンプがあるもの。",
+                "note_ko": "원본. 입국 시 상륙 허가 스티커·도장이 있는 것.",
+                "note_de": "Das Original, mit dem Landeerlaubnis-Aufkleber oder -Stempel von der Einreise."
+              }
+            ],
+            "not_accepted": [
+              {
+                "en": "Photo or copy of your passport",
+                "ja": "パスポートの写真・コピー",
+                "ko": "여권 사진·사본",
+                "de": "Foto oder Kopie des Reisepasses"
+              },
+              {
+                "en": "Health insurance card",
+                "ja": "健康保険証",
+                "ko": "건강보험증",
+                "de": "Krankenversicherungskarte"
+              },
+              {
+                "en": "Expired ID",
+                "ja": "期限切れの身分証",
+                "ko": "유효기간이 지난 신분증",
+                "de": "Abgelaufener Ausweis"
+              }
+            ],
+            "note_en": "Entry rules for this event are not yet confirmed by MCCS. Check the official page before going.",
+            "note_ja": "この行事の入場ルールは、MCCSからまだ確認されていません。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 입장 규칙은 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Die Einlassregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen."
+          },
+          "us_id": {
+            "accepted": [
+              {
+                "name_en": "DoD ID card",
+                "name_ja": "米国防総省IDカード",
+                "name_ko": "미 국방부 ID 카드",
+                "name_de": "DoD-Ausweis",
+                "note_en": "SOFA status holders and family members.",
+                "note_ja": "SOFA該当者とその家族。",
+                "note_ko": "SOFA 신분 소지자와 가족.",
+                "note_de": "SOFA-Angehörige und ihre Familien."
+              }
+            ],
+            "note_en": "Entry rules for this event are not yet confirmed by MCCS. Check the official page before going.",
+            "note_ja": "この行事の入場ルールは、MCCSからまだ確認されていません。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 입장 규칙은 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Die Einlassregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen."
+          }
+        },
+        "last_checked": "2026-11-28",
+        "source_url": "https://www.okinawa.usmc-mccs.org/activity/fc7fc4bc-3bb5-4807-9535-7bacb501273c",
+        "sources": [
+          "https://www.okinawa.usmc-mccs.org/activity/fc7fc4bc-3bb5-4807-9535-7bacb501273c"
+        ]
+      }
+    },
+    {
+      "id": "mccs-mlk-basketball-2027",
+      "title_en": "MCCS MLK Pacific-Wide Basketball Tournament",
+      "title_ja": "MCCS MLK パシフィックワイド・バスケットボール大会",
+      "title_ko": "MCCS MLK 퍼시픽 와이드 농구 대회",
+      "title_de": "MCCS MLK Pacific-Wide Basketball Tournament",
+      "category": "base_event",
+      "area": "Chatan",
+      "venue_en": "Foster Fieldhouse (Building 5900), Camp Foster",
+      "venue_ja": "フォスター・フィールドハウス（5900号棟）、キャンプ・フォスター",
+      "venue_ko": "포스터 필드하우스(5900동), 캠프 포스터",
+      "venue_de": "Foster Fieldhouse (Gebäude 5900), Camp Foster",
+      "lat": 26.30085,
+      "lng": 127.76771,
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-18",
+      "time": "14–15 Jan 18:00 start · 16–18 Jan 09:00 start",
+      "price_en": "$450 per team (Eventbrite registration)",
+      "price_ja": "1チーム $450（Eventbriteで登録）",
+      "price_ko": "팀당 $450 (Eventbrite 등록)",
+      "price_de": "$450 pro Team (Anmeldung über Eventbrite)",
+      "price_yen": null,
+      "tags": [
+        "base_event",
+        "id_required"
+      ],
+      "desc_en": "Men's and women's tournament at Foster Fieldhouse, Camp Foster, in honor of Rev. Dr. Martin Luther King Jr. Official: open to American and Japanese citizens aged 16 and older, island-wide. $450 per team via Eventbrite (non-SOFA deadline 30 Dec 2026, 23:30; SOFA deadline 10 Jan 2027, 23:30). 14-15 Jan starts 18:00; 16-18 Jan starts 09:00. Coaches meeting: 13 Jan, 18:00, Southern Breeze Room, Ocean Breeze. Roster limit: 15 players and one coach. Gate and ID procedures for this event are not yet confirmed by MCCS. Check the official page before going.",
+      "desc_ja": "キャンプ・フォスターのフォスター・フィールドハウスで行う、キング牧師を記念した男女の大会。公式：16歳以上のアメリカ市民および日本国籍者が対象（県内全域）。1チーム450ドル、Eventbriteで登録（非SOFAは2026年12月30日23:30まで、SOFAは2027年1月10日23:30まで）。1月14・15日は18:00開始、1月16〜18日は09:00開始。コーチ会議は1月13日18:00、オーシャンブリーズのサザンブリーズ室。登録は選手15人とコーチ1人まで。ゲートと身分証の手続きは、MCCSからまだ確認されていません。行く前に公式ページを確認してください。",
+      "desc_ko": "캠프 포스터 필드하우스에서 열리는, 마틴 루서 킹 목사를 기리는 남녀 대회. 공식: 16세 이상 미국 시민과 일본 국적자(현 전역). 팀당 450달러, Eventbrite 등록(비SOFA는 2026년 12월 30일 23:30까지, SOFA는 2027년 1월 10일 23:30까지). 1월 14–15일은 18:00 시작, 1월 16–18일은 09:00 시작. 코치 회의는 1월 13일 18:00, 오션 브리즈 서던 브리즈 룸. 로스터는 선수 15명과 코치 1명까지. 게이트와 신분증 절차는 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하세요.",
+      "desc_de": "Turnier für Männer- und Frauenteams im Foster Fieldhouse, Camp Foster, zu Ehren von Rev. Dr. Martin Luther King Jr. Offiziell: offen für US-amerikanische und japanische Staatsangehörige ab 16 Jahren, inselweit. $450 pro Team über Eventbrite (Frist nicht-SOFA: 30. Dez. 2026, 23:30; SOFA: 10. Jan. 2027, 23:30). 14.-15. Jan. Beginn 18:00, 16.-18. Jan. Beginn 09:00. Trainermeeting: 13. Jan., 18:00, Southern Breeze Room, Ocean Breeze. Kader: höchstens 15 Spieler und eine Trainerin oder ein Trainer. Tor- und Ausweisregeln sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen.",
+      "access_en": "Foster Fieldhouse, Building 5900, Camp Foster (Chatan). The official page does not name a gate. Official eligibility is American and Japanese citizens aged 16 and older. Gate and ID procedures are not yet confirmed by MCCS. Check the official page before going, and bring photo ID.",
+      "access_ja": "キャンプ・フォスター（北谷）フォスター・フィールドハウス 5900号棟。公式ページにゲートの指定はありません。公式の参加条件は、16歳以上のアメリカ市民および日本国籍者です。ゲートと身分証の手続きは、MCCSからまだ確認されていません。行く前に公式ページを確認し、顔写真付き身分証を持参してください。",
+      "access_ko": "캠프 포스터(차탄) 포스터 필드하우스 5900동. 공식 페이지에 게이트가 명시되어 있지 않습니다. 공식 참가 조건은 16세 이상 미국 시민과 일본 국적자입니다. 게이트와 신분증 절차는 MCCS에서 아직 확인되지 않았습니다. 가기 전에 공식 페이지를 확인하고 사진 신분증을 지참하세요.",
+      "access_de": "Foster Fieldhouse, Gebäude 5900, Camp Foster (Chatan). Die offizielle Seite nennt kein Tor. Offiziell zugelassen sind US-amerikanische und japanische Staatsangehörige ab 16 Jahren. Tor- und Ausweisregeln sind von MCCS noch nicht bestätigt. Vor dem Besuch die offizielle Seite prüfen und einen Lichtbildausweis mitbringen.",
+      "parking_en": "Parking not listed on the official MCCS page · follow gate and MCCS guidance",
+      "parking_ja": "公式MCCSページに駐車場案内なし・ゲートとMCCSの案内に従って",
+      "parking_ko": "공식 MCCS 페이지에 주차 안내 없음 · 게이트와 MCCS 안내에 따르세요",
+      "parking_de": "Parken steht nicht auf der offiziellen MCCS-Seite · Anweisungen am Tor und von MCCS folgen",
+      "source": "MCCS Okinawa official (okinawa.usmc-mccs.org)",
+      "url": "https://www.okinawa.usmc-mccs.org/activity/a2b9f500-a177-46ff-9179-1d6524a0562c",
+      "image": null,
+      "parking": {
+        "type": "limited",
+        "headline_en": "Parking not listed on the official page",
+        "headline_ja": "公式ページに駐車場の案内なし",
+        "headline_ko": "공식 페이지에 주차 안내 없음",
+        "headline_de": "Parken steht nicht auf der offiziellen Seite",
+        "detail_en": "The official MCCS page does not list parking for this event. Follow gate and MCCS guidance on the day. Foster Fieldhouse is Building 5900 on Camp Foster.",
+        "detail_ja": "公式のMCCSページに、この行事の駐車場案内はありません。当日はゲートとMCCSの案内に従ってください。会場はキャンプ・フォスター内のフォスター・フィールドハウス（5900号棟）です。",
+        "detail_ko": "공식 MCCS 페이지에 이 행사의 주차 안내가 없습니다. 당일에는 게이트와 MCCS 안내에 따르세요. 행사장은 캠프 포스터 안 포스터 필드하우스(5900동)입니다.",
+        "detail_de": "Die offizielle MCCS-Seite nennt keine Parkplätze für diese Veranstaltung. Am Tag den Anweisungen am Tor und von MCCS folgen. Der Veranstaltungsort ist das Foster Fieldhouse (Gebäude 5900) auf Camp Foster.",
+        "tip_en": "Camp Foster is a US military installation. Bring photo ID and check the official page before going.",
+        "tip_ja": "キャンプ・フォスターは米軍施設です。顔写真付き身分証を持参し、行く前に公式ページを確認してください。",
+        "tip_ko": "캠프 포스터는 미군 시설입니다. 사진 신분증을 지참하고, 가기 전에 공식 페이지를 확인하세요.",
+        "tip_de": "Camp Foster ist eine US-Militäranlage. Lichtbildausweis mitbringen und vor dem Besuch die offizielle Seite prüfen."
+      },
+      "entry": {
+        "id_required": true,
+        "restricted_to": [
+          "jp",
+          "us",
+          "dod"
+        ],
+        "types": {
+          "japanese": {
+            "accepted": [
+              {
+                "name_en": "Driver’s licence",
+                "name_ja": "運転免許証",
+                "name_ko": "운전면허증",
+                "name_de": "Führerschein"
+              },
+              {
+                "name_en": "My Number card (with photo)",
+                "name_ja": "マイナンバーカード（顔写真付き）",
+                "name_ko": "마이넘버 카드(사진 있음)",
+                "name_de": "My-Number-Karte (mit Foto)"
+              },
+              {
+                "name_en": "Passport",
+                "name_ja": "パスポート",
+                "name_ko": "여권",
+                "name_de": "Reisepass"
+              }
+            ],
+            "not_accepted": [
+              {
+                "en": "Health insurance card",
+                "ja": "健康保険証",
+                "ko": "건강보험증",
+                "de": "Krankenversicherungskarte"
+              },
+              {
+                "en": "ID without a photo",
+                "ja": "顔写真のない証明書",
+                "ko": "사진 없는 신분증",
+                "de": "Ausweis ohne Foto"
+              },
+              {
+                "en": "Photo or copy of an ID (also on a phone)",
+                "ja": "身分証のコピー・スマホの写真",
+                "ko": "신분증 사본·휴대폰 사진",
+                "de": "Foto oder Kopie eines Ausweises (auch auf dem Handy)"
+              }
+            ],
+            "note_en": "Gate and ID procedures for this event are not yet confirmed by MCCS. Official eligibility is American and Japanese citizens aged 16 and older. Check the official page before going.",
+            "note_ja": "この行事のゲートと身分証の手続きは、MCCSからまだ確認されていません。公式の参加条件は、16歳以上のアメリカ市民および日本国籍者です。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 게이트와 신분증 절차는 MCCS에서 아직 확인되지 않았습니다. 공식 참가 조건은 16세 이상 미국 시민과 일본 국적자입니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Tor- und Ausweisregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Offiziell zugelassen sind US-amerikanische und japanische Staatsangehörige ab 16 Jahren. Vor dem Besuch die offizielle Seite prüfen."
+          },
+          "resident": {
+            "limited": true,
+            "accepted_title_en": "If you are a US citizen",
+            "accepted_title_ja": "米国籍の方の場合",
+            "accepted_title_ko": "미국 국적자인 경우",
+            "accepted_title_de": "Wenn du US-Staatsangehörige(r) bist",
+            "accepted": [
+              {
+                "name_en": "US passport",
+                "name_ja": "米国のパスポート",
+                "name_ko": "미국 여권",
+                "name_de": "US-Reisepass"
+              }
+            ],
+            "not_accepted": [
+              {
+                "en": "Photo or copy of an ID (also on a phone)",
+                "ja": "身分証のコピー・スマホの写真",
+                "ko": "신분증 사본·휴대폰 사진",
+                "de": "Foto oder Kopie eines Ausweises (auch auf dem Handy)"
+              }
+            ],
+            "note_en": "Gate and ID procedures for this event are not yet confirmed by MCCS. Official eligibility is American and Japanese citizens aged 16 and older. Check the official page before going.",
+            "note_ja": "この行事のゲートと身分証の手続きは、MCCSからまだ確認されていません。公式の参加条件は、16歳以上のアメリカ市民および日本国籍者です。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 게이트와 신분증 절차는 MCCS에서 아직 확인되지 않았습니다. 공식 참가 조건은 16세 이상 미국 시민과 일본 국적자입니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Tor- und Ausweisregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Offiziell zugelassen sind US-amerikanische und japanische Staatsangehörige ab 16 Jahren. Vor dem Besuch die offizielle Seite prüfen."
+          },
+          "tourist": {
+            "limited": true,
+            "accepted_title_en": "If you are a US citizen",
+            "accepted_title_ja": "米国籍の方の場合",
+            "accepted_title_ko": "미국 국적자인 경우",
+            "accepted_title_de": "Wenn du US-Staatsangehörige(r) bist",
+            "accepted": [
+              {
+                "name_en": "US passport",
+                "name_ja": "米国のパスポート",
+                "name_ko": "미국 여권",
+                "name_de": "US-Reisepass"
+              }
+            ],
+            "not_accepted": [
+              {
+                "en": "Photo or copy of an ID (also on a phone)",
+                "ja": "身分証のコピー・スマホの写真",
+                "ko": "신분증 사본·휴대폰 사진",
+                "de": "Foto oder Kopie eines Ausweises (auch auf dem Handy)"
+              }
+            ],
+            "note_en": "Gate and ID procedures for this event are not yet confirmed by MCCS. Official eligibility is American and Japanese citizens aged 16 and older. Check the official page before going.",
+            "note_ja": "この行事のゲートと身分証の手続きは、MCCSからまだ確認されていません。公式の参加条件は、16歳以上のアメリカ市民および日本国籍者です。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 게이트와 신분증 절차는 MCCS에서 아직 확인되지 않았습니다. 공식 참가 조건은 16세 이상 미국 시민과 일본 국적자입니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Tor- und Ausweisregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Offiziell zugelassen sind US-amerikanische und japanische Staatsangehörige ab 16 Jahren. Vor dem Besuch die offizielle Seite prüfen."
+          },
+          "us_id": {
+            "accepted": [
+              {
+                "name_en": "DoD ID card",
+                "name_ja": "米国防総省IDカード",
+                "name_ko": "미 국방부 ID 카드",
+                "name_de": "DoD-Ausweis",
+                "note_en": "SOFA status holders and family members.",
+                "note_ja": "SOFA該当者とその家族。",
+                "note_ko": "SOFA 신분 소지자와 가족.",
+                "note_de": "SOFA-Angehörige und ihre Familien."
+              }
+            ],
+            "note_en": "Gate and ID procedures for this event are not yet confirmed by MCCS. Official eligibility is American and Japanese citizens aged 16 and older. Check the official page before going.",
+            "note_ja": "この行事のゲートと身分証の手続きは、MCCSからまだ確認されていません。公式の参加条件は、16歳以上のアメリカ市民および日本国籍者です。行く前に公式ページを確認してください。",
+            "note_ko": "이 행사의 게이트와 신분증 절차는 MCCS에서 아직 확인되지 않았습니다. 공식 참가 조건은 16세 이상 미국 시민과 일본 국적자입니다. 가기 전에 공식 페이지를 확인하세요.",
+            "note_de": "Tor- und Ausweisregeln für diese Veranstaltung sind von MCCS noch nicht bestätigt. Offiziell zugelassen sind US-amerikanische und japanische Staatsangehörige ab 16 Jahren. Vor dem Besuch die offizielle Seite prüfen."
+          }
+        },
+        "pre_registration": true,
+        "last_checked": "2026-11-28",
+        "source_url": "https://www.okinawa.usmc-mccs.org/activity/a2b9f500-a177-46ff-9179-1d6524a0562c",
+        "sources": [
+          "https://www.okinawa.usmc-mccs.org/activity/a2b9f500-a177-46ff-9179-1d6524a0562c",
+          "https://www.eventbrite.com/e/mlk-pacific-wide-basketball-tournament-jan-2027-mccs-adult-sports-registration-1991514590751"
         ]
       }
     }
