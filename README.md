@@ -7,14 +7,14 @@ GitHub Pages publishes from here.
 Edit (and push to `main`):
 - `content.json`: places, restaurants, events, medical info and more.
 - `traffic.json`: official travel-status lines (monorail, ferry, airport, roads). See `TRAFFIC.md`.
-- `evacuation.json`, `shelters_rain.json`: official shelter lists (GSI, Okinawa Prefecture).
+- `evacuation.json`, `shelters_rain.json`, `shelters_stay.json`: official shelter lists (GSI, Okinawa Prefecture).
 
 Published at https://21flux-japan.github.io/churabell-content/ :
 - `content.json` - as is (app + website)
 - `places-index.json` - slim list/filter index, generated (website Places page)
 - `safety.json` - medical, phone lines, holidays, kids rotation, generated (website Medical & Safety page)
 - `traffic.json` - checked and published (website + app)
-- `evacuation.json`, `shelters_rain.json` - checked and published (website Medical & Safety page)
+- `evacuation.json`, `shelters_rain.json`, `shelters_stay.json` - checked and published (website Medical & Safety page)
 
 How publishing works: every push to `main` runs **Validate and publish**
 (`.github/workflows/publish.yml`): `validate.py` checks `content.json`, then

@@ -8,6 +8,7 @@
   traffic.json        official travel-status lines (website + app), checked here
   evacuation.json     GSI tsunami shelters (website Safety page), checked + copied
   shelters_rain.json  GSI/Okinawa Pref rain & flood shelters (website Safety page), checked + copied
+  shelters_stay.json  GSI designated indoor shelters / 指定避難所 (website Safety page), checked + copied
 
 Usage: python3 scripts/build_derived.py OUT_DIR
 Never edit the generated files; edit content.json / traffic.json and push.
@@ -35,6 +36,31 @@ def check_traffic(t) -> None:
       raise SystemExit(f"traffic.json: items[{i}] needs an \"id\"")
 
 
+
+def check_shelter_file(name: str, shelters) -> None:
+  if not isinstance(shelters, dict):
+    raise SystemExit(f"{name}: needs a JSON object")
+  sites = shelters.get("sites")
+  if not isinstance(sites, list) or not sites:
+    raise SystemExit(f"{name}: needs a non-empty \"sites\" list")
+  if "count" in shelters and shelters["count"] != len(sites):
+    raise SystemExit(f"{name}: count {shelters['count']} does not match {len(sites)} sites")
+  for i, s in enumerate(sites):
+    if not isinstance(s, dict):
+      raise SystemExit(f"{name}: sites[{i}] needs to be an object")
+    for k in ("n", "a", "lat", "lng"):
+      if s.get(k) in (None, ""):
+        raise SystemExit(f"{name}: sites[{i}] missing {k}")
+    try:
+      lat, lng = float(s["lat"]), float(s["lng"])
+    except (TypeError, ValueError):
+      raise SystemExit(f"{name}: sites[{i}] lat/lng must be numbers")
+    if not (24.0 <= lat <= 28.0 and 122.0 <= lng <= 132.0):
+      raise SystemExit(f"{name}: sites[{i}] coordinates outside Okinawa range")
+    if name == "shelters_stay.json" and ("capacity" in s or "cap" in s or "収容人数" in s):
+      raise SystemExit(f"{name}: sites[{i}] has a capacity field (official CSV has none)")
+
+
 def main() -> int:
   out = Path(sys.argv[1] if len(sys.argv) > 1 else "site")
   out.mkdir(parents=True, exist_ok=True)
@@ -50,10 +76,9 @@ def main() -> int:
   t = json.loads((ROOT / "traffic.json").read_text())
   check_traffic(t)
   dump(out / "traffic.json", t)
-  for name in ("evacuation.json", "shelters_rain.json"):
+  for name in ("evacuation.json", "shelters_rain.json", "shelters_stay.json"):
     shelters = json.loads((ROOT / name).read_text())
-    if not isinstance(shelters, dict):
-      raise SystemExit(f"{name}: needs a JSON object")
+    check_shelter_file(name, shelters)
     shutil.copyfile(ROOT / name, out / name)
   print(f"built {out}: places={len(idx['places'])} restaurants={len(idx['restaurants'])} "
         f"medical={len(safety.get('medical') or [])} traffic_items={len(t['items'])}")
