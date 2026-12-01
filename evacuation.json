@@ -2,9 +2,9 @@
   "schema": "nuchi-ping-evacuation",
   "source": "GSI 指定緊急避難場所データ",
   "source_url": "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
-  "source_note": "津波 flag only; geospatial.jp CKAN republication of GSI data for Okinawa (47)",
-  "updated": "2026-06-15",
-  "count": 1110,
+  "source_note": "津波 flag only; GSI 指定緊急避難場所 沖縄県 47000_2.csv (prefecture list 2026-11-26; file Last-Modified 2026-11-30 15:55 JST).",
+  "updated": "2026-11-30",
+  "count": 1113,
   "sites": [
     {
       "n": "のびのび公園",
@@ -2272,8 +2272,8 @@
     {
       "n": "宜野座村野球場",
       "a": "宜野座村字宜野座188-1",
-      "lat": 26.48375,
-      "lng": 127.9731,
+      "lat": 26.48395,
+      "lng": 127.97306,
       "n_en": "Ginoza Village Baseball Field",
       "a_en": "Ginoza, Ginoza 188-1",
       "a_ko": "기노자촌, 기노자 188-1"
@@ -10331,6 +10331,33 @@
       "n_en": "Kubura Park",
       "a_en": "Yonaguni, Yonaguni 4022-520",
       "a_ko": "요나구니정, 요나구니 4022-520"
+    },
+    {
+      "n": "沖縄県立農業大学校",
+      "a": "宜野座村字松田2982-24",
+      "lat": 26.51372,
+      "lng": 127.98968,
+      "n_en": "Okinawa Prefectural Agricultural College",
+      "a_en": "Ginoza, Matsuda 2982-24",
+      "a_ko": "기노자촌, 마쓰다 2982-24"
+    },
+    {
+      "n": "琉球ホテル＆リゾート名城ビーチ",
+      "a": "糸満市字名城963",
+      "lat": 26.10033,
+      "lng": 127.65922,
+      "n_en": "Ryukyu Hotel & Resort Nashiro Beach",
+      "a_en": "Itoman, Nashiro 963",
+      "a_ko": "이토만시, 나시로 963"
+    },
+    {
+      "n": "沖縄ヤマト運輸立体駐車場",
+      "a": "糸満市西崎町4-21-3",
+      "lat": 26.14032,
+      "lng": 127.66095,
+      "n_en": "Okinawa Yamato Transport multi-storey car park",
+      "a_en": "Itoman, Nishizakicho 4-21-3",
+      "a_ko": "이토만시, 니시자키초 4-21-3"
     }
   ],
   "i18n_note": "n_en/n_ko/a_en/a_ko are unofficial translations by ChuraBell; n/a (Japanese) are the official GSI names/addresses. Proper-noun readings from Japan Post town kana + confirmed municipality romaji; unconfirmed name readings left blank. v0.19.5: address-aligned readings, loan/brand dict, full-width NFKC, unknown-katakana blank."
