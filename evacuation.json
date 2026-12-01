@@ -261,6 +261,7 @@
       "a": "うるま市石川3491-2",
       "lat": 26.44317,
       "lng": 127.83496,
+      "n_en": "Ishikawa Youth House",
       "a_en": "Uruma, Ishikawa 3491-2",
       "a_ko": "우루마시, 이시카와 3491-2"
     },
@@ -459,6 +460,7 @@
       "a": "うるま市与那城平安座889",
       "lat": 26.34359,
       "lng": 127.95504,
+      "n_en": "Henza Disaster Prevention Road",
       "a_en": "Uruma, Yonashirohenza 889",
       "a_ko": "우루마시, 요나시로헨자 889"
     },
@@ -467,6 +469,7 @@
       "a": "粟国村字西165",
       "lat": 26.58355,
       "lng": 127.22307,
+      "n_en": "Nishi District Rural Settlement Management Facility",
       "a_en": "Aguni, Nishi 165",
       "a_ko": "아구니촌, 니시 165"
     },
@@ -515,6 +518,7 @@
       "a": "伊是名村字諸見4947",
       "lat": 26.9324,
       "lng": 127.94753,
+      "n_en": "Shomi Community Exchange Center",
       "a_en": "Izena, Shomi 4947",
       "a_ko": "이제나촌, 쇼미 4947"
     },
@@ -523,6 +527,7 @@
       "a": "伊是名村字仲田1162-2",
       "lat": 26.93034,
       "lng": 127.94201,
+      "n_en": "Izena Village Izena Kindergarten",
       "a_en": "Izena, Nakada 1162-2",
       "a_ko": "이제나촌, 나카다 1162-2"
     },
@@ -531,6 +536,7 @@
       "a": "伊是名村字仲田1163",
       "lat": 26.92949,
       "lng": 127.94159,
+      "n_en": "Izena Village Izena Elementary School",
       "a_en": "Izena, Nakada 1163",
       "a_ko": "이제나촌, 나카다 1163"
     },
@@ -539,6 +545,7 @@
       "a": "伊是名村字仲田1344",
       "lat": 26.92649,
       "lng": 127.94145,
+      "n_en": "Izena Village Izena Junior High School",
       "a_en": "Izena, Nakada 1344",
       "a_ko": "이제나촌, 나카다 1344"
     },
@@ -567,6 +574,7 @@
       "a": "伊是名村字仲田1687",
       "lat": 26.9249,
       "lng": 127.94078,
+      "n_en": "Izena Village Nursery",
       "a_en": "Izena, Nakada 1687",
       "a_ko": "이제나촌, 나카다 1687"
     },
@@ -613,6 +621,7 @@
       "a": "浦添市安波茶3-34",
       "lat": 26.24356,
       "lng": 127.71926,
+      "n_en": "Oitoshibaru Park",
       "a_en": "Urasoe, Ahacha 3-34",
       "a_ko": "우라소에시, 아하차 3-34"
     },
@@ -649,6 +658,7 @@
       "a": "浦添市伊祖2-13-1",
       "lat": 26.25377,
       "lng": 127.71717,
+      "n_en": "Urashiro Elementary School",
       "a_en": "Urasoe, Iso 2-13-1",
       "a_ko": "우라소에시, 이소 2-13-1"
     },
@@ -677,6 +687,7 @@
       "a": "浦添市伊祖3-11-1",
       "lat": 26.25905,
       "lng": 127.72041,
+      "n_en": "Urasoe Commercial High School",
       "a_en": "Urasoe, Iso 3-11-1",
       "a_ko": "우라소에시, 이소 3-11-1"
     },
@@ -829,6 +840,7 @@
       "a": "浦添市経塚1-17",
       "lat": 26.23998,
       "lng": 127.72203,
+      "n_en": "Yuhigaoka Park",
       "a_en": "Urasoe, Kyozuka 1-17",
       "a_ko": "우라소에시, 쿄즈카 1-17"
     },
@@ -837,6 +849,7 @@
       "a": "浦添市経塚916",
       "lat": 26.23875,
       "lng": 127.72409,
+      "n_en": "Rumashi Matsunoki Park",
       "a_en": "Urasoe, Kyozuka 916",
       "a_ko": "우라소에시, 쿄즈카 916"
     },
@@ -845,6 +858,7 @@
       "a": "浦添市港川1-1-1",
       "lat": 26.26138,
       "lng": 127.71825,
+      "n_en": "Minatogawa Junior High School",
       "a_en": "Urasoe, Minatogawa 1-1-1",
       "a_ko": "우라소에시, 미나토가와 1-1-1"
     },
@@ -853,6 +867,7 @@
       "a": "浦添市港川1-34",
       "lat": 26.26314,
       "lng": 127.71906,
+      "n_en": "Makiminato Green Space (Observation Plaza)",
       "a_en": "Urasoe, Minatogawa 1-34",
       "a_ko": "우라소에시, 미나토가와 1-34"
     },
@@ -861,6 +876,7 @@
       "a": "浦添市字経塚253-9",
       "lat": 26.23762,
       "lng": 127.7199,
+      "n_en": "Kyozuka Araerabaru Park",
       "a_en": "Urasoe, Kyozuka 253-9",
       "a_ko": "우라소에시, 쿄즈카 253-9"
     },
@@ -869,6 +885,7 @@
       "a": "浦添市字港川281-49",
       "lat": 26.26504,
       "lng": 127.71231,
+      "n_en": "Minatogawa Sun Heights Park",
       "a_en": "Urasoe, Minatogawa 281-49",
       "a_ko": "우라소에시, 미나토가와 281-49"
     },
@@ -895,6 +912,7 @@
       "a": "浦添市字前田1317-9",
       "lat": 26.23827,
       "lng": 127.7355,
+      "n_en": "Maeda Uehara Park",
       "a_en": "Urasoe, Maeda 1317-9",
       "a_ko": "우라소에시, 마에다 1317-9"
     },
@@ -999,6 +1017,7 @@
       "a": "浦添市城間4-33",
       "lat": 26.26008,
       "lng": 127.71466,
+      "n_en": "Urashiro Park",
       "a_en": "Urasoe, Gusukuma 4-33",
       "a_ko": "우라소에시, 구스쿠마 4-33"
     },
@@ -1007,6 +1026,7 @@
       "a": "浦添市城間4-37-1",
       "lat": 26.26098,
       "lng": 127.71602,
+      "n_en": "Minatogawa Elementary School",
       "a_en": "Urasoe, Gusukuma 4-37-1",
       "a_ko": "우라소에시, 구스쿠마 4-37-1"
     },
@@ -1033,6 +1053,7 @@
       "a": "浦添市勢理客1-22",
       "lat": 26.2416,
       "lng": 127.69538,
+      "n_en": "Jitchaku Small Park",
       "a_en": "Urasoe, Jitchaku 1-22",
       "a_ko": "우라소에시, 이차쿠 1-22"
     },
@@ -1151,6 +1172,7 @@
       "a": "浦添市前田1-46",
       "lat": 26.23854,
       "lng": 127.73723,
+      "n_en": "Maeda East Uehara Park",
       "a_en": "Urasoe, Maeda 1-46",
       "a_ko": "우라소에시, 마에다 1-46"
     },
@@ -1205,6 +1227,7 @@
       "a": "浦添市大平2-5",
       "lat": 26.24614,
       "lng": 127.71044,
+      "n_en": "Ohira Small Park",
       "a_en": "Urasoe, Ohira 2-5",
       "a_ko": "우라소에시, 오히라 2-5"
     },
@@ -1223,6 +1246,7 @@
       "a": "浦添市沢岻1-7",
       "lat": 26.23472,
       "lng": 127.71763,
+      "n_en": "Takushi Maehara Park",
       "a_en": "Urasoe, Takushi 1-7",
       "a_ko": "우라소에시, 타쿠시 1-7"
     },
@@ -1231,6 +1255,7 @@
       "a": "浦添市沢岻2-13",
       "lat": 26.23438,
       "lng": 127.7113,
+      "n_en": "Takushi Hangawabaru East Park",
       "a_en": "Urasoe, Takushi 2-13",
       "a_ko": "우라소에시, 타쿠시 2-13"
     },
@@ -1249,6 +1274,7 @@
       "a": "浦添市沢岻2-5",
       "lat": 26.23398,
       "lng": 127.71396,
+      "n_en": "Takushi Maehara West Park",
       "a_en": "Urasoe, Takushi 2-5",
       "a_ko": "우라소에시, 타쿠시 2-5"
     },
@@ -1307,6 +1333,7 @@
       "a": "浦添市仲間2-54",
       "lat": 26.25244,
       "lng": 127.72767,
+      "n_en": "Urasoe Cemetery Park",
       "a_en": "Urasoe, Nakama 2-54",
       "a_ko": "우라소에시, 나카마 2-54"
     },
@@ -1367,6 +1394,7 @@
       "a": "浦添市当山2-37",
       "lat": 26.25232,
       "lng": 127.73248,
+      "n_en": "Toyama Small Park",
       "a_en": "Urasoe, Toyama 2-37",
       "a_ko": "우라소에시, 토야마 2-37"
     },
@@ -1423,6 +1451,7 @@
       "a": "浦添市内間4-18",
       "lat": 26.2409,
       "lng": 127.7051,
+      "n_en": "Uchima Kushibaru Park",
       "a_en": "Urasoe, Uchima 4-18",
       "a_ko": "우라소에시, 우치마 4-18"
     },
@@ -1441,6 +1470,7 @@
       "a": "浦添市内間4-8",
       "lat": 26.23988,
       "lng": 127.7029,
+      "n_en": "Uchima Kushibaru Nakayoshi Park",
       "a_en": "Urasoe, Uchima 4-8",
       "a_ko": "우라소에시, 우치마 4-8"
     },
@@ -1459,6 +1489,7 @@
       "a": "浦添市牧港1-63-1",
       "lat": 26.26359,
       "lng": 127.71972,
+      "n_en": "Makiminato Green Space (Fureai Plaza)",
       "a_en": "Urasoe, Makiminato 1-63-1",
       "a_ko": "우라소에시, 마키미나토 1-63-1"
     },
@@ -1467,6 +1498,7 @@
       "a": "浦添市牧港2-14-1",
       "lat": 26.2593,
       "lng": 127.72452,
+      "n_en": "Makiminato Elementary School",
       "a_en": "Urasoe, Makiminato 2-14-1",
       "a_ko": "우라소에시, 마키미나토 2-14-1"
     },
@@ -1541,6 +1573,7 @@
       "a": "沖縄市越来3-17-1",
       "lat": 26.34898,
       "lng": 127.80795,
+      "n_en": "Mirai Technical High School (sports ground)",
       "a_en": "Okinawa City, Goeku 3-17-1",
       "a_ko": "오키나와시, 고에쿠 3-17-1"
     },
@@ -1569,6 +1602,7 @@
       "a": "沖縄市久保田2-21-1",
       "lat": 26.32489,
       "lng": 127.79821,
+      "n_en": "Shimabukuro Elementary School (sports ground)",
       "a_en": "Okinawa City, Kubota 2-21-1",
       "a_ko": "오키나와시, 쿠보타 2-21-1"
     },
@@ -1587,6 +1621,7 @@
       "a": "沖縄市胡屋2-3-1",
       "lat": 26.33337,
       "lng": 127.80032,
+      "n_en": "Moromi Elementary School (sports ground)",
       "a_en": "Okinawa City, Goya 2-3-1",
       "a_ko": "오키나와시, 고야 2-3-1"
     },
@@ -1675,6 +1710,7 @@
       "a": "沖縄市上地3-4-1",
       "lat": 26.33311,
       "lng": 127.79321,
+      "n_en": "Nakanomachi Elementary School (sports ground)",
       "a_en": "Okinawa City, Uechi 3-4-1",
       "a_ko": "오키나와시, 우에치 3-4-1"
     },
@@ -1713,6 +1749,7 @@
       "a": "沖縄市登川1515",
       "lat": 26.37669,
       "lng": 127.82108,
+      "n_en": "Kitami Elementary School (sports ground)",
       "a_en": "Okinawa City, Noborikawa 1515",
       "a_ko": "오키나와시, 노보리카와 1515"
     },
@@ -1721,6 +1758,7 @@
       "a": "沖縄市登川2380",
       "lat": 26.36802,
       "lng": 127.81719,
+      "n_en": "Farmers Training Center Fureai Plaza (small-scale)",
       "a_en": "Okinawa City, Noborikawa 2380",
       "a_ko": "오키나와시, 노보리카와 2380"
     },
@@ -1749,6 +1787,7 @@
       "a": "沖縄市南桃原1-10-1",
       "lat": 26.31931,
       "lng": 127.78576,
+      "n_en": "Kyuyo High School / Kyuyo Junior High School (sports ground)",
       "a_en": "Okinawa City, Minamitobaru 1-10-1",
       "a_ko": "오키나와시, 미나미토바루 1-10-1"
     },
@@ -1837,6 +1876,7 @@
       "a": "沖縄市泡瀬6-27",
       "lat": 26.3298,
       "lng": 127.83166,
+      "n_en": "Awase Municipal Housing (Tsunami Evacuation Building)",
       "a_en": "Okinawa City, Awase 6-27",
       "a_ko": "오키나와시, 아와세 6-27"
     },
@@ -1895,6 +1935,7 @@
       "a": "恩納村字恩納7441",
       "lat": 26.4716,
       "lng": 127.84218,
+      "n_en": "Akama Comprehensive Athletic Park",
       "a_en": "Onna, Onna 7441",
       "a_ko": "온나촌, 온아 7441"
     },
@@ -1963,6 +2004,7 @@
       "a": "恩納村字谷茶1919-4",
       "lat": 26.46178,
       "lng": 127.83102,
+      "n_en": "Okinawa Institute of Science and Technology",
       "a_en": "Onna, Tancha 1919-4",
       "a_ko": "온나촌, 탄차 1919-4"
     },
@@ -2021,6 +2063,7 @@
       "a": "嘉手納町字屋良875",
       "lat": 26.36996,
       "lng": 127.772,
+      "n_en": "Kadena Sports Park Athletic Stadium / Sports Dome",
       "a_en": "Kadena, Yara 875",
       "a_ko": "가데나정, 야라 875"
     },
@@ -2029,6 +2072,7 @@
       "a": "嘉手納町字屋良936-2",
       "lat": 26.36602,
       "lng": 127.76934,
+      "n_en": "Yara No. 2 Children's Park",
       "a_en": "Kadena, Yara 936-2",
       "a_ko": "가데나정, 야라 936-2"
     },
@@ -2117,6 +2161,7 @@
       "a": "嘉手納町字水釜121",
       "lat": 26.36017,
       "lng": 127.74966,
+      "n_en": "West District Community Center",
       "a_en": "Kadena, Mizugama 121",
       "a_ko": "가데나정, 미즈가마 121"
     },
@@ -2125,6 +2170,7 @@
       "a": "嘉手納町字水釜379-3",
       "lat": 26.36003,
       "lng": 127.74122,
+      "n_en": "Town Mizugama High-rise Housing (10-story)",
       "a_en": "Kadena, Mizugama 379-3",
       "a_ko": "가데나정, 미즈가마 379-3"
     },
@@ -2199,6 +2245,7 @@
       "a": "宜野座村字宜野座13",
       "lat": 26.48357,
       "lng": 127.97903,
+      "n_en": "Furujima Park",
       "a_en": "Ginoza, Ginoza 13",
       "a_ko": "기노자촌, 기노자 13"
     },
@@ -2227,6 +2274,7 @@
       "a": "宜野座村字宜野座188-1",
       "lat": 26.48375,
       "lng": 127.9731,
+      "n_en": "Ginoza Village Baseball Field",
       "a_en": "Ginoza, Ginoza 188-1",
       "a_ko": "기노자촌, 기노자 188-1"
     },
@@ -2235,6 +2283,7 @@
       "a": "宜野座村字宜野座250",
       "lat": 26.48213,
       "lng": 127.97423,
+      "n_en": "Village General Ground",
       "a_en": "Ginoza, Ginoza 250",
       "a_ko": "기노자촌, 기노자 250"
     },
@@ -2347,6 +2396,7 @@
       "a": "宜野湾市嘉数4-617-2",
       "lat": 26.26195,
       "lng": 127.73007,
+      "n_en": "Aozora Park",
       "a_en": "Ginowan, Kakazu 4-617-2",
       "a_ko": "기노완시, 카카즈 4-617-2"
     },
@@ -2545,6 +2595,7 @@
       "a": "宜野湾市大謝名2-26",
       "lat": 26.26425,
       "lng": 127.74143,
+      "n_en": "Kami Ojana Sakura Park",
       "a_en": "Ginowan, Ojana 2-26",
       "a_ko": "기노완시, 오자나 2-26"
     },
@@ -2657,6 +2708,7 @@
       "a": "久米島町儀間1878-12",
       "lat": 26.34099,
       "lng": 126.77795,
+      "n_en": "Hinode Ugan Ipponmatsu (vicinity)",
       "a_en": "Kumejima, Gima 1878-12",
       "a_ko": "구메지마정, 기마 1878-12"
     },
@@ -2723,6 +2775,7 @@
       "a": "久米島町銭田1141-3",
       "lat": 26.32015,
       "lng": 126.80506,
+      "n_en": "Zenda Forest Park",
       "a_en": "Kumejima, Zenda 1141-3",
       "a_ko": "구메지마정, 젠다 1141-3"
     },
@@ -2739,6 +2792,7 @@
       "a": "久米島町大原386-2",
       "lat": 26.36274,
       "lng": 126.72497,
+      "n_en": "Ohara Three-way Intersection (vicinity)",
       "a_en": "Kumejima, Ohara 386-2",
       "a_ko": "구메지마정, 오하라 386-2"
     },
@@ -2747,6 +2801,7 @@
       "a": "久米島町大原492-1",
       "lat": 26.35915,
       "lng": 126.73043,
+      "n_en": "Vehicle Inspection Station (vicinity)",
       "a_en": "Kumejima, Ohara 492-1",
       "a_ko": "구메지마정, 오하라 492-1"
     },
@@ -2773,6 +2828,7 @@
       "a": "久米島町仲泊730",
       "lat": 26.34982,
       "lng": 126.74738,
+      "n_en": "Gushikawa Rural Environmental Improvement Center",
       "a_en": "Kumejima, Nakadomari 730",
       "a_ko": "구메지마정, 나카도마리 730"
     },
@@ -2817,6 +2873,7 @@
       "a": "久米島町北原416",
       "lat": 26.36575,
       "lng": 126.72372,
+      "n_en": "Kitahara Rural Promotion Settlement Center",
       "a_en": "Kumejima, Kitahara 416",
       "a_ko": "구메지마정, 키타하라 416"
     },
@@ -2825,6 +2882,7 @@
       "a": "宮古島市伊良部字伊良部1471",
       "lat": 24.81829,
       "lng": 125.17517,
+      "n_en": "Irabu District Tsunami Evacuation Facility",
       "a_en": "Miyakojima, Irabuirabu 1471",
       "a_ko": "미야코지마시, 이라부이라부 1471"
     },
@@ -2853,6 +2911,7 @@
       "a": "宮古島市伊良部字前里添717",
       "lat": 24.83891,
       "lng": 125.20607,
+      "n_en": "Former Sarahama Elementary School (ground)",
       "a_en": "Miyakojima, Irabumaesatosoe 717",
       "a_ko": "미야코지마시, 이라부마에사토소에 717"
     },
@@ -3003,6 +3062,7 @@
       "a": "宮古島市上野字野原1087",
       "lat": 24.76174,
       "lng": 125.32381,
+      "n_en": "Nobaru Farmers Training Institute",
       "a_en": "Miyakojima, Uenonobaru 1087",
       "a_ko": "미야코지마시, 우에노노바루 1087"
     },
@@ -3049,6 +3109,7 @@
       "a": "宮古島市上野字野原814-3",
       "lat": 24.74456,
       "lng": 125.33047,
+      "n_en": "Toyohara Community Center",
       "a_en": "Miyakojima, Uenonobaru 814-3",
       "a_ko": "미야코지마시, 우에노노바루 814-3"
     },
@@ -3119,6 +3180,7 @@
       "a": "宮古島市城辺字新城448",
       "lat": 24.74224,
       "lng": 125.41101,
+      "n_en": "Fukumine Elementary School (ground)",
       "a_en": "Miyakojima, Gusukubearagusuku 448",
       "a_ko": "미야코지마시, 구스쿠베아라구스쿠 448"
     },
@@ -3127,6 +3189,7 @@
       "a": "宮古島市城辺字新城634",
       "lat": 24.74386,
       "lng": 125.4119,
+      "n_en": "Former Fukumine Junior High School (ground)",
       "a_en": "Miyakojima, Gusukubearagusuku 634",
       "a_ko": "미야코지마시, 구스쿠베아라구스쿠 634"
     },
@@ -3155,6 +3218,7 @@
       "a": "宮古島市城辺字西里添1048",
       "lat": 24.76041,
       "lng": 125.36402,
+      "n_en": "Seijo Elementary School (ground)",
       "a_en": "Miyakojima, Gusukubenishizatosoe 1048",
       "a_ko": "미야코지마시, 구스쿠베니시자토소에 1048"
     },
@@ -3163,6 +3227,7 @@
       "a": "宮古島市城辺字西里添1080",
       "lat": 24.76162,
       "lng": 125.36343,
+      "n_en": "Joto Junior High School (ground)",
       "a_en": "Miyakojima, Gusukubenishizatosoe 1080",
       "a_ko": "미야코지마시, 구스쿠베니시자토소에 1080"
     },
@@ -3279,6 +3344,7 @@
       "a": "宮古島市城辺字福里619-2",
       "lat": 24.7558,
       "lng": 125.38988,
+      "n_en": "Gusukube Athletic Stadium",
       "a_en": "Miyakojima, Gusukubefukuzato 619-2",
       "a_ko": "미야코지마시, 구스쿠베후쿠자토 619-2"
     },
@@ -3389,6 +3455,7 @@
       "a": "宮古島市平良字下里2511-35",
       "lat": 24.77588,
       "lng": 125.30057,
+      "n_en": "Miyakojima Sports Tourism Exchange Hub Facility",
       "a_en": "Miyakojima, Hirarashimozato 2511-35",
       "a_ko": "미야코지마시, 히라라시모자토 2511-35"
     },
@@ -3397,6 +3464,7 @@
       "a": "宮古島市平良字下里288",
       "lat": 24.79945,
       "lng": 125.27412,
+      "n_en": "Okinawa Prefectural Miyako Comprehensive Practical High School (ground)",
       "a_en": "Miyakojima, Hirarashimozato 288",
       "a_ko": "미야코지마시, 히라라시모자토 288"
     },
@@ -3405,6 +3473,7 @@
       "a": "宮古島市平良字下里3107-2",
       "lat": 24.78201,
       "lng": 125.31014,
+      "n_en": "Kagamihara Elementary School (ground)",
       "a_en": "Miyakojima, Hirarashimozato 3107-2",
       "a_ko": "미야코지마시, 히라라시모자토 3107-2"
     },
@@ -3429,6 +3498,7 @@
       "a": "宮古島市平良字下里3107-3",
       "lat": 24.78129,
       "lng": 125.31104,
+      "n_en": "Kagamihara Junior High School (ground)",
       "a_en": "Miyakojima, Hirarashimozato 3107-3",
       "a_ko": "미야코지마시, 히라라시모자토 3107-3"
     },
@@ -3481,6 +3551,7 @@
       "a": "宮古島市平良字久貝223",
       "lat": 24.78595,
       "lng": 125.26418,
+      "n_en": "Municipal Hisamatsu District Community Center",
       "a_en": "Miyakojima, Hirarakugai 223",
       "a_ko": "미야코지마시, 히라라쿠가이 223"
     },
@@ -3489,6 +3560,7 @@
       "a": "宮古島市平良字久貝809-1",
       "lat": 24.79255,
       "lng": 125.26977,
+      "n_en": "Hisamatsu Junior High School (ground)",
       "a_en": "Miyakojima, Hirarakugai 809-1",
       "a_ko": "미야코지마시, 히라라쿠가이 809-1"
     },
@@ -3497,6 +3569,7 @@
       "a": "宮古島市平良字久貝933",
       "lat": 24.79303,
       "lng": 125.27149,
+      "n_en": "Hisamatsu Elementary School (ground)",
       "a_en": "Miyakojima, Hirarakugai 933",
       "a_ko": "미야코지마시, 히라라쿠가이 933"
     },
@@ -3515,6 +3588,7 @@
       "a": "宮古島市平良字狩俣1255-1",
       "lat": 24.8956,
       "lng": 125.27463,
+      "n_en": "Karimata Settlement Center",
       "a_en": "Miyakojima, Hirarakarimata 1255-1",
       "a_ko": "미야코지마시, 히라라카리마타 1255-1"
     },
@@ -3543,6 +3617,7 @@
       "a": "宮古島市平良字西原1081",
       "lat": 24.82993,
       "lng": 125.2984,
+      "n_en": "Nishibe Elementary School (ground)",
       "a_en": "Miyakojima, Hiraranishihara 1081",
       "a_ko": "미야코지마시, 히라라니시하라 1081"
     },
@@ -3551,6 +3626,7 @@
       "a": "宮古島市平良字西原1138",
       "lat": 24.82855,
       "lng": 125.30002,
+      "n_en": "Nishibe Junior High School (ground)",
       "a_en": "Miyakojima, Hiraranishihara 1138",
       "a_ko": "미야코지마시, 히라라니시하라 1138"
     },
@@ -3611,6 +3687,7 @@
       "a": "宮古島市平良字西里718-1",
       "lat": 24.79697,
       "lng": 125.28698,
+      "n_en": "Okinawa Prefectural Miyako High School (ground)",
       "a_en": "Miyakojima, Hiraranishizato 718-1",
       "a_ko": "미야코지마시, 히라라니시자토 718-1"
     },
@@ -3655,6 +3732,7 @@
       "a": "宮古島市平良字島尻1393",
       "lat": 24.87274,
       "lng": 125.29741,
+      "n_en": "Former Miyajima Elementary School (ground)",
       "a_en": "Miyakojima, Hirarashimajiri 1393",
       "a_ko": "미야코지마시, 히라라시마이리 1393"
     },
@@ -3699,6 +3777,7 @@
       "a": "宮古島市平良字東仲宗根968-4",
       "lat": 24.79903,
       "lng": 125.2991,
+      "n_en": "Okinawa Prefectural Miyako Technical High School (ground)",
       "a_en": "Miyakojima, Hirarahigashinakasone 968-4",
       "a_ko": "미야코지마시, 히라라히가시나카소네 968-4"
     },
@@ -3723,6 +3802,7 @@
       "a": "宮古島市平良字東仲宗根添2928",
       "lat": 24.78237,
       "lng": 125.33435,
+      "n_en": "Former Miyahara Elementary School (ground)",
       "a_en": "Miyakojima, Hirarahigashinakasonezoe 2928",
       "a_ko": "미야코지마시, 히라라히가시나카소네조에 2928"
     },
@@ -3785,6 +3865,7 @@
       "a": "金武町字屋嘉2018",
       "lat": 26.45246,
       "lng": 127.84635,
+      "n_en": "Yaka Water Purification Plant",
       "a_en": "Kin, Yaka 2018",
       "a_ko": "긴정, 야카 2018"
     },
@@ -3981,6 +4062,7 @@
       "a": "国頭村字辺野喜58",
       "lat": 26.79732,
       "lng": 128.23563,
+      "n_en": "Former Sate Elementary School Benoki Branch School",
       "a_en": "Kunigami, Benoki 58",
       "a_ko": "구니가미촌, 베노키 58"
     },
@@ -4087,6 +4169,7 @@
       "a": "今帰仁村字玉城612",
       "lat": 26.67818,
       "lng": 127.97234,
+      "n_en": "Community Activity Hub",
       "a_en": "Nakijin, Tamashiro 612",
       "a_ko": "나키진촌, 타마시로 612"
     },
@@ -4219,6 +4302,7 @@
       "a": "今帰仁村字上運天438",
       "lat": 26.68215,
       "lng": 127.99744,
+      "n_en": "Community Activity Hub",
       "a_en": "Nakijin, Kamiunten 438",
       "a_ko": "나키진촌, 카미운텐 438"
     },
@@ -4287,6 +4371,7 @@
       "a": "今帰仁村字仲宗根232",
       "lat": 26.68144,
       "lng": 127.97255,
+      "n_en": "Village Central Community Center",
       "a_en": "Nakijin, Nakasone 232",
       "a_ko": "나키진촌, 나카소네 232"
     },
@@ -4305,6 +4390,7 @@
       "a": "今帰仁村字仲宗根851-1",
       "lat": 26.69505,
       "lng": 127.97795,
+      "n_en": "Village Comprehensive Athletic Park (gymnasium etc.)",
       "a_en": "Nakijin, Nakasone 851-1",
       "a_ko": "나키진촌, 나카소네 851-1"
     },
@@ -4411,6 +4497,7 @@
       "a": "今帰仁村字湧川378",
       "lat": 26.65501,
       "lng": 127.98639,
+      "n_en": "Wakugawa Settlement Center",
       "a_en": "Nakijin, Wakugawa 378",
       "a_ko": "나키진촌, 와쿠가와 378"
     },
@@ -4497,6 +4584,7 @@
       "a": "糸満市兼城340",
       "lat": 26.14167,
       "lng": 127.67319,
+      "n_en": "Prefectural Hamagawa Housing Complex",
       "a_en": "Itoman, Kanegusuku 340",
       "a_ko": "이토만시, 카네구스쿠 340"
     },
@@ -4595,6 +4683,7 @@
       "a": "糸満市字兼城1021",
       "lat": 26.13546,
       "lng": 127.67726,
+      "n_en": "Kanegusuku District Community Center",
       "a_en": "Itoman, Kanegusuku 1021",
       "a_ko": "이토만시, 카네구스쿠 1021"
     },
@@ -4603,6 +4692,7 @@
       "a": "糸満市字座波31",
       "lat": 26.14357,
       "lng": 127.68824,
+      "n_en": "Zaha District Community Center",
       "a_en": "Itoman, Zaha 31",
       "a_ko": "이토만시, 자하 31"
     },
@@ -4635,6 +4725,7 @@
       "a": "糸満市字糸満2276",
       "lat": 26.12948,
       "lng": 127.66337,
+      "n_en": "No. 1 Municipal Housing",
       "a_en": "Itoman, Itoman 2276",
       "a_ko": "이토만시, 이토만 2276"
     },
@@ -4671,6 +4762,7 @@
       "a": "糸満市字新垣92",
       "lat": 26.11724,
       "lng": 127.69785,
+      "n_en": "Arakaki District Community Center",
       "a_en": "Itoman, Arakaki 92",
       "a_ko": "이토만시, 아라카키 92"
     },
@@ -4679,6 +4771,7 @@
       "a": "糸満市字真栄平71-1",
       "lat": 26.11151,
       "lng": 127.70405,
+      "n_en": "Maehira District Community Center",
       "a_en": "Itoman, Maehira 71-1",
       "a_ko": "이토만시, 마에히라 71-1"
     },
@@ -4687,6 +4780,7 @@
       "a": "糸満市字真栄里100",
       "lat": 26.11707,
       "lng": 127.67624,
+      "n_en": "Maezato District Community Center",
       "a_en": "Itoman, Maezato 100",
       "a_ko": "이토만시, 마에자토 100"
     },
@@ -4695,6 +4789,7 @@
       "a": "糸満市字真栄里1860-1",
       "lat": 26.11833,
       "lng": 127.66733,
+      "n_en": "Prefectural Maezato Housing Complex",
       "a_en": "Itoman, Maezato 1860-1",
       "a_ko": "이토만시, 마에자토 1860-1"
     },
@@ -4789,6 +4884,7 @@
       "a": "糸満市字名城63",
       "lat": 26.10787,
       "lng": 127.66392,
+      "n_en": "Nashiro District Community Center",
       "a_en": "Itoman, Nashiro 63",
       "a_ko": "이토만시, 나시로 63"
     },
@@ -4835,6 +4931,7 @@
       "a": "糸満市真壁519",
       "lat": 26.10273,
       "lng": 127.68964,
+      "n_en": "Miwa Junior High School",
       "a_en": "Itoman, Makabe 519",
       "a_ko": "이토만시, 마카베 519"
     },
@@ -4853,6 +4950,7 @@
       "a": "糸満市西崎1-1-1",
       "lat": 26.13561,
       "lng": 127.66629,
+      "n_en": "Okinawa Fisheries High School",
       "a_en": "Itoman, Nishizaki 1-1-1",
       "a_ko": "이토만시, 니시자키 1-1-1"
     },
@@ -4871,6 +4969,7 @@
       "a": "糸満市西崎2-5-9",
       "lat": 26.14403,
       "lng": 127.66616,
+      "n_en": "Prefectural Nishizaki Housing Complex",
       "a_en": "Itoman, Nishizaki 2-5-9",
       "a_ko": "이토만시, 니시자키 2-5-9"
     },
@@ -4887,6 +4986,7 @@
       "a": "糸満市西崎町3-7-9",
       "lat": 26.1492,
       "lng": 127.66198,
+      "n_en": "Prefectural Nishizaki No. 2 Housing Complex",
       "a_en": "Itoman, Nishizakicho 3-7-9",
       "a_ko": "이토만시, 니시자키초 3-7-9"
     },
@@ -4895,6 +4995,7 @@
       "a": "糸満市大里1901",
       "lat": 26.12765,
       "lng": 127.68945,
+      "n_en": "Takamine Elementary School",
       "a_en": "Itoman, Ozato 1901",
       "a_ko": "이토만시, 오자토 1901"
     },
@@ -4903,6 +5004,7 @@
       "a": "糸満市大里1902",
       "lat": 26.12702,
       "lng": 127.68829,
+      "n_en": "Takamine Junior High School",
       "a_en": "Itoman, Ozato 1902",
       "a_ko": "이토만시, 오자토 1902"
     },
@@ -4921,6 +5023,7 @@
       "a": "糸満市潮平791",
       "lat": 26.15076,
       "lng": 127.67069,
+      "n_en": "Prefectural Shiohira High-rise Housing",
       "a_en": "Itoman, Shiohira 791",
       "a_ko": "이토만시, 시오히라 791"
     },
@@ -5189,6 +5292,7 @@
       "a": "石垣市字新川2212-1",
       "lat": 24.35564,
       "lng": 124.14316,
+      "n_en": "Prefectural Arakawa Housing Complex 2 Building",
       "a_en": "Ishigaki, Arakawa 2212-1",
       "a_ko": "이시가키시, 아라카와 2212-1"
     },
@@ -5241,6 +5345,7 @@
       "a": "石垣市新栄町58",
       "lat": 24.34658,
       "lng": 124.14729,
+      "n_en": "Japan Coast Guard Shin'eicho Housing",
       "a_en": "Ishigaki, Shin'eicho 58",
       "a_ko": "이시가키시, 시네이초 58"
     },
@@ -5269,6 +5374,7 @@
       "a": "石垣市新川868",
       "lat": 24.36877,
       "lng": 124.14365,
+      "n_en": "Ishigaki Youth House",
       "a_en": "Ishigaki, Arakawa 868",
       "a_ko": "이시가키시, 아라카와 868"
     },
@@ -5305,6 +5411,7 @@
       "a": "石垣市真栄里354-1",
       "lat": 24.33592,
       "lng": 124.18937,
+      "n_en": "ANA InterContinental Ishigaki Resort",
       "a_en": "Ishigaki, Maezato 354-1",
       "a_ko": "이시가키시, 마에자토 354-1"
     },
@@ -5313,6 +5420,7 @@
       "a": "石垣市真栄里438-1",
       "lat": 24.34033,
       "lng": 124.1878,
+      "n_en": "Okinawa Yaeyama Joint Government Building",
       "a_en": "Ishigaki, Maezato 438-1",
       "a_ko": "이시가키시, 마에자토 438-1"
     },
@@ -5357,6 +5465,7 @@
       "a": "石垣市川平1218-137",
       "lat": 24.4477,
       "lng": 124.15805,
+      "n_en": "Yoshihara Elementary School",
       "a_en": "Ishigaki, Kabira 1218-137",
       "a_ko": "이시가키시, 카비라 1218-137"
     },
@@ -5383,6 +5492,7 @@
       "a": "石垣市大川477-1",
       "lat": 24.34511,
       "lng": 124.16445,
+      "n_en": "Yaeyama Agriculture and Forestry High School",
       "a_en": "Ishigaki, Okawa 477-1",
       "a_ko": "이시가키시, 오카와 477-1"
     },
@@ -5455,6 +5565,7 @@
       "a": "石垣市登野城275",
       "lat": 24.3418,
       "lng": 124.16485,
+      "n_en": "Yaeyama High School",
       "a_en": "Ishigaki, Tonoshiro 275",
       "a_ko": "이시가키시, 토노시로 275"
     },
@@ -5481,6 +5592,7 @@
       "a": "石垣市登野城589",
       "lat": 24.33551,
       "lng": 124.16794,
+      "n_en": "Government Housing Ishigaki Housing 11 Building",
       "a_en": "Ishigaki, Tonoshiro 589",
       "a_ko": "이시가키시, 토노시로 589"
     },
@@ -5489,6 +5601,7 @@
       "a": "石垣市登野城589",
       "lat": 24.33542,
       "lng": 124.16836,
+      "n_en": "Government Housing Ishigaki Housing 10 Building",
       "a_en": "Ishigaki, Tonoshiro 589",
       "a_ko": "이시가키시, 토노시로 589"
     },
@@ -5497,6 +5610,7 @@
       "a": "石垣市登野城589",
       "lat": 24.33574,
       "lng": 124.16802,
+      "n_en": "Government Housing Ishigaki Housing 12 Building",
       "a_en": "Ishigaki, Tonoshiro 589",
       "a_ko": "이시가키시, 토노시로 589"
     },
@@ -5585,6 +5699,7 @@
       "a": "石垣市美崎町4-9",
       "lat": 24.33847,
       "lng": 124.15511,
+      "n_en": "South No Churabana Hotel Miyahira",
       "a_en": "Ishigaki, Misakicho 4-9",
       "a_ko": "이시가키시, 미사키초 4-9"
     },
@@ -5593,6 +5708,7 @@
       "a": "石垣市美崎町4-9",
       "lat": 24.33817,
       "lng": 124.15599,
+      "n_en": "South No Churabana Hotel Miyahira",
       "a_en": "Ishigaki, Misakicho 4-9",
       "a_ko": "이시가키시, 미사키초 4-9"
     },
@@ -5691,6 +5807,7 @@
       "a": "石垣市野底932",
       "lat": 24.49973,
       "lng": 124.2445,
+      "n_en": "Kanegusuku Community Center",
       "a_en": "Ishigaki, Nosoko 932",
       "a_ko": "이시가키시, 노소코 932"
     },
@@ -5747,6 +5864,7 @@
       "a": "多良間村仲筋557",
       "lat": 24.67249,
       "lng": 124.70079,
+      "n_en": "Tarama Water Purification Plant",
       "a_en": "Tarama, Nakasuji 557",
       "a_ko": "다라마촌, 나카스이 557"
     },
@@ -5835,6 +5953,7 @@
       "a": "東村字宮城184-1",
       "lat": 26.6251,
       "lng": 128.18444,
+      "n_en": "Miyagi District Ground",
       "a_en": "Higashi, Miyagi 184-1",
       "a_ko": "히가시촌, 미야기 184-1"
     },
@@ -5881,6 +6000,7 @@
       "a": "東村字平良861-51",
       "lat": 26.63918,
       "lng": 128.15854,
+      "n_en": "Higashi Village Villagers' Forest (children's park and event plaza)",
       "a_en": "Higashi, Taira 861-51",
       "a_ko": "히가시촌, 타이라 861-51"
     },
@@ -6029,6 +6149,7 @@
       "a": "那覇市久米1-3-1",
       "lat": 26.21544,
       "lng": 127.67381,
+      "n_en": "Uenoyama Junior High School (sports ground)",
       "a_en": "Naha, Kume 1-3-1",
       "a_ko": "나하시, 쿠메 1-3-1"
     },
@@ -6037,6 +6158,7 @@
       "a": "那覇市久米1-3-2",
       "lat": 26.21457,
       "lng": 127.6743,
+      "n_en": "Tenpi Elementary School (sports ground)",
       "a_en": "Naha, Kume 1-3-2",
       "a_ko": "나하시, 쿠메 1-3-2"
     },
@@ -6105,6 +6227,7 @@
       "a": "那覇市古波蔵1-33-1",
       "lat": 26.19991,
       "lng": 127.69191,
+      "n_en": "Kokura Elementary School (sports ground)",
       "a_en": "Naha, Kohagura 1-33-1",
       "a_ko": "나하시, 코하구라 1-33-1"
     },
@@ -6133,6 +6256,7 @@
       "a": "那覇市山下町17-1",
       "lat": 26.20217,
       "lng": 127.67037,
+      "n_en": "Kakinohana Elementary School (sports ground)",
       "a_en": "Naha, Yamashitacho 17-1",
       "a_ko": "나하시, 야마시타초 17-1"
     },
@@ -6261,6 +6385,7 @@
       "a": "那覇市首里崎山町4-35-2",
       "lat": 26.2134,
       "lng": 127.72269,
+      "n_en": "Jonan Elementary School (sports ground)",
       "a_en": "Naha, Shurisakiyamacho 4-35-2",
       "a_ko": "나하시, 슈리사키야마초 4-35-2"
     },
@@ -6269,6 +6394,7 @@
       "a": "那覇市首里真和志町1-5",
       "lat": 26.21915,
       "lng": 127.71707,
+      "n_en": "Josei Elementary School (sports ground)",
       "a_en": "Naha, Shurimawashicho 1-5",
       "a_ko": "나하시, 슈리마와시초 1-5"
     },
@@ -6277,6 +6403,7 @@
       "a": "那覇市首里石嶺町1-112",
       "lat": 26.22782,
       "lng": 127.72712,
+      "n_en": "Johoku Junior High School (sports ground)",
       "a_en": "Naha, Shurishiminecho 1-112",
       "a_ko": "나하시, 슈리시미네초 1-112"
     },
@@ -6285,6 +6412,7 @@
       "a": "那覇市首里石嶺町1-162",
       "lat": 26.22747,
       "lng": 127.72147,
+      "n_en": "Johoku Elementary School (sports ground)",
       "a_en": "Naha, Shurishiminecho 1-162",
       "a_ko": "나하시, 슈리시미네초 1-162"
     },
@@ -6303,6 +6431,7 @@
       "a": "那覇市首里石嶺町2-74-1",
       "lat": 26.22388,
       "lng": 127.73259,
+      "n_en": "Joto Elementary School (sports ground)",
       "a_en": "Naha, Shurishiminecho 2-74-1",
       "a_ko": "나하시, 슈리시미네초 2-74-1"
     },
@@ -6537,6 +6666,7 @@
       "a": "那覇市繁多川3-15-1",
       "lat": 26.21368,
       "lng": 127.71248,
+      "n_en": "Matsushiro Junior High School (sports ground)",
       "a_en": "Naha, Hantagawa 3-15-1",
       "a_ko": "나하시, 한타가와 3-15-1"
     },
@@ -6555,6 +6685,7 @@
       "a": "那覇市繁多川5-17-1",
       "lat": 26.20966,
       "lng": 127.71047,
+      "n_en": "Ishida Junior High School (sports ground)",
       "a_en": "Naha, Hantagawa 5-17-1",
       "a_ko": "나하시, 한타가와 5-17-1"
     },
@@ -6573,6 +6704,7 @@
       "a": "那覇市樋川2-7-1",
       "lat": 26.21048,
       "lng": 127.69158,
+      "n_en": "Kamihara Elementary School (sports ground)",
       "a_en": "Naha, Higawa 2-7-1",
       "a_ko": "나하시, 히가와 2-7-1"
     },
@@ -6581,6 +6713,7 @@
       "a": "那覇市樋川2-8-1",
       "lat": 26.20978,
       "lng": 127.69069,
+      "n_en": "Kamihara Junior High School (sports ground)",
       "a_en": "Naha, Higawa 2-8-1",
       "a_ko": "나하시, 히가와 2-8-1"
     },
@@ -6617,6 +6750,7 @@
       "a": "那覇市銘苅3-10-26",
       "lat": 26.2356,
       "lng": 127.69852,
+      "n_en": "Yasuoka Junior High School (sports ground)",
       "a_en": "Naha, Mekaru 3-10-26",
       "a_ko": "나하시, 메카루 3-10-26"
     },
@@ -6719,6 +6853,7 @@
       "a": "南城市玉城字糸数245-1",
       "lat": 26.15318,
       "lng": 127.75949,
+      "n_en": "Itokazu Uehara Park",
       "a_en": "Nanjo, Tamagusukuitokazu 245-1",
       "a_ko": "난조시, 타마구스쿠이토카즈 245-1"
     },
@@ -6835,6 +6970,7 @@
       "a": "南城市玉城字富里186-1",
       "lat": 26.14598,
       "lng": 127.76697,
+      "n_en": "Tamagusuku Baseball Field",
       "a_en": "Nanjo, Tamagusukufusato 186-1",
       "a_ko": "난조시, 타마구스쿠후사토 186-1"
     },
@@ -6853,6 +6989,7 @@
       "a": "南城市玉城字富里222",
       "lat": 26.14492,
       "lng": 127.76995,
+      "n_en": "Tamagusuku Athletic Stadium",
       "a_en": "Nanjo, Tamagusukufusato 222",
       "a_ko": "난조시, 타마구스쿠후사토 222"
     },
@@ -7047,6 +7184,7 @@
       "a": "南城市佐敷字仲伊保488-1",
       "lat": 26.17995,
       "lng": 127.79982,
+      "n_en": "Nakaiho Housing Complex Assembly Hall",
       "a_en": "Nanjo, Sashikinakaiho 488-1",
       "a_ko": "난조시, 사시키나카이호 488-1"
     },
@@ -7093,6 +7231,7 @@
       "a": "南城市大里字稲嶺2234-164",
       "lat": 26.16815,
       "lng": 127.74569,
+      "n_en": "Ozato No. 2 Green Town Meeting Hall",
       "a_en": "Nanjo, Ozatoinamine 2234-164",
       "a_ko": "난조시, 오자토이나미네 2234-164"
     },
@@ -7183,6 +7322,7 @@
       "a": "南城市大里字大城2525",
       "lat": 26.17515,
       "lng": 127.75232,
+      "n_en": "Ozato No. 2 Housing Complex Meeting Hall",
       "a_en": "Nanjo, Ozatoshiro 2525",
       "a_ko": "난조시, 오자토시로 2525"
     },
@@ -7201,6 +7341,7 @@
       "a": "南城市大里字大城775",
       "lat": 26.16426,
       "lng": 127.75713,
+      "n_en": "Ogusuku Settlement Center",
       "a_en": "Nanjo, Ozatoshiro 775",
       "a_ko": "난조시, 오자토시로 775"
     },
@@ -7219,6 +7360,7 @@
       "a": "南城市大里字大里2010-1",
       "lat": 26.1854,
       "lng": 127.75517,
+      "n_en": "Haebaru Rural Settlement Management Facility",
       "a_en": "Nanjo, Ozatozato 2010-1",
       "a_ko": "난조시, 오자토자토 2010-1"
     },
@@ -7287,6 +7429,7 @@
       "a": "南城市大里字仲間928",
       "lat": 26.17646,
       "lng": 127.74559,
+      "n_en": "Nanjo City Ozato Rural Environmental Improvement Center",
       "a_en": "Nanjo, Ozatonakama 928",
       "a_ko": "난조시, 오자토나카마 928"
     },
@@ -7379,6 +7522,7 @@
       "a": "南城市知念字久高46",
       "lat": 26.15685,
       "lng": 127.88634,
+      "n_en": "Kudaka District Tsunami Evacuation Facility",
       "a_en": "Nanjo, Chinenkudaka 46",
       "a_ko": "난조시, 치넨쿠다카 46"
     },
@@ -7529,6 +7673,7 @@
       "a": "南風原町字喜屋武139",
       "lat": 26.18586,
       "lng": 127.72961,
+      "n_en": "Kyan Settlement Center",
       "a_en": "Haebaru, Kyan 139",
       "a_ko": "하에바루정, 캰 139"
     },
@@ -7537,6 +7682,7 @@
       "a": "南風原町字喜屋武236",
       "lat": 26.18811,
       "lng": 127.73094,
+      "n_en": "Haebaru Town Central Community Center",
       "a_en": "Haebaru, Kyan 236",
       "a_ko": "하에바루정, 캰 236"
     },
@@ -7591,6 +7737,7 @@
       "a": "南風原町字宮平336",
       "lat": 26.20238,
       "lng": 127.73259,
+      "n_en": "Kitaoka Elementary School",
       "a_en": "Haebaru, Miyahira 336",
       "a_ko": "하에바루정, 미야히라 336"
     },
@@ -7599,6 +7746,7 @@
       "a": "南風原町字宮平381-59",
       "lat": 26.20427,
       "lng": 127.73132,
+      "n_en": "Kitaoka Heights Meeting Hall",
       "a_en": "Haebaru, Miyahira 381-59",
       "a_ko": "하에바루정, 미야히라 381-59"
     },
@@ -7607,6 +7755,7 @@
       "a": "南風原町字宮平386-38",
       "lat": 26.20489,
       "lng": 127.73297,
+      "n_en": "Kitaoka Sports Park",
       "a_en": "Haebaru, Miyahira 386-38",
       "a_ko": "하에바루정, 미야히라 386-38"
     },
@@ -7615,6 +7764,7 @@
       "a": "南風原町字宮平489-1",
       "lat": 26.20013,
       "lng": 127.73361,
+      "n_en": "Kitaoka Children's Center",
       "a_en": "Haebaru, Miyahira 489-1",
       "a_ko": "하에바루정, 미야히라 489-1"
     },
@@ -7733,6 +7883,7 @@
       "a": "南風原町字山川202",
       "lat": 26.17712,
       "lng": 127.72275,
+      "n_en": "Yamakawa Settlement Center",
       "a_en": "Haebaru, Yamakawa 202",
       "a_ko": "하에바루정, 야마카와 202"
     },
@@ -7751,6 +7902,7 @@
       "a": "南風原町字照屋200",
       "lat": 26.18715,
       "lng": 127.72309,
+      "n_en": "Nansei Junior High School",
       "a_en": "Haebaru, Teruya 200",
       "a_ko": "하에바루정, 테루야 200"
     },
@@ -7983,6 +8135,7 @@
       "a": "八重瀬町字港川150",
       "lat": 26.12716,
       "lng": 127.7549,
+      "n_en": "Koyo High School Plaza",
       "a_en": "Yaese, Minatogawa 150",
       "a_ko": "야에세정, 미나토가와 150"
     },
@@ -8009,6 +8162,7 @@
       "a": "八重瀬町字長毛290-22",
       "lat": 26.12882,
       "lng": 127.75895,
+      "n_en": "Minatogawa Ruins Park",
       "a_en": "Yaese, Nagamo 290-22",
       "a_ko": "야에세정, 나가모 290-22"
     },
@@ -8075,6 +8229,7 @@
       "a": "八重瀬町字富盛1338",
       "lat": 26.13682,
       "lng": 127.72622,
+      "n_en": "Nanbu Technical High School (sports ground)",
       "a_en": "Yaese, Tomori 1338",
       "a_ko": "야에세정, 토모리 1338"
     },
@@ -8093,6 +8248,7 @@
       "a": "八重瀬町字友寄850",
       "lat": 26.17029,
       "lng": 127.72277,
+      "n_en": "Nanbu Commercial High School (sports ground)",
       "a_en": "Yaese, Tomoyose 850",
       "a_ko": "야에세정, 토모요세 850"
     },
@@ -8289,6 +8445,7 @@
       "a": "豊見城市字渡橋名160",
       "lat": 26.1665,
       "lng": 127.67682,
+      "n_en": "Prefectural Tohashina Housing Complex Multipurpose Plaza",
       "a_en": "Tomigusuku, Tohashina 160",
       "a_ko": "도미구스쿠시, 토하시나 160"
     },
@@ -8351,6 +8508,7 @@
       "a": "豊見城市字饒波1018",
       "lat": 26.1812,
       "lng": 127.6947,
+      "n_en": "Nagamine Elementary School Ground",
       "a_en": "Tomigusuku, Noha 1018",
       "a_ko": "도미구스쿠시, 노하 1018"
     },
@@ -8359,6 +8517,7 @@
       "a": "豊見城市字饒波1068-2",
       "lat": 26.18284,
       "lng": 127.69674,
+      "n_en": "Nagamine Junior High School Ground",
       "a_en": "Tomigusuku, Noha 1068-2",
       "a_ko": "도미구스쿠시, 노하 1068-2"
     },
@@ -8407,6 +8566,7 @@
       "a": "北谷町字吉原875",
       "lat": 26.31332,
       "lng": 127.77338,
+      "n_en": "Kitatama Elementary School Ground",
       "a_en": "Chatan, Yoshihara 875",
       "a_ko": "차탄정, 요시하라 875"
     },
@@ -8859,6 +9019,7 @@
       "a": "本部町字健堅145",
       "lat": 26.64907,
       "lng": 127.88329,
+      "n_en": "Motobu Elementary School Former Kenken Branch School",
       "a_en": "Motobu, Kenken 145",
       "a_ko": "모토부정, 켄켄 145"
     },
@@ -8933,6 +9094,7 @@
       "a": "本部町字瀬底1788-1",
       "lat": 26.64926,
       "lng": 127.86745,
+      "n_en": "Sesoko Settlement Center",
       "a_en": "Motobu, Sesoko 1788-1",
       "a_ko": "모토부정, 세소코 1788-1"
     },
@@ -8941,6 +9103,7 @@
       "a": "本部町字瀬底6260",
       "lat": 26.649,
       "lng": 127.81572,
+      "n_en": "Minna Elementary & Junior High School",
       "a_en": "Motobu, Sesoko 6260",
       "a_ko": "모토부정, 세소코 6260"
     },
@@ -8969,6 +9132,7 @@
       "a": "本部町字大浜304",
       "lat": 26.65358,
       "lng": 127.88704,
+      "n_en": "Ohama Land Improvement District",
       "a_en": "Motobu, Ohama 304",
       "a_ko": "모토부정, 오하마 304"
     },
@@ -9023,6 +9187,7 @@
       "a": "本部町字備瀬1583-2",
       "lat": 26.69831,
       "lng": 127.88486,
+      "n_en": "Bise South Land Improvement District",
       "a_en": "Motobu, Bise 1583-2",
       "a_ko": "모토부정, 비세 1583-2"
     },
@@ -9071,6 +9236,7 @@
       "a": "本部町字北里1317",
       "lat": 26.69238,
       "lng": 127.89997,
+      "n_en": "Kamimotobu Elementary School",
       "a_en": "Motobu, Kitazato 1317",
       "a_ko": "모토부정, 키타자토 1317"
     },
@@ -9089,6 +9255,7 @@
       "a": "本部町字北里573",
       "lat": 26.69434,
       "lng": 127.89822,
+      "n_en": "Kamimotobu Junior High School",
       "a_en": "Motobu, Kitazato 573",
       "a_ko": "모토부정, 키타자토 573"
     },
@@ -9115,6 +9282,7 @@
       "a": "名護市安部",
       "lat": 26.54247,
       "lng": 128.0915,
+      "n_en": "Abu District Tsunami Evacuation Target Point 1",
       "a_en": "Nago, Abu",
       "a_ko": "나고시, 아부"
     },
@@ -9123,6 +9291,7 @@
       "a": "名護市安部",
       "lat": 26.54169,
       "lng": 128.08564,
+      "n_en": "Abu District Tsunami Evacuation Target Point 2",
       "a_en": "Nago, Abu",
       "a_ko": "나고시, 아부"
     },
@@ -9147,6 +9316,7 @@
       "a": "名護市宮里3-30-30",
       "lat": 26.59454,
       "lng": 127.96708,
+      "n_en": "Miyazato Kirisutono Church (Parking)",
       "a_en": "Nago, Miyazato 3-30-30",
       "a_ko": "나고시, 미야자토 3-30-30"
     },
@@ -9181,6 +9351,7 @@
       "a": "名護市宮里5-6-1",
       "lat": 26.59961,
       "lng": 127.9706,
+      "n_en": "Nago Municipal Central Library",
       "a_en": "Nago, Miyazato 5-6-1",
       "a_ko": "나고시, 미야자토 5-6-1"
     },
@@ -9189,6 +9360,7 @@
       "a": "名護市港2-1-1",
       "lat": 26.59074,
       "lng": 127.9752,
+      "n_en": "Nago Civic Hall (rooftop)",
       "a_en": "Nago, Minato 2-1-1",
       "a_ko": "나고시, 미나토 2-1-1"
     },
@@ -9197,6 +9369,7 @@
       "a": "名護市字",
       "lat": 26.63022,
       "lng": 128.04189,
+      "n_en": "Inamine District Tsunami Evacuation Target Point",
       "a_en": "Nago, 字",
       "a_ko": "나고시, 字"
     },
@@ -9273,6 +9446,7 @@
       "a": "名護市字運天原575-1",
       "lat": 26.66876,
       "lng": 128.00466,
+      "n_en": "Untenbaru Communal Cemetery (Parking)",
       "a_en": "Nago, Untenbaru 575-1",
       "a_ko": "나고시, 운텐바루 575-1"
     },
@@ -9313,6 +9487,7 @@
       "a": "名護市字屋部",
       "lat": 26.60581,
       "lng": 127.95608,
+      "n_en": "Yabu District Tsunami Evacuation Target Point",
       "a_en": "Nago, Yabu",
       "a_ko": "나고시, 야부"
     },
@@ -9337,6 +9512,7 @@
       "a": "名護市字嘉陽",
       "lat": 26.54667,
       "lng": 128.09936,
+      "n_en": "Kayo District Tsunami Evacuation Target Point",
       "a_en": "Nago, Kayo",
       "a_ko": "나고시, 카요"
     },
@@ -9415,6 +9591,7 @@
       "a": "名護市字許田",
       "lat": 26.53942,
       "lng": 127.97151,
+      "n_en": "Kyoda District Tsunami Evacuation Target Point",
       "a_en": "Nago, Kyoda",
       "a_ko": "나고시, 쿄다"
     },
@@ -9423,6 +9600,7 @@
       "a": "名護市字源河",
       "lat": 26.63122,
       "lng": 128.06817,
+      "n_en": "Genka District Tsunami Evacuation Target Point 2",
       "a_en": "Nago, Genka",
       "a_ko": "나고시, 겐카"
     },
@@ -9431,6 +9609,7 @@
       "a": "名護市字源河1856",
       "lat": 26.63203,
       "lng": 128.07098,
+      "n_en": "Genka District Tsunami Evacuation Target Point 1",
       "a_en": "Nago, Genka 1856",
       "a_ko": "나고시, 겐카 1856"
     },
@@ -9519,6 +9698,7 @@
       "a": "名護市字三原",
       "lat": 26.56969,
       "lng": 128.06992,
+      "n_en": "Mihara District Tsunami Evacuation Target Point",
       "a_en": "Nago, Mihara",
       "a_ko": "나고시, 미하라"
     },
@@ -9527,6 +9707,7 @@
       "a": "名護市字山入端",
       "lat": 26.61,
       "lng": 127.93322,
+      "n_en": "Awa District Tsunami Evacuation Target Point",
       "a_en": "Nago, Yamanoha",
       "a_ko": "나고시, 야마노하"
     },
@@ -9535,6 +9716,7 @@
       "a": "名護市字山入端",
       "lat": 26.6115,
       "lng": 127.93661,
+      "n_en": "Yamanoha District Tsunami Evacuation Target Point",
       "a_en": "Nago, Yamanoha",
       "a_ko": "나고시, 야마노하"
     },
@@ -9543,6 +9725,7 @@
       "a": "名護市字山入端",
       "lat": 26.60622,
       "lng": 127.93664,
+      "n_en": "Yamanoha District Tsunami Evacuation Target Point 1",
       "a_en": "Nago, Yamanoha",
       "a_ko": "나고시, 야마노하"
     },
@@ -9603,6 +9786,7 @@
       "a": "名護市字世冨慶139-1",
       "lat": 26.57493,
       "lng": 127.98614,
+      "n_en": "Yofuke District Sports Park",
       "a_en": "Nago, Yofuke 139-1",
       "a_ko": "나고시, 요후케 139-1"
     },
@@ -9647,6 +9831,7 @@
       "a": "名護市字大川",
       "lat": 26.57197,
       "lng": 128.03156,
+      "n_en": "Okawa District Tsunami Evacuation Target Point 1",
       "a_en": "Nago, Okawa",
       "a_ko": "나고시, 오카와"
     },
@@ -9655,6 +9840,7 @@
       "a": "名護市字大川",
       "lat": 26.57417,
       "lng": 128.03997,
+      "n_en": "Okawa District Tsunami Evacuation Target Point 2",
       "a_en": "Nago, Okawa",
       "a_ko": "나고시, 오카와"
     },
@@ -9689,6 +9875,7 @@
       "a": "名護市字仲尾次756",
       "lat": 26.62439,
       "lng": 128.02154,
+      "n_en": "Nago Municipal Haneji Junior High School",
       "a_en": "Nago, Nakaoshi 756",
       "a_ko": "나고시, 나카오시 756"
     },
@@ -9697,6 +9884,7 @@
       "a": "名護市字仲尾次829",
       "lat": 26.62307,
       "lng": 128.02381,
+      "n_en": "Haneji District Center",
       "a_en": "Nago, Nakaoshi 829",
       "a_ko": "나고시, 나카오시 829"
     },
@@ -9705,6 +9893,7 @@
       "a": "名護市字汀間",
       "lat": 26.55556,
       "lng": 128.06042,
+      "n_en": "Teima District Tsuha Evacuation Site",
       "a_en": "Nago, Teima",
       "a_ko": "나고시, 테이마"
     },
@@ -9747,6 +9936,7 @@
       "a": "名護市字田井等909",
       "lat": 26.61245,
       "lng": 128.01137,
+      "n_en": "Yamada Park",
       "a_en": "Nago, Taira 909",
       "a_ko": "나고시, 타이라 909"
     },
@@ -9783,6 +9973,7 @@
       "a": "名護市字豊原208",
       "lat": 26.51989,
       "lng": 128.02375,
+      "n_en": "Nago Municipal Kube Elementary School",
       "a_en": "Nago, Toyohara 208",
       "a_ko": "나고시, 토요하라 208"
     },
@@ -9791,6 +9982,7 @@
       "a": "名護市字豊原208",
       "lat": 26.52151,
       "lng": 128.02313,
+      "n_en": "Nago Municipal Kube Junior High School",
       "a_en": "Nago, Toyohara 208",
       "a_ko": "나고시, 토요하라 208"
     },
@@ -9835,6 +10027,7 @@
       "a": "名護市字饒平名1243-1",
       "lat": 26.65958,
       "lng": 128.00846,
+      "n_en": "Yohena District Tsunami Evacuation Target Point",
       "a_en": "Nago, Yohena 1243-1",
       "a_ko": "나고시, 요헤나 1243-1"
     },
@@ -9891,6 +10084,7 @@
       "a": "名護市大東3-11-18",
       "lat": 26.59183,
       "lng": 127.99137,
+      "n_en": "Ohigashi District Park",
       "a_en": "Nago, Ohigashi 3-11-18",
       "a_ko": "나고시, 오히가시 3-11-18"
     },
@@ -9953,6 +10147,7 @@
       "a": "名護市東江5-1-1",
       "lat": 26.58501,
       "lng": 127.98363,
+      "n_en": "Prefectural Agarie High-rise Housing",
       "a_en": "Nago, Agarie 5-1-1",
       "a_ko": "나고시, 아가리에 5-1-1"
     },
@@ -10007,6 +10202,7 @@
       "a": "与那原町字与那原3090-4",
       "lat": 26.20031,
       "lng": 127.75367,
+      "n_en": "Yonabaru Katorikku Church",
       "a_en": "Yonabaru, Yonabaru 3090-4",
       "a_ko": "요나바루정, 요나바루 3090-4"
     },
@@ -10087,6 +10283,7 @@
       "a": "与那原町字与那原897",
       "lat": 26.20794,
       "lng": 127.75396,
+      "n_en": "Yobaru Neighborhood Park",
       "a_en": "Yonabaru, Yonabaru 897",
       "a_ko": "요나바루정, 요나바루 897"
     },
@@ -10095,6 +10292,7 @@
       "a": "与那国町字与那国1021",
       "lat": 24.4684,
       "lng": 123.00897,
+      "n_en": "Yonaguni Town Yonaguni Junior High School Ground",
       "a_en": "Yonaguni, Yonaguni 1021",
       "a_ko": "요나구니정, 요나구니 1021"
     },
@@ -10121,6 +10319,7 @@
       "a": "与那国町字与那国4021",
       "lat": 24.45449,
       "lng": 122.94353,
+      "n_en": "Yonaguni Town Kubura Junior High School Ground",
       "a_en": "Yonaguni, Yonaguni 4021",
       "a_ko": "요나구니정, 요나구니 4021"
     },
@@ -10129,6 +10328,7 @@
       "a": "与那国町字与那国4022-520",
       "lat": 24.45147,
       "lng": 122.94572,
+      "n_en": "Kubura Park",
       "a_en": "Yonaguni, Yonaguni 4022-520",
       "a_ko": "요나구니정, 요나구니 4022-520"
     }
