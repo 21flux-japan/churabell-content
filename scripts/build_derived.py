@@ -59,6 +59,12 @@ def check_shelter_file(name: str, shelters) -> None:
       raise SystemExit(f"{name}: sites[{i}] coordinates outside Okinawa range")
     if name == "shelters_stay.json" and ("capacity" in s or "cap" in s or "収容人数" in s):
       raise SystemExit(f"{name}: sites[{i}] has a capacity field (official CSV has none)")
+    if "el" in s:
+      el = s["el"]
+      if isinstance(el, bool) or not isinstance(el, int):
+        raise SystemExit(f"{name}: sites[{i}] el must be a whole number of metres")
+      if el < -50 or el > 3000:
+        raise SystemExit(f"{name}: sites[{i}] el {el} m is outside a plausible Okinawa range")
 
 
 def main() -> int:

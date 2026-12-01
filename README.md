@@ -8,6 +8,8 @@ Edit (and push to `main`):
 - `content.json`: places, restaurants, events, medical info and more.
 - `traffic.json`: official travel-status lines (monorail, ferry, airport, roads). See `TRAFFIC.md`.
 - `evacuation.json`, `shelters_rain.json`, `shelters_stay.json`: official shelter lists (GSI, Okinawa Prefecture).
+  Optional `el` is ground elevation in whole metres from the official GSI elevation API,
+  looked up at build time. It is omitted when GSI has no value (`-----`).
 
 Published at https://21flux-japan.github.io/churabell-content/ :
 - `content.json` - as is (app + website)
