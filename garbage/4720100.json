@@ -2,7 +2,6 @@
   "code": "4720100",
   "name_en": "Naha",
   "name_ja": "那覇市",
-  "name_ko": "나하",
   "source_url": "https://www.city.naha.okinawa.jp/kurasitetuduki/gomi-recycling/1001934/1008614.html",
   "checked": "2026-12-02",
   "coverage": "full",
@@ -12,43 +11,36 @@
   "sort_url": "https://www.city.naha.okinawa.jp/kurasitetuduki/gomi-recycling/1001934/1001935.html",
   "put_out_ja": "指定日の夜明けから朝8時30分までに出してください。",
   "put_out_en": "Put it out from dawn to 8:30 on the collection morning.",
-  "put_out_ko": "수거일 당일 해 뜰 때부터 오전 8시 30분까지 내어 주세요.",
   "categories": [
     {
       "id": "burn",
       "label_ja": "もやすごみ",
-      "label_en": "Burnable",
-      "label_ko": "타는 쓰레기"
+      "label_en": "Burnable"
     },
     {
       "id": "unburn",
       "label_ja": "もやさないごみ・有害・危険ごみ・乾電池",
-      "label_en": "Non-burnable, hazardous, dangerous waste and dry batteries",
-      "label_ko": "타지 않는 쓰레기, 유해·위험 쓰레기, 건전지"
+      "label_en": "Non-burnable, hazardous, dangerous waste and dry batteries"
     },
     {
       "id": "plants",
       "label_ja": "草木",
-      "label_en": "Garden waste",
-      "label_ko": "풀과 나뭇가지"
+      "label_en": "Garden waste"
     },
     {
       "id": "petcan",
       "label_ja": "ペットボトル・かん",
-      "label_en": "PET bottles and cans",
-      "label_ko": "페트병과 캔"
+      "label_en": "PET bottles and cans"
     },
     {
       "id": "bottle",
       "label_ja": "びん",
-      "label_en": "Glass bottles",
-      "label_ko": "병"
+      "label_en": "Glass bottles"
     },
     {
       "id": "paper",
       "label_ja": "紙・布",
-      "label_en": "Paper and cloth",
-      "label_ko": "종이와 천"
+      "label_en": "Paper and cloth"
     }
   ],
   "areas": [

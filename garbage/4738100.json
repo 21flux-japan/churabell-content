@@ -2,7 +2,6 @@
   "code": "4738100",
   "name_en": "Taketomi",
   "name_ja": "竹富町",
-  "name_ko": "다케토미",
   "source_url": "https://www.town.taketomi.lg.jp/guide/gomi_recycle/1531132126/",
   "checked": "2026-12-02",
   "coverage": "full",
@@ -12,26 +11,22 @@
     {
       "id": "unburn",
       "label_ja": "燃やさないごみ・びん類・有害ごみ",
-      "label_en": "Non-burnable, glass bottles and hazardous waste",
-      "label_ko": "타지 않는 쓰레기, 병, 유해 쓰레기"
+      "label_en": "Non-burnable, glass bottles and hazardous waste"
     },
     {
       "id": "burn",
       "label_ja": "燃やすごみ・古紙類等",
-      "label_en": "Burnable waste and paper",
-      "label_ko": "타는 쓰레기와 헌 종이 등"
+      "label_en": "Burnable waste and paper"
     },
     {
       "id": "recycle",
       "label_ja": "資源ごみ（プラスチック・ペットボトル・空き缶）",
-      "label_en": "Recyclables (plastic, PET bottles, cans)",
-      "label_ko": "자원 쓰레기(플라스틱, 페트병, 캔)"
+      "label_en": "Recyclables (plastic, PET bottles, cans)"
     },
     {
       "id": "oversize",
       "label_ja": "粗大ごみ（申込み制）",
-      "label_en": "Oversized (by request)",
-      "label_ko": "대형 쓰레기(신청제)"
+      "label_en": "Oversized (by request)"
     }
   ],
   "areas": [
@@ -80,12 +75,10 @@
           }
         ]
       },
-      "name_en": "Schedule published on the official page",
-      "name_ko": "공식 페이지에 실린 수거 요일"
+      "name_en": "Schedule published on the official page"
     }
   ],
   "area_count": 1,
   "notes_ja": "公式ページは町としてこの曜日を掲載しています。離島ごとに違う案内がある場合は、公式ページを確認してください。",
-  "notes_en": "The official page publishes these days for the town. If an island has a separate notice, follow the official page.",
-  "notes_ko": "공식 페이지는 이 요일을 町의 안내로 실어 두었습니다. 섬마다 다른 안내가 있으면 공식 페이지를 확인하세요."
+  "notes_en": "The official page publishes these days for the town. If an island has a separate notice, follow the official page."
 }

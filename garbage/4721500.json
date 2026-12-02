@@ -2,7 +2,6 @@
   "code": "4721500",
   "name_en": "Nanjo",
   "name_ja": "南城市",
-  "name_ko": "난조",
   "source_url": "https://www.city.nanjo.okinawa.jp/userfiles/files/gomihenko20250701.pdf",
   "checked": "2026-12-02",
   "coverage": "full",
@@ -13,38 +12,32 @@
     {
       "id": "burn",
       "label_ja": "燃えるごみ",
-      "label_en": "Burnable",
-      "label_ko": "타는 쓰레기"
+      "label_en": "Burnable"
     },
     {
       "id": "unburn",
       "label_ja": "燃えないごみ",
-      "label_en": "Non-burnable",
-      "label_ko": "타지 않는 쓰레기"
+      "label_en": "Non-burnable"
     },
     {
       "id": "cans",
       "label_ja": "カン・ビン",
-      "label_en": "Cans and glass bottles",
-      "label_ko": "캔과 병"
+      "label_en": "Cans and glass bottles"
     },
     {
       "id": "petpaper",
       "label_ja": "ペットボトル・紙・布類",
-      "label_en": "PET bottles, paper and cloth",
-      "label_ko": "페트병, 종이, 천"
+      "label_en": "PET bottles, paper and cloth"
     },
     {
       "id": "hazard",
       "label_ja": "有害危険ごみ",
-      "label_en": "Hazardous and dangerous waste",
-      "label_ko": "유해·위험 쓰레기"
+      "label_en": "Hazardous and dangerous waste"
     },
     {
       "id": "oversize",
       "label_ja": "粗大ごみ",
-      "label_en": "Oversized",
-      "label_ko": "대형 쓰레기"
+      "label_en": "Oversized"
     }
   ],
   "areas": [
@@ -1066,6 +1059,5 @@
   ],
   "area_count": 16,
   "notes_ja": "公式PDFに「移動予定行政区は赤文字」とあります。色はこちらの一覧には反映していません。最新の公式PDFを見てください。",
-  "notes_en": "The official PDF marks some districts planned to move in red. That colour is not shown here. Check the latest official PDF.",
-  "notes_ko": "공식 PDF에는 이동 예정 행정구가 빨간 글씨로 표시되어 있습니다. 그 색은 여기 목록에 반영하지 않았습니다. 최신 공식 PDF를 확인하세요."
+  "notes_en": "The official PDF marks some districts planned to move in red. That colour is not shown here. Check the latest official PDF."
 }

@@ -2,7 +2,6 @@
   "code": "4720800",
   "name_en": "Urasoe",
   "name_ja": "浦添市",
-  "name_ko": "우라소에",
   "source_url": "https://www.city.urasoe.lg.jp/doc/61c1758f19e07b69c6d47df4/file_contents/file_20251211152818_1.pdf",
   "checked": "2026-12-02",
   "coverage": "partial",
@@ -11,37 +10,30 @@
   "source_name_en": "Urasoe City collection-day PDF",
   "put_out_ja": "朝8時までに、自宅の玄関先に出してください。",
   "put_out_en": "Put it out by 8:00 at your own front door.",
-  "put_out_ko": "오전 8시까지 집 현관 앞에 내어 주세요.",
   "notes_ja": "公式PDFによると、日曜と1月1日から3日は収集しません。祝日は収集します。粗大ごみは予約が必要です。",
   "notes_en": "The official PDF says there is no collection on Sundays or 1 to 3 January. Collection continues on public holidays. Book oversized items first.",
-  "notes_ko": "공식 PDF에 따르면 일요일과 1월 1일부터 3일에는 수거하지 않습니다. 공휴일에는 수거합니다. 대형 쓰레기는 먼저 예약하세요.",
   "coverage_note_ja": "公式PDFから、4つの欄をはっきり読み取れた住所だけを掲載しています。同じ丁目でも通りや番地で曜日が違う場合があります。一覧にない場合は公式PDFを見てください。",
   "coverage_note_en": "Only address rows where all four official columns could be read clearly from the city PDF are listed. Some streets in the same chome have different days. If your address is missing, use the official PDF.",
-  "coverage_note_ko": "공식 PDF에서 네 칸을 분명히 읽을 수 있었던 주소만 실었습니다. 같은 정목에서도 거리나 번지에 따라 요일이 다를 수 있습니다. 목록에 없으면 공식 PDF를 확인하세요.",
   "categories": [
     {
       "id": "burn",
       "label_ja": "もやせるごみ",
-      "label_en": "Burnable",
-      "label_ko": "타는 쓰레기"
+      "label_en": "Burnable"
     },
     {
       "id": "unburn",
       "label_ja": "もやせないごみ・有害ごみ",
-      "label_en": "Non-burnable and hazardous",
-      "label_ko": "타지 않는 쓰레기와 유해 쓰레기"
+      "label_en": "Non-burnable and hazardous"
     },
     {
       "id": "recycle",
       "label_ja": "資源ごみ",
-      "label_en": "Recyclables",
-      "label_ko": "자원 쓰레기"
+      "label_en": "Recyclables"
     },
     {
       "id": "oversize",
       "label_ja": "粗大ごみ（要予約）",
-      "label_en": "Oversized (book first)",
-      "label_ko": "대형 쓰레기(사전 예약)"
+      "label_en": "Oversized (book first)"
     }
   ],
   "areas": [

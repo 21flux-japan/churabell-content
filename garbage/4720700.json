@@ -2,7 +2,6 @@
   "code": "4720700",
   "name_en": "Ishigaki",
   "name_ja": "石垣市",
-  "name_ko": "이시가키",
   "source_url": "https://www.city.ishigaki.okinawa.jp/soshiki/kankyo/1_1/5914.html",
   "checked": "2026-12-02",
   "coverage": "full",
@@ -13,26 +12,22 @@
     {
       "id": "burn",
       "label_ja": "燃やすごみ",
-      "label_en": "Burnable",
-      "label_ko": "타는 쓰레기"
+      "label_en": "Burnable"
     },
     {
       "id": "unburn",
       "label_ja": "燃やさないごみ",
-      "label_en": "Non-burnable",
-      "label_ko": "타지 않는 쓰레기"
+      "label_en": "Non-burnable"
     },
     {
       "id": "hazard",
       "label_ja": "有害ごみ",
-      "label_en": "Hazardous waste",
-      "label_ko": "유해 쓰레기"
+      "label_en": "Hazardous waste"
     },
     {
       "id": "recycle",
       "label_ja": "資源ごみ",
-      "label_en": "Recyclables",
-      "label_ko": "자원 쓰레기"
+      "label_en": "Recyclables"
     }
   ],
   "areas": [
@@ -452,6 +447,5 @@
   ],
   "area_count": 9,
   "notes_ja": "公式ページに、粗大ごみは地区ごとの曜日と電話予約の案内もあります。予約した品以外は収集できません。",
-  "notes_en": "The official page also lists oversized-item days by district, by phone booking. Only booked items are collected.",
-  "notes_ko": "공식 페이지에는 지역별 대형 쓰레기 요일과 전화 예약 안내도 있습니다. 예약한 물건만 수거합니다."
+  "notes_en": "The official page also lists oversized-item days by district, by phone booking. Only booked items are collected."
 }

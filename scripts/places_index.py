@@ -46,11 +46,9 @@ def slim_place(p: dict, kind: str = "place") -> dict:
     "category": p.get("category") or ("restaurants" if kind == "restaurant" else None),
     "title_en": p.get("title_en") or p.get("name_en"),
     "title_ja": p.get("title_ja") or p.get("name_ja"),
-    "title_ko": p.get("title_ko") or p.get("name_ko"),
     "title_kana": p.get("title_kana"),
     "name_en": p.get("name_en"),
     "name_ja": p.get("name_ja"),
-    "name_ko": p.get("name_ko"),
     "area": p.get("area"),
     "lat": p.get("lat"),
     "lng": p.get("lng"),
@@ -59,7 +57,6 @@ def slim_place(p: dict, kind: str = "place") -> dict:
     "shop_type": p.get("shop_type") or p.get("shopType"),
     "hours_en": p.get("hours_en"),
     "hours_ja": p.get("hours_ja"),
-    "hours_ko": p.get("hours_ko"),
     "closed_days": p.get("closed_days") or None,
     "closed_dates": p.get("closed_dates") or None,
     "desc_en": p.get("desc_en"),
@@ -82,7 +79,7 @@ def slim_place(p: dict, kind: str = "place") -> dict:
   o.update(pick_nested(p))
   if kind == "restaurant":
     o["cuisine"] = p.get("cuisine") or p.get("cuisines")
-    for lab in ("cuisine_label_en", "cuisine_label_ja", "cuisine_label_ko"):
+    for lab in ("cuisine_label_en", "cuisine_label_ja"):
       if p.get(lab):
         o[lab] = p[lab]
     pr = p.get("price_range")

@@ -2,7 +2,6 @@
   "code": "4720900",
   "name_en": "Nago",
   "name_ja": "名護市",
-  "name_ko": "나고",
   "source_url": "https://www.city.nago.okinawa.jp/category/guide/gomi/chikubetsu/",
   "checked": "2026-12-02",
   "coverage": "link_only",
@@ -12,6 +11,5 @@
   "source_name_ja": "名護市 地区別・収集日",
   "source_name_en": "Nago City collection days by district",
   "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page.",
-  "coverage_note_ko": "공식 수거 요일과 지역 구분을 여기에서 확실히 읽지 못했습니다. 추측하지 않습니다. 해당 시정촌의 공식 페이지에서 확인하세요."
+  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
 }

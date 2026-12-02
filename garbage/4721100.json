@@ -2,7 +2,6 @@
   "code": "4721100",
   "name_en": "Okinawa City",
   "name_ja": "沖縄市",
-  "name_ko": "오키나와 시",
   "source_url": "https://www.city.okinawa.okinawa.jp/kurashi/gomi/",
   "checked": "2026-12-02",
   "coverage": "full",
@@ -12,31 +11,26 @@
   "source_csv": "https://www.city.okinawa.okinawa.jp/documents/21813/472115_collection_days_for_each_region_20251201.csv",
   "put_out_ja": "収集日の朝8時までに出してください。",
   "put_out_en": "Put it out by 8:00 on the collection morning.",
-  "put_out_ko": "수거일 당일 오전 8시까지 내어 주세요.",
   "categories": [
     {
       "id": "burn",
       "label_ja": "もやせるごみ",
-      "label_en": "Burnable",
-      "label_ko": "타는 쓰레기"
+      "label_en": "Burnable"
     },
     {
       "id": "unburn",
       "label_ja": "もやせないごみ",
-      "label_en": "Non-burnable",
-      "label_ko": "타지 않는 쓰레기"
+      "label_en": "Non-burnable"
     },
     {
       "id": "plants",
       "label_ja": "草木類",
-      "label_en": "Garden waste",
-      "label_ko": "풀과 나뭇가지"
+      "label_en": "Garden waste"
     },
     {
       "id": "recycle",
       "label_ja": "かん・びん・紙類・ペットボトル・有害ごみ",
-      "label_en": "Cans, bottles, paper, PET bottles and hazardous waste",
-      "label_ko": "캔, 병, 종이, 페트병, 유해 쓰레기"
+      "label_en": "Cans, bottles, paper, PET bottles and hazardous waste"
     }
   ],
   "areas": [

@@ -2,7 +2,6 @@
   "code": "4738200",
   "name_en": "Yonaguni",
   "name_ja": "与那国町",
-  "name_ko": "요나구니",
   "source_url": "https://www.town.yonaguni.okinawa.jp/docs/2018041100014/gomi.html",
   "checked": "2026-12-02",
   "coverage": "full",
@@ -13,26 +12,22 @@
     {
       "id": "burn",
       "label_ja": "もやすごみ",
-      "label_en": "Burnable",
-      "label_ko": "타는 쓰레기"
+      "label_en": "Burnable"
     },
     {
       "id": "recycle",
       "label_ja": "資源ごみ（PETボトル・かん類・びん類）",
-      "label_en": "Recyclables (PET bottles, cans, glass bottles)",
-      "label_ko": "자원 쓰레기(페트병, 캔, 병)"
+      "label_en": "Recyclables (PET bottles, cans, glass bottles)"
     },
     {
       "id": "paper",
       "label_ja": "古紙類",
-      "label_en": "Paper",
-      "label_ko": "헌 종이"
+      "label_en": "Paper"
     },
     {
       "id": "unburn",
       "label_ja": "もやさないごみ・有害危険ごみ・粗大ごみ",
-      "label_en": "Non-burnable, hazardous and oversized",
-      "label_ko": "타지 않는 쓰레기, 유해·위험 쓰레기, 대형 쓰레기"
+      "label_en": "Non-burnable, hazardous and oversized"
     }
   ],
   "areas": [
@@ -82,8 +77,7 @@
           }
         ]
       },
-      "name_en": "Whole town",
-      "name_ko": "마을 전체"
+      "name_en": "Whole town"
     }
   ],
   "area_count": 1

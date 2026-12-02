@@ -2,7 +2,6 @@
   "code": "4735900",
   "name_en": "Iheya",
   "name_ja": "伊平屋村",
-  "name_ko": "이헤야",
   "source_url": "https://www.vill.iheya.okinawa.jp/soshiki/5/3642.html",
   "checked": "2026-12-02",
   "coverage": "link_only",
@@ -10,6 +9,5 @@
   "area_count": 0,
   "categories": [],
   "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page.",
-  "coverage_note_ko": "공식 수거 요일과 지역 구분을 여기에서 확실히 읽지 못했습니다. 추측하지 않습니다. 해당 시정촌의 공식 페이지에서 확인하세요."
+  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
 }

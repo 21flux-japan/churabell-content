@@ -2,7 +2,6 @@
   "code": "4721200",
   "name_en": "Tomigusuku",
   "name_ja": "豊見城市",
-  "name_ko": "도미구스쿠",
   "source_url": "https://www.city.tomigusuku.lg.jp/material/files/group/13/tomigusukucity_garbage_guidebook.pdf",
   "checked": "2026-12-02",
   "coverage": "link_only",
@@ -12,6 +11,5 @@
   "source_name_ja": "豊見城市 ごみガイドブック",
   "source_name_en": "Tomigusuku City garbage guidebook",
   "coverage_note_ja": "公式ガイドブックにA・B・C区域の表がありますが、PDFの列がこちらでははっきり分かれず、曜日は掲載していません。公式ガイドブックを見てください。",
-  "coverage_note_en": "The official guidebook has an A, B and C area table, but the PDF columns could not be split reliably here, so days are not listed. Use the official guidebook.",
-  "coverage_note_ko": "공식 수거 요일과 지역 구분을 여기에서 확실히 읽지 못했습니다. 추측하지 않습니다. 해당 시정촌의 공식 페이지에서 확인하세요."
+  "coverage_note_en": "The official guidebook has an A, B and C area table, but the PDF columns could not be split reliably here, so days are not listed. Use the official guidebook."
 }
