@@ -40,7 +40,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Kita / Zaisho"
     },
     {
       "id": "md-south",
@@ -58,7 +59,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Former Higashi / Shin-Higashi / Ikenosawa / Minami"
     }
   ],
   "area_count": 2

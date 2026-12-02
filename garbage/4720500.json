@@ -23,7 +23,8 @@
       "detail_ja": "普天間1丁目（1～9番）、野嵩1丁目～3丁目、字野嵩、上原2丁目、赤道2丁目、愛知2丁目・3丁目、長田1～3丁目",
       "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-1_pet.pdf",
       "days_raw": {},
-      "sched": {}
+      "sched": {},
+      "name_en": "Collection area 1"
     },
     {
       "id": "ginowan-2",
@@ -31,7 +32,8 @@
       "detail_ja": "上原1丁目、字赤道・赤道1丁目、愛知1丁目、神山1丁目、宜野湾（全域）、我如古1丁目、字我如古、字真栄原、佐真下（全域）",
       "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-2_pet.pdf",
       "days_raw": {},
-      "sched": {}
+      "sched": {},
+      "name_en": "Collection area 2"
     },
     {
       "id": "ginowan-3",
@@ -39,7 +41,8 @@
       "detail_ja": "長田4丁目、志真志（全域）、我如古2丁目～4丁目、真栄原1丁目",
       "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-3_pet.pdf",
       "days_raw": {},
-      "sched": {}
+      "sched": {},
+      "name_en": "Collection area 3"
     },
     {
       "id": "ginowan-4",
@@ -47,7 +50,8 @@
       "detail_ja": "真栄原2丁目～3丁目、嘉数（全域）、大謝名1丁目～5丁目、真志喜1丁目、大山2丁目",
       "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-4_pet.pdf",
       "days_raw": {},
-      "sched": {}
+      "sched": {},
+      "name_en": "Collection area 4"
     },
     {
       "id": "ginowan-5",
@@ -55,7 +59,8 @@
       "detail_ja": "宇地泊（全域）、真志喜2丁目、3丁目、5丁目、大山3丁目～7丁目、伊佐2丁目～4丁目",
       "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calender_2026-5_pet.pdf",
       "days_raw": {},
-      "sched": {}
+      "sched": {},
+      "name_en": "Collection area 5"
     },
     {
       "id": "ginowan-6",
@@ -63,7 +68,8 @@
       "detail_ja": "大山1丁目、伊佐1丁目、喜友名（全域）、新城（全域）、普天間1丁目（10番～35番）、普天間2丁目、野嵩4丁目",
       "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calender_2026-6_pet.pdf",
       "days_raw": {},
-      "sched": {}
+      "sched": {},
+      "name_en": "Collection area 6"
     }
   ],
   "area_count": 6,

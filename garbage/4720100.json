@@ -119,7 +119,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Akata-cho 1-3-chome (Shuri)"
     },
     {
       "id": "naha-002",
@@ -188,7 +190,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Akahira-cho 1-2-chome (Shuri)"
     },
     {
       "id": "naha-003",
@@ -257,7 +261,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-004",
@@ -326,7 +331,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-005",
@@ -395,7 +401,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Matsukawa excluding 295-542, 600, 601, 602, 700-800 (Mawashi)"
     },
     {
       "id": "naha-006",
@@ -464,7 +472,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Uema (Mawashi)"
     },
     {
       "id": "naha-007",
@@ -533,7 +543,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-008",
@@ -602,7 +613,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Shikina (Mawashi)"
     },
     {
       "id": "naha-009",
@@ -671,7 +684,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Nakaima (Mawashi)"
     },
     {
       "id": "naha-010",
@@ -740,7 +755,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-011",
@@ -809,7 +825,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Yogi 372 and above (Mawashi)"
     },
     {
       "id": "naha-012",
@@ -878,7 +896,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-013",
@@ -947,7 +966,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Asato 1-3-chome (Mawashi)"
     },
     {
       "id": "naha-014",
@@ -1016,7 +1037,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-015",
@@ -1085,7 +1107,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Furujima (Mawashi)"
     },
     {
       "id": "naha-016",
@@ -1154,7 +1178,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Matsukawa 295-542, 600, 601, 602, 700-800 (Mawashi)"
     },
     {
       "id": "naha-017",
@@ -1223,7 +1249,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-018",
@@ -1292,7 +1319,8 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi"
     },
     {
       "id": "naha-019",
@@ -1361,7 +1389,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Daido 128-129, 172-172-8, 172-10-173 (Mawashi)"
     },
     {
       "id": "naha-020",
@@ -1430,7 +1460,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Yogi 1-371 (Mawashi)"
     },
     {
       "id": "naha-021",
@@ -1499,7 +1531,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Aza Yorimiya (Mawashi)"
     },
     {
       "id": "naha-022",
@@ -1568,7 +1602,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Akebono 1-3-chome (Honcho)"
     },
     {
       "id": "naha-023",
@@ -1637,7 +1673,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Aza Aja (Honcho)"
     },
     {
       "id": "naha-024",
@@ -1706,7 +1744,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Aja 1-2-chome (Honcho)"
     },
     {
       "id": "naha-025",
@@ -1775,7 +1815,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Aza Ameku (Honcho)"
     },
     {
       "id": "naha-026",
@@ -1844,7 +1886,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Ameku 1-2-chome (Honcho)"
     },
     {
       "id": "naha-027",
@@ -1913,7 +1957,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Aza Kaminoya (Honcho)"
     },
     {
       "id": "naha-028",
@@ -1982,7 +2028,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Aza Mekaru (Honcho)"
     },
     {
       "id": "naha-029",
@@ -2051,7 +2099,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Asahi-cho (Honcho)"
     },
     {
       "id": "naha-030",
@@ -2120,7 +2170,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Akamine 1-2-chome (Oroku)"
     },
     {
       "id": "naha-031",
@@ -2189,7 +2241,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Ashimine (Oroku)"
     },
     {
       "id": "naha-032",
@@ -2258,7 +2312,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Aza Ueharu (Oroku)"
     },
     {
       "id": "naha-033",
@@ -2327,7 +2383,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Aza Oroku (Oroku)"
     },
     {
       "id": "naha-034",
@@ -2396,7 +2454,8 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku"
     },
     {
       "id": "naha-035",
@@ -2465,7 +2524,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Ishimine-cho 1-4-chome (Shuri)"
     },
     {
       "id": "naha-036",
@@ -2534,7 +2595,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-037",
@@ -2603,7 +2665,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Izumizaki 1-chome (Honcho)"
     },
     {
       "id": "naha-038",
@@ -2672,7 +2736,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Izumizaki 2-chome (Honcho)"
     },
     {
       "id": "naha-039",
@@ -2741,7 +2807,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Uema 1-chome (Mawashi)"
     },
     {
       "id": "naha-040",
@@ -2810,7 +2878,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Kaminoya 1-chome (Honcho)"
     },
     {
       "id": "naha-041",
@@ -2879,7 +2949,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Ueharu 1-6-chome (Oroku)"
     },
     {
       "id": "naha-042",
@@ -2948,7 +3020,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-043",
@@ -3017,7 +3090,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-044",
@@ -3086,7 +3160,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Omoromachi 1-4-chome (Honcho)"
     },
     {
       "id": "naha-045",
@@ -3155,7 +3231,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Ounoyama-cho (Honcho)"
     },
     {
       "id": "naha-046",
@@ -3224,7 +3302,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Oroku 1-5-chome (Oroku)"
     },
     {
       "id": "naha-047",
@@ -3293,7 +3373,8 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku"
     },
     {
       "id": "naha-048",
@@ -3362,7 +3443,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-049",
@@ -3431,7 +3513,8 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku"
     },
     {
       "id": "naha-050",
@@ -3500,7 +3583,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Gibo-cho 1-chome (Shuri)"
     },
     {
       "id": "naha-051",
@@ -3569,7 +3654,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Gibo-cho 2-chome (1-6) (Shuri)"
     },
     {
       "id": "naha-052",
@@ -3638,7 +3725,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Gibo-cho 3-chome (Shuri)"
     },
     {
       "id": "naha-053",
@@ -3707,7 +3796,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-054",
@@ -3776,7 +3866,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Gibo-cho 2-chome (excluding 1-6) (Shuri)"
     },
     {
       "id": "naha-055",
@@ -3845,7 +3937,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-056",
@@ -3914,7 +4007,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Kubagawa-cho 1-2-chome (Shuri)"
     },
     {
       "id": "naha-057",
@@ -3983,7 +4078,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Kume 1-2-chome (Honcho)"
     },
     {
       "id": "naha-058",
@@ -4052,7 +4149,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Kumoji 1-3-chome (Honcho)"
     },
     {
       "id": "naha-059",
@@ -4121,7 +4220,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Gushi 1-3-chome (Oroku)"
     },
     {
       "id": "naha-060",
@@ -4190,7 +4291,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Kohagura 1-4-chome (Mawashi)"
     },
     {
       "id": "naha-061",
@@ -4259,7 +4362,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Sakiyama-cho 1-4-chome (Shuri)"
     },
     {
       "id": "naha-062",
@@ -4328,7 +4433,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-063",
@@ -4397,7 +4503,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Shikina 1-4-chome (Mawashi)"
     },
     {
       "id": "naha-064",
@@ -4466,7 +4574,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Sueyoshi-cho 1-4-chome (Shuri)"
     },
     {
       "id": "naha-065",
@@ -4535,7 +4645,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Sobe 1-3-chome (Honcho)"
     },
     {
       "id": "naha-066",
@@ -4604,7 +4716,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-067",
@@ -4673,7 +4786,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Taira-cho 2-chome (9-18) (Shuri)"
     },
     {
       "id": "naha-068",
@@ -4742,7 +4857,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-069",
@@ -4811,7 +4927,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Taira-cho 2-chome (excluding 9-18) (Shuri)"
     },
     {
       "id": "naha-070",
@@ -4880,7 +4998,8 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku"
     },
     {
       "id": "naha-071",
@@ -4949,7 +5068,8 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku"
     },
     {
       "id": "naha-072",
@@ -5018,7 +5138,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Tsuboya 2-chome (Mawashi)"
     },
     {
       "id": "naha-073",
@@ -5087,7 +5209,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Tsuji 1-3-chome (Honcho)"
     },
     {
       "id": "naha-074",
@@ -5156,7 +5280,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Tsuboya 1-chome (Honcho)"
     },
     {
       "id": "naha-075",
@@ -5225,7 +5351,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Tsubogawa 1-3-chome (Honcho)"
     },
     {
       "id": "naha-076",
@@ -5294,7 +5422,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-077",
@@ -5363,7 +5492,8 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri"
     },
     {
       "id": "naha-078",
@@ -5432,7 +5562,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Tobaru-cho 1-chome (1-7) (Shuri)"
     },
     {
       "id": "naha-079",
@@ -5501,7 +5633,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Tobaru-cho 1-chome (10-25) (Shuri)"
     },
     {
       "id": "naha-080",
@@ -5570,7 +5704,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Torihori-cho 1-5-chome (Shuri)"
     },
     {
       "id": "naha-081",
@@ -5639,7 +5775,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Tobaru-cho 1-chome (8-9) (Shuri)"
     },
     {
       "id": "naha-082",
@@ -5708,7 +5846,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Tobaru-cho 1-chome (26 and above) (Shuri)"
     },
     {
       "id": "naha-083",
@@ -5777,7 +5917,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Tobaru-cho 2-chome (Shuri)"
     },
     {
       "id": "naha-084",
@@ -5846,7 +5988,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Tomari 1-3-chome (Honcho)"
     },
     {
       "id": "naha-085",
@@ -5915,7 +6059,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Nagata 1-2-chome (Mawashi)"
     },
     {
       "id": "naha-086",
@@ -5984,7 +6130,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Nishi 1-3-chome (Honcho)"
     },
     {
       "id": "naha-087",
@@ -6053,7 +6201,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Hantagawa 1-5-chome (Mawashi)"
     },
     {
       "id": "naha-088",
@@ -6122,7 +6272,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Higashi-cho (Honcho)"
     },
     {
       "id": "naha-089",
@@ -6191,7 +6343,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Higawa 1-2-chome (Honcho)"
     },
     {
       "id": "naha-090",
@@ -6260,7 +6414,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Furujima 1-2-chome (Mawashi)"
     },
     {
       "id": "naha-091",
@@ -6329,7 +6485,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Mawashi-cho 1-2-chome (Shuri)"
     },
     {
       "id": "naha-092",
@@ -6398,7 +6556,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Matsukawa 1-3-chome (Mawashi)"
     },
     {
       "id": "naha-093",
@@ -6467,7 +6627,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Makabi 1-3-chome (Mawashi)"
     },
     {
       "id": "naha-094",
@@ -6536,7 +6698,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Matsushima 1-2-chome (Mawashi)"
     },
     {
       "id": "naha-095",
@@ -6605,7 +6769,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Maejima 1-3-chome (Honcho)"
     },
     {
       "id": "naha-096",
@@ -6674,7 +6840,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Makishi 1-3-chome (Honcho)"
     },
     {
       "id": "naha-097",
@@ -6743,7 +6911,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Matsuo 1-2-chome (Honcho)"
     },
     {
       "id": "naha-098",
@@ -6812,7 +6982,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Matsuyama 1-2-chome (Honcho)"
     },
     {
       "id": "naha-099",
@@ -6881,7 +7053,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Mihara 1-2-chome (Mawashi)"
     },
     {
       "id": "naha-100",
@@ -6950,7 +7124,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Mihara 3-chome (Mawashi)"
     },
     {
       "id": "naha-101",
@@ -7019,7 +7195,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Minato-cho 1-4-chome (Honcho)"
     },
     {
       "id": "naha-102",
@@ -7088,7 +7266,9 @@
           }
         ]
       },
-      "office": "小禄"
+      "office": "小禄",
+      "office_en": "Oroku",
+      "name_en": "Miyagi 1-chome (Oroku)"
     },
     {
       "id": "naha-103",
@@ -7157,7 +7337,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Mekaru 1-3-chome (Honcho)"
     },
     {
       "id": "naha-104",
@@ -7226,7 +7408,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Yamakawa-cho 1-chome (1-63) (Shuri)"
     },
     {
       "id": "naha-105",
@@ -7295,7 +7479,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Yamakawa-cho 2-chome (1, 6, 7-1, 5, 10) (Shuri)"
     },
     {
       "id": "naha-106",
@@ -7364,7 +7550,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Yamakawa-cho 3-chome (1, 4, 7, 56, 57, 61) (Shuri)"
     },
     {
       "id": "naha-107",
@@ -7433,7 +7621,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Yamakawa-cho 1-chome (64 and above) (Shuri)"
     },
     {
       "id": "naha-108",
@@ -7502,7 +7692,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Yamakawa-cho 2-chome (excluding 1, 6, 7-1, 5, 10) (Shuri)"
     },
     {
       "id": "naha-109",
@@ -7571,7 +7763,9 @@
           }
         ]
       },
-      "office": "首里"
+      "office": "首里",
+      "office_en": "Shuri",
+      "name_en": "Yamakawa-cho 3-chome (excluding 1, 4, 7, 56, 57, 61) (Shuri)"
     },
     {
       "id": "naha-110",
@@ -7640,7 +7834,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Yamashita-cho (Honcho)"
     },
     {
       "id": "naha-111",
@@ -7709,7 +7905,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Yogi 2-chome (Mawashi)"
     },
     {
       "id": "naha-112",
@@ -7778,7 +7976,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Yorimiya 3-chome (Mawashi)"
     },
     {
       "id": "naha-113",
@@ -7847,7 +8047,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Yogi 1-chome (Mawashi)"
     },
     {
       "id": "naha-114",
@@ -7916,7 +8118,9 @@
           }
         ]
       },
-      "office": "真和志"
+      "office": "真和志",
+      "office_en": "Mawashi",
+      "name_en": "Yorimiya 1-2-chome (Mawashi)"
     },
     {
       "id": "naha-115",
@@ -7985,7 +8189,9 @@
           }
         ]
       },
-      "office": "本庁"
+      "office": "本庁",
+      "office_en": "Honcho",
+      "name_en": "Wakasa 1-3-chome (Honcho)"
     }
   ],
   "area_count": 115

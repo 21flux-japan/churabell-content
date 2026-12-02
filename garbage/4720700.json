@@ -79,7 +79,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Tonoshiro / Hirae / Yashima-cho"
     },
     {
       "id": "isg-02",
@@ -124,7 +125,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Nagura / Kawahara and others (Central district)"
     },
     {
       "id": "isg-03",
@@ -214,7 +216,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Okawa / Ishigaki / Misaki-cho"
     },
     {
       "id": "isg-05",
@@ -259,7 +262,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Miyara / Shiraho"
     },
     {
       "id": "isg-06",
@@ -304,7 +308,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Sakieda / Kabira / Nosoko"
     },
     {
       "id": "isg-07",
@@ -349,7 +354,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Arakawa / Shinei-cho / Hamasaki-cho"
     },
     {
       "id": "isg-08",
@@ -394,7 +400,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Maezato (excluding part)"
     },
     {
       "id": "isg-09",
@@ -439,7 +446,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Ohama / Isobe"
     }
   ],
   "area_count": 9,

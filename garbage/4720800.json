@@ -90,7 +90,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Aza Nakama / 3-chome"
     },
     {
       "id": "ur-002",
@@ -137,7 +138,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Ahacha 1-chome / 3-chome"
     },
     {
       "id": "ur-003",
@@ -184,7 +186,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Uchima 1-chome"
     },
     {
       "id": "ur-004",
@@ -231,7 +234,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Aza Takushi, Takushi 1-chome, Takushi 2-chome 1-17"
     },
     {
       "id": "ur-005",
@@ -372,7 +376,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Nishihara 1-6-chome"
     },
     {
       "id": "ur-008",
@@ -419,7 +424,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Toyama 1-3-chome"
     },
     {
       "id": "ur-009",
@@ -560,7 +566,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Aza Minatogawa"
     },
     {
       "id": "ur-012",
@@ -654,7 +661,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Iso 1-chome / 2-chome / 4-chome"
     },
     {
       "id": "ur-014",
@@ -701,7 +709,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Yafuso 4-chome"
     },
     {
       "id": "ur-015",
@@ -748,7 +757,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Yafuso 1-chome / 2-chome"
     },
     {
       "id": "ur-016",
@@ -795,7 +805,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Nakanishi 1-3-chome"
     },
     {
       "id": "ur-017",
@@ -842,7 +853,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Jitchaku 1-4-chome"
     },
     {
       "id": "ur-018",
@@ -889,7 +901,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Miyagi 1-chome"
     },
     {
       "id": "ur-019",
@@ -936,7 +949,8 @@
             ]
           }
         ]
-      }
+      },
+      "name_en": "Aza Makiminato"
     }
   ],
   "area_count": 19
