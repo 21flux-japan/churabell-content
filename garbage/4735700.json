@@ -2,29 +2,59 @@
   "code": "4735700",
   "name_en": "Minamidaito",
   "name_ja": "南大東村",
-  "source_url": "https://www.vill.minamidaito.okinawa.jp/page/467.html",
-  "checked": "2026-12-02",
-  "coverage": "partial",
-  "source_updated": "2026-01-27",
+  "source_url": "https://www.vill.minamidaito.okinawa.jp/uploaded/attachment/148.pdf",
+  "source_page": "https://www.vill.minamidaito.okinawa.jp/page/467.html",
   "source_name_ja": "南大東村 家庭ごみの収集・分別",
   "source_name_en": "Minamidaito Village household waste collection and sorting",
   "put_out_ja": "それぞれの収集日当日の朝8時までに、各家庭の指定された場所に出してください。",
   "put_out_en": "Put it out by 8:00 on the collection morning, at the place set for your household.",
-  "coverage_note_ja": "公式ページに曜日が書いてあるのは可燃ゴミだけです。燃えないゴミ・有害ゴミ・資源ゴミ・粗大ゴミの曜日は掲載されていないため、ここには入れていません。公式の分別表を見てください。",
-  "coverage_note_en": "The official page only states days for burnable waste. Days for non-burnable, hazardous, recyclable and oversized waste are not published there, so they are not listed here. Use the official sorting chart.",
+  "coverage": "full",
+  "source_updated": "2026-01-27",
   "categories": [
     {
       "id": "burn",
-      "label_ja": "可燃ゴミ",
+      "label_ja": "燃えるごみ",
       "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃えないごみ",
+      "label_en": "Non-burnable"
+    },
+    {
+      "id": "hazard",
+      "label_ja": "有害ごみ",
+      "label_en": "Hazardous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    },
+    {
+      "id": "oversize_wood",
+      "label_ja": "粗大ごみ（主に木製・処理券が必要）",
+      "label_en": "Oversized, mainly wooden (ticket needed)"
+    },
+    {
+      "id": "oversize_metal",
+      "label_ja": "粗大ごみ（主に金属製・処理券が必要）",
+      "label_en": "Oversized, mainly metal (ticket needed)"
     }
   ],
+  "notes_ja": "燃えるごみ以外の曜日は村の分別表によるもので、全地区共通です。粗大ごみは最寄りの商店で処理券を購入して貼ってください。",
+  "notes_en": "Days other than burnable come from the village sorting chart and are the same for all districts. For oversized items, buy a ticket at a local shop and attach it.",
   "areas": [
     {
       "id": "md-north",
       "name_ja": "北・在所",
       "days_raw": {
-        "burn": "月曜日・木曜日"
+        "burn": "月・木",
+        "unburn": "第1水",
+        "hazard": "第3水",
+        "recycle": "土",
+        "oversize_wood": "第2水",
+        "oversize_metal": "第4水"
       },
       "sched": {
         "burn": [
@@ -32,6 +62,50 @@
             "kind": "weekly",
             "dow": [
               1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "oversize_wood": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2
+            ]
+          }
+        ],
+        "oversize_metal": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
               4
             ]
           }
@@ -43,7 +117,12 @@
       "id": "md-south",
       "name_ja": "旧東・新東・池之沢・南",
       "days_raw": {
-        "burn": "火曜日・金曜日"
+        "burn": "火・金",
+        "unburn": "第1水",
+        "hazard": "第3水",
+        "recycle": "土",
+        "oversize_wood": "第2水",
+        "oversize_metal": "第4水"
       },
       "sched": {
         "burn": [
@@ -54,10 +133,55 @@
               5
             ]
           }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "oversize_wood": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2
+            ]
+          }
+        ],
+        "oversize_metal": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              4
+            ]
+          }
         ]
       },
       "name_en": "Former Higashi / Shin-Higashi / Ikenosawa / Minami"
     }
   ],
+  "checked": "2026-12-02",
   "area_count": 2
 }

@@ -3,72 +3,351 @@
   "name_en": "Ginowan",
   "name_ja": "宜野湾市",
   "source_url": "https://www.city.ginowan.lg.jp/soshiki/keizai/1/1/3/1/19091.html",
-  "checked": "2026-12-02",
-  "coverage": "partial",
-  "source_updated": "2026-08-12",
   "source_name_ja": "宜野湾市ごみ出しカレンダー【令和8年(2026年)版】",
   "source_name_en": "Ginowan City collection calendar (2026)",
   "put_out_ja": "公式カレンダーの案内では、指定日の朝8時までです。",
   "put_out_en": "The official calendar says to put it out by 8:00 on the collection morning.",
-  "coverage_note_ja": "6つの公式収集区域と、区域ごとの令和8年カレンダーPDFは掲載しています。曜日はカレンダーPDFにあり、読み取りを誤るおそれがあるため、こちらの今日・明日には入れていません。区域を選んで公式PDFを見てください。",
-  "coverage_note_en": "The six official collection areas and each area's 2026 calendar PDF are listed. Weekdays are only in those PDFs, and are not copied into today and tomorrow here, to avoid a misread. Pick your area and open the official PDF.",
-  "categories": [],
+  "search_url": "https://www.city.ginowan.lg.jp/gomi_search/index.html",
+  "coverage": "full",
+  "source_updated": "2026-08-12",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "燃やすごみ（指定袋）",
+      "label_en": "Burnable (city bag)"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源・有害ごみ・ペットボトル（透明袋）",
+      "label_en": "Recyclables, hazardous waste and PET bottles (clear bag)"
+    },
+    {
+      "id": "plants",
+      "label_ja": "草木（45L以内の透明袋）",
+      "label_en": "Grass and branches (clear bag up to 45 L)"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃やさないごみ（指定袋）",
+      "label_en": "Non-burnable (city bag)"
+    }
+  ],
+  "notes_ja": "曜日は区域ごとの令和8年カレンダー（2026年9月以降の欄）から読み取りました。年末年始や祝日の休み、2027年の変更は区域のカレンダーPDFで確認してください。台風で路線バスが運休している時は収集しません。粗大ごみは申込制です（098-893-4140）。",
+  "notes_en": "Days are read from each area's 2026 calendar (September 2026 onward). Check the area calendar PDF for New Year and holiday breaks and any 2027 changes. No collection while route buses are stopped for a typhoon. Oversized items need a booking (098-893-4140).",
   "areas": [
     {
       "id": "ginowan-1",
       "name_ja": "収集区域1",
+      "days_raw": {
+        "burn": "月・木",
+        "recycle": "火",
+        "plants": "第1・3水",
+        "unburn": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Collection area 1",
       "detail_ja": "普天間1丁目（1～9番）、野嵩1丁目～3丁目、字野嵩、上原2丁目、赤道2丁目、愛知2丁目・3丁目、長田1～3丁目",
-      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-1_pet.pdf",
-      "days_raw": {},
-      "sched": {},
-      "name_en": "Collection area 1"
+      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-1_pet.pdf"
     },
     {
       "id": "ginowan-2",
       "name_ja": "収集区域2",
+      "days_raw": {
+        "burn": "月・木",
+        "recycle": "水",
+        "plants": "第1・3水",
+        "unburn": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Collection area 2",
       "detail_ja": "上原1丁目、字赤道・赤道1丁目、愛知1丁目、神山1丁目、宜野湾（全域）、我如古1丁目、字我如古、字真栄原、佐真下（全域）",
-      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-2_pet.pdf",
-      "days_raw": {},
-      "sched": {},
-      "name_en": "Collection area 2"
+      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-2_pet.pdf"
     },
     {
       "id": "ginowan-3",
       "name_ja": "収集区域3",
+      "days_raw": {
+        "burn": "月・木",
+        "recycle": "金",
+        "plants": "第1・3水",
+        "unburn": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Collection area 3",
       "detail_ja": "長田4丁目、志真志（全域）、我如古2丁目～4丁目、真栄原1丁目",
-      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-3_pet.pdf",
-      "days_raw": {},
-      "sched": {},
-      "name_en": "Collection area 3"
+      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-3_pet.pdf"
     },
     {
       "id": "ginowan-4",
       "name_ja": "収集区域4",
+      "days_raw": {
+        "burn": "火・金",
+        "recycle": "月",
+        "plants": "第1・3水",
+        "unburn": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Collection area 4",
       "detail_ja": "真栄原2丁目～3丁目、嘉数（全域）、大謝名1丁目～5丁目、真志喜1丁目、大山2丁目",
-      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-4_pet.pdf",
-      "days_raw": {},
-      "sched": {},
-      "name_en": "Collection area 4"
+      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calendar_2026-4_pet.pdf"
     },
     {
       "id": "ginowan-5",
       "name_ja": "収集区域5",
+      "days_raw": {
+        "burn": "火・金",
+        "recycle": "木",
+        "plants": "第1・3水",
+        "unburn": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Collection area 5",
       "detail_ja": "宇地泊（全域）、真志喜2丁目、3丁目、5丁目、大山3丁目～7丁目、伊佐2丁目～4丁目",
-      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calender_2026-5_pet.pdf",
-      "days_raw": {},
-      "sched": {},
-      "name_en": "Collection area 5"
+      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calender_2026-5_pet.pdf"
     },
     {
       "id": "ginowan-6",
       "name_ja": "収集区域6",
+      "days_raw": {
+        "burn": "火・金",
+        "recycle": "土",
+        "plants": "第1・3水",
+        "unburn": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Collection area 6",
       "detail_ja": "大山1丁目、伊佐1丁目、喜友名（全域）、新城（全域）、普天間1丁目（10番～35番）、普天間2丁目、野嵩4丁目",
-      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calender_2026-6_pet.pdf",
-      "days_raw": {},
-      "sched": {},
-      "name_en": "Collection area 6"
+      "calendar_url": "https://www.city.ginowan.lg.jp/material/files/group/15/gomi_calender_2026-6_pet.pdf"
     }
   ],
-  "area_count": 6,
-  "search_url": "https://www.city.ginowan.lg.jp/gomi_search/index.html"
+  "checked": "2026-12-02",
+  "area_count": 6
 }

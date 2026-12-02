@@ -2,12 +2,679 @@
   "code": "4735000",
   "name_en": "Haebaru",
   "name_ja": "南風原町",
-  "source_url": "https://www.town.haebaru.lg.jp/life/1/9/49/",
+  "source_url": "https://www.town.haebaru.lg.jp/uploaded/attachment/15644.pdf",
+  "source_page": "https://www.town.haebaru.lg.jp/soshiki/7/19755.html",
+  "coverage": "full",
+  "source_updated": "2026-10-01",
+  "source_name_ja": "南風原町 家庭ごみ分別ポスター裏（地域別ごみ収集曜日一覧、令和8年10月から）",
+  "source_name_en": "Haebaru Town garbage poster, back page (collection days by area, from Oct 2026)",
+  "put_out_ja": "夜から出さず、指定日の朝8時までに出してください。",
+  "put_out_en": "Do not put it out the night before. Put it out by 8:00 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないごみ・有害・危険ごみ",
+      "label_en": "Non-burnable, hazardous and dangerous"
+    },
+    {
+      "id": "plants",
+      "label_ja": "資源化物（草木）",
+      "label_en": "Recyclables: garden waste"
+    },
+    {
+      "id": "paper",
+      "label_ja": "資源化物（紙・布）",
+      "label_en": "Recyclables: paper and cloth"
+    },
+    {
+      "id": "cans",
+      "label_ja": "資源化物（かん・びん）",
+      "label_en": "Recyclables: cans and bottles"
+    },
+    {
+      "id": "pet",
+      "label_ja": "資源化物（ペットボトル）",
+      "label_en": "Recyclables: PET bottles"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ（要予約）",
+      "label_en": "Oversized (book first)"
+    }
+  ],
+  "notes_ja": "もやすごみ、もやさないごみ、有害・危険ごみは祝日も収集します（土日と1月1日から3日は収集なし）。資源化物は1月1日から7日はお休みです。第1水曜日はその月の最初の水曜日です。区域の境目は公式ポスターの収集区域図で確認してください。",
+  "notes_en": "Burnable, non-burnable and hazardous waste are collected on public holidays too (no collection on weekends or 1 to 3 January). Recyclables pause from 1 to 7 January. The 1st Wednesday means the first Wednesday of the month. Check area borders on the map in the official poster.",
+  "areas": [
+    {
+      "id": "haebaru-a",
+      "name_ja": "A区域（大名・新川・北丘ハイツ・東新川）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "月",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-b",
+      "name_ja": "B区域（与那覇・宮城・宮平の国道329号北側）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "火",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-c",
+      "name_ja": "C区域（宮平の一部・兼城の国道329号北側）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "月",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-d",
+      "name_ja": "D区域（与那覇・宮平・宮平ハイツ・兼城の一部国道329号南側）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "火",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-e",
+      "name_ja": "E区域（兼城の一部・兼本ハイツ・本部・第二団地・津嘉山一部）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "火",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-f",
+      "name_ja": "F区域（照屋・喜屋武・神里・第一団地）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "火",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-g",
+      "name_ja": "G区域（津嘉山の県道128号線北側）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "月",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "haebaru-h",
+      "name_ja": "H区域（津嘉山の県道128号線南側・山川）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第2・第4水",
+        "plants": "第1・第3・第5水",
+        "paper": "月",
+        "cans": "水",
+        "pet": "木",
+        "oversize": "水・金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 8
 }

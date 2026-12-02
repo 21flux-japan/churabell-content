@@ -2,14 +2,4392 @@
   "code": "4720900",
   "name_en": "Nago",
   "name_ja": "名護市",
-  "source_url": "https://www.city.nago.okinawa.jp/category/guide/gomi/chikubetsu/",
+  "source_url": "https://www.city.nago.okinawa.jp/kurashi/2025040500028/file_contents/2025-04-07_gomi-area.pdf",
+  "source_page": "https://www.city.nago.okinawa.jp/kurashi/2025040500028/",
+  "coverage": "full",
+  "source_updated": "2025-04-07",
+  "source_name_ja": "名護市 地区別ごみ収集一覧（2025年4月7日）",
+  "source_name_en": "Nago City collection days by district (7 Apr 2025)",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃えないごみ・金属類・有害危険ごみ",
+      "label_en": "Non-burnable, metal and hazardous"
+    },
+    {
+      "id": "cans",
+      "label_ja": "空き缶",
+      "label_en": "Cans"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "空きびん・ガラス類",
+      "label_en": "Glass bottles and glass"
+    },
+    {
+      "id": "pet",
+      "label_ja": "ペットボトル",
+      "label_en": "PET bottles"
+    },
+    {
+      "id": "paper",
+      "label_ja": "古紙・古着",
+      "label_en": "Paper and old clothes"
+    }
+  ],
+  "areas": [
+    {
+      "id": "nago-001",
+      "name_ja": "東江",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Agarie"
+    },
+    {
+      "id": "nago-002",
+      "name_ja": "字名護（世冨慶を除く）",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Aza Nago (except Yofuke)"
+    },
+    {
+      "id": "nago-003",
+      "name_ja": "旭川",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-004",
+      "name_ja": "安部",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Abu"
+    },
+    {
+      "id": "nago-005",
+      "name_ja": "安和",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Awa"
+    },
+    {
+      "id": "nago-006",
+      "name_ja": "伊差川",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Isagawa"
+    },
+    {
+      "id": "nago-007",
+      "name_ja": "稲嶺",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Inamine"
+    },
+    {
+      "id": "nago-008",
+      "name_ja": "内原",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-009",
+      "name_ja": "宇茂佐",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Umusa"
+    },
+    {
+      "id": "nago-010",
+      "name_ja": "宇茂佐の森",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Umusanomori"
+    },
+    {
+      "id": "nago-011",
+      "name_ja": "運天原",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Untenbaru"
+    },
+    {
+      "id": "nago-012",
+      "name_ja": "大浦",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Oura"
+    },
+    {
+      "id": "nago-013",
+      "name_ja": "大川",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Okawa"
+    },
+    {
+      "id": "nago-014",
+      "name_ja": "大北",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Okita"
+    },
+    {
+      "id": "nago-015",
+      "name_ja": "大中1丁目",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Onaka 1-chome"
+    },
+    {
+      "id": "nago-016",
+      "name_ja": "大中2丁目～5丁目",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Onaka 2-5-chome"
+    },
+    {
+      "id": "nago-017",
+      "name_ja": "大西1丁目",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Onishi 1-chome"
+    },
+    {
+      "id": "nago-018",
+      "name_ja": "大西2丁目～5丁目",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Onishi 2-5-chome"
+    },
+    {
+      "id": "nago-019",
+      "name_ja": "大東1丁目",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Ohigashi 1-chome"
+    },
+    {
+      "id": "nago-020",
+      "name_ja": "大東2丁目～4丁目",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Ohigashi 2-4-chome"
+    },
+    {
+      "id": "nago-021",
+      "name_ja": "大南1丁目",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Ominami 1-chome"
+    },
+    {
+      "id": "nago-022",
+      "name_ja": "大南2丁目～4丁目（大南3丁目10番を除く）",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Ominami 2-4-chome (except 3-chome 10)"
+    },
+    {
+      "id": "nago-023",
+      "name_ja": "大南3丁目10番",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-024",
+      "name_ja": "親川",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Oyakawa"
+    },
+    {
+      "id": "nago-025",
+      "name_ja": "勝山",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuyama"
+    },
+    {
+      "id": "nago-026",
+      "name_ja": "嘉陽",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kayo"
+    },
+    {
+      "id": "nago-027",
+      "name_ja": "川上",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kawakami"
+    },
+    {
+      "id": "nago-028",
+      "name_ja": "我部",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Gabu"
+    },
+    {
+      "id": "nago-029",
+      "name_ja": "我部祖河",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-030",
+      "name_ja": "喜瀬",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kise"
+    },
+    {
+      "id": "nago-031",
+      "name_ja": "許田",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kyoda"
+    },
+    {
+      "id": "nago-032",
+      "name_ja": "久志",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kushi"
+    },
+    {
+      "id": "nago-033",
+      "name_ja": "城",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Gusuku"
+    },
+    {
+      "id": "nago-034",
+      "name_ja": "源河（オーシッタイを除く）",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-035",
+      "name_ja": "源河 オーシッタイ",
+      "days_raw": {
+        "burn": "水曜日",
+        "unburn": "水曜日",
+        "cans": "水曜日",
+        "bottle": "水曜日",
+        "pet": "水曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-036",
+      "name_ja": "幸喜",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Koki"
+    },
+    {
+      "id": "nago-037",
+      "name_ja": "古我知",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kogachi"
+    },
+    {
+      "id": "nago-038",
+      "name_ja": "呉我",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Goga"
+    },
+    {
+      "id": "nago-039",
+      "name_ja": "数久田",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Sukuta"
+    },
+    {
+      "id": "nago-040",
+      "name_ja": "済井出",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Sumuide"
+    },
+    {
+      "id": "nago-041",
+      "name_ja": "瀬嵩",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Sedake"
+    },
+    {
+      "id": "nago-042",
+      "name_ja": "底仁屋",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nago-043",
+      "name_ja": "田井等",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Taira"
+    },
+    {
+      "id": "nago-044",
+      "name_ja": "汀間",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Teima"
+    },
+    {
+      "id": "nago-045",
+      "name_ja": "天仁屋",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Teniya"
+    },
+    {
+      "id": "nago-046",
+      "name_ja": "豊原",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Toyohara"
+    },
+    {
+      "id": "nago-047",
+      "name_ja": "仲尾",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Nakao"
+    },
+    {
+      "id": "nago-048",
+      "name_ja": "仲尾次",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Nakaoshi"
+    },
+    {
+      "id": "nago-049",
+      "name_ja": "中山",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Nakayama"
+    },
+    {
+      "id": "nago-050",
+      "name_ja": "為又（県道84号線の西側を除く）",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Biimata (except west of Prefectural Route 84)"
+    },
+    {
+      "id": "nago-051",
+      "name_ja": "為又 県道84号線の西側",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Biimata (west of Prefectural Route 84)"
+    },
+    {
+      "id": "nago-052",
+      "name_ja": "二見（国道329号沿いを除く）",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Futami (except along National Route 329)"
+    },
+    {
+      "id": "nago-053",
+      "name_ja": "二見 国道329号沿い",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Futami (along National Route 329)"
+    },
+    {
+      "id": "nago-054",
+      "name_ja": "振慶名",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Burikina"
+    },
+    {
+      "id": "nago-055",
+      "name_ja": "辺野古",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Henoko"
+    },
+    {
+      "id": "nago-056",
+      "name_ja": "真喜屋",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Makiya"
+    },
+    {
+      "id": "nago-057",
+      "name_ja": "三原",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Mihara"
+    },
+    {
+      "id": "nago-058",
+      "name_ja": "港",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Minato"
+    },
+    {
+      "id": "nago-059",
+      "name_ja": "宮里1丁目～6丁目、字宮里444～660（バスターミナル付近）、字宮里872～1017（スーパーホテル付近）",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Miyazato 1-6-chome, Aza Miyazato 444-660, Aza Miyazato 872-1017"
+    },
+    {
+      "id": "nago-060",
+      "name_ja": "宮里7丁目、字宮里（県道84号線より東側、平安山医院付近、フレッシュミート我那覇付近）",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "月曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Miyazato 7-chome, Aza Miyazato (east of Prefectural Route 84)"
+    },
+    {
+      "id": "nago-061",
+      "name_ja": "屋我",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Yaga"
+    },
+    {
+      "id": "nago-062",
+      "name_ja": "屋部",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Yabu"
+    },
+    {
+      "id": "nago-063",
+      "name_ja": "山田",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Yamada"
+    },
+    {
+      "id": "nago-064",
+      "name_ja": "山入端",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "金曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Yamanoha"
+    },
+    {
+      "id": "nago-065",
+      "name_ja": "世冨慶",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "第１・３水曜日",
+        "cans": "金曜日",
+        "bottle": "火曜日",
+        "pet": "火曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Yofuke"
+    },
+    {
+      "id": "nago-066",
+      "name_ja": "饒平名",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "第２・４水曜日",
+        "cans": "月曜日",
+        "bottle": "木曜日",
+        "pet": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Yohena"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "名護市 地区別・収集日",
-  "source_name_en": "Nago City collection days by district",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 66
 }

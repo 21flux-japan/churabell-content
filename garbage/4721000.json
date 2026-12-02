@@ -2,14 +2,779 @@
   "code": "4721000",
   "name_en": "Itoman",
   "name_ja": "糸満市",
-  "source_url": "https://www.city.itoman.lg.jp/soshiki/11/1648.html",
+  "source_url": "https://www.city.itoman.lg.jp/uploaded/attachment/21073.pdf",
+  "source_page": "https://www.city.itoman.lg.jp/soshiki/11/1648.html",
+  "coverage": "full",
+  "source_updated": "2026-09-29",
+  "source_name_ja": "糸満市 地域別ごみ収集曜日一覧（ハンドブック裏面）",
+  "source_name_en": "Itoman City collection days by area (handbook back page)",
+  "put_out_ja": "指定の曜日に、午前8時30分までに出してください。",
+  "put_out_en": "Put it out by 8:30 on the collection day.",
+  "categories": [
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    },
+    {
+      "id": "burn",
+      "label_ja": "もやせるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "hazard",
+      "label_ja": "有害ごみ",
+      "label_en": "Hazardous"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ",
+      "label_en": "Non-burnable"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ（要予約）",
+      "label_en": "Oversized (book first)"
+    }
+  ],
+  "notes_ja": "粗大ごみは前もって富士盛産業（098-994-7979）に予約してください。紙類は雨の日は次の収集日に出してください。",
+  "notes_en": "Book oversized items first with Fujimori Sangyo (098-994-7979). On rainy days keep paper for the next collection day.",
+  "areas": [
+    {
+      "id": "itoman-a",
+      "name_ja": "A 三和地区",
+      "days_raw": {
+        "recycle": "木",
+        "burn": "月・水・金",
+        "hazard": "毎月第1木",
+        "unburn": "毎月第2・3・4・5木",
+        "oversize": "木"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "detail_ja": "新垣・真栄平・宇江城・真壁・糸洲・南波平・小波蔵・名城・伊敷・上里・束辺名・喜屋武・山城・福地・伊原・米須・大度・さつきの城・摩文仁"
+    },
+    {
+      "id": "itoman-b",
+      "name_ja": "B 高嶺地区",
+      "days_raw": {
+        "recycle": "火",
+        "burn": "月・水・金",
+        "hazard": "毎月第1木",
+        "unburn": "毎月第2・3・4・5木",
+        "oversize": "木"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "detail_ja": "豊原・与座・大里・桃原ニュータウン・県営高嶺団地・大里市営住宅・国吉・真栄里（県営真栄里団地及び真栄里の一部（JA真壁S.S〜社会福祉センター）を除く）"
+    },
+    {
+      "id": "itoman-c",
+      "name_ja": "C 照屋・照屋東",
+      "days_raw": {
+        "recycle": "火",
+        "burn": "月・水・金",
+        "hazard": "毎月第1木",
+        "unburn": "毎月第2・3・4・5木",
+        "oversize": "金"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "detail_ja": "照屋・照屋東（一部地域（糸満高校及び糸満中学校周辺）を除く）"
+    },
+    {
+      "id": "itoman-d",
+      "name_ja": "D 兼城地区",
+      "days_raw": {
+        "recycle": "土",
+        "burn": "月・水・金",
+        "hazard": "毎月第1木",
+        "unburn": "毎月第2・3・4・5木",
+        "oversize": "金"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "detail_ja": "武富・北波平・賀数・賀数宿舎・県営賀数団地・座波・兼城（兼城340〜650番地を除く）・阿波根・潮平・武富ハイツ・兼城ハイツ・パークタウン阿波根",
+      "name_en": "D Kanegusuku"
+    },
+    {
+      "id": "itoman-e",
+      "name_ja": "E 潮平西原・阿波根西原（県道256号より東側）・浜川原",
+      "days_raw": {
+        "recycle": "土",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "金"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "detail_ja": "潮平西原（県道256号より東側）・阿波根西原（県道256号より東側）・阿波根宿舎・雇用促進住宅・県営浜川団地・市営浜川団地・浜川原（兼城340〜380番地）"
+    },
+    {
+      "id": "itoman-f",
+      "name_ja": "F 糸満地区（県道77号線より南側）・潮崎町",
+      "days_raw": {
+        "recycle": "月",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "火"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "detail_ja": "潮崎町、字糸満で糸満自動車学校〜県道77号線より南側、ガタ原（真栄里334〜339番地台、1300〜1450番地及び2000番地以上）、真謝原市営住宅・親田原市営住宅・稲嶺原市営住宅、照屋の一部（糸満高校周辺）。照屋の一部（糸満高校周辺）の粗大ごみは金曜日です。"
+    },
+    {
+      "id": "itoman-g",
+      "name_ja": "G 糸満地区（県道77号線より北側）",
+      "days_raw": {
+        "recycle": "金",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "火"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "detail_ja": "字糸満で糸満バスターミナル〜県道77号線より北側、照屋の一部（糸満中学校周辺）。照屋の一部（糸満中学校周辺）の粗大ごみは金曜日です。"
+    },
+    {
+      "id": "itoman-h",
+      "name_ja": "H 西川町・大川区",
+      "days_raw": {
+        "recycle": "金",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "水"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "detail_ja": "西川町、大川区（兼城381〜650番地台）、兼城180番地、334番地、662番地"
+    },
+    {
+      "id": "itoman-i",
+      "name_ja": "I 西崎地区",
+      "days_raw": {
+        "recycle": "水",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "水"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "detail_ja": "西崎地区全域、兼城339番地台",
+      "name_en": "I Nishizaki"
+    },
+    {
+      "id": "itoman-j",
+      "name_ja": "J 潮平西原（県道256号より西側）",
+      "days_raw": {
+        "recycle": "水",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "金"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "detail_ja": "潮平地番で県道256号線より西側（西崎地区側）"
+    },
+    {
+      "id": "itoman-k",
+      "name_ja": "K 県営潮平高層住宅",
+      "days_raw": {
+        "recycle": "水",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "金"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "detail_ja": "県営潮平高層住宅、潮平800番地以上"
+    },
+    {
+      "id": "itoman-l",
+      "name_ja": "L 県営真栄里団地・真栄里の一部（JA真壁S.S〜社会福祉センター）",
+      "days_raw": {
+        "recycle": "火",
+        "burn": "火・木・土",
+        "hazard": "毎月第1水",
+        "unburn": "毎月第2・3・4・5水",
+        "oversize": "木"
+      },
+      "sched": {
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "detail_ja": "県営真栄里団地、真栄里地番でJA真壁S.S〜社会福祉センター通りにお住まいの方"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "糸満市 ごみの出し方について",
-  "source_name_en": "Itoman City how to put out waste",
-  "coverage_note_ja": "公式の収集曜日はハンドブック裏面と「さんあ～る」アプリにあります。表をこちらで確実に読み取れなかったため、曜日は掲載していません。",
-  "coverage_note_en": "Official days are in the city handbook (back page) and the San-arl app. We could not reliably read the table, so days are not listed here."
+  "area_count": 12
 }

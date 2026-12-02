@@ -3,11 +3,67 @@
   "name_en": "Ie",
   "name_ja": "伊江村",
   "source_url": "https://www.iejima.org/document/2015022000202/",
+  "coverage": "partial",
+  "source_updated": "2015-02-20",
+  "source_name_ja": "伊江村 ごみ収集日",
+  "source_name_en": "Ie Village collection days",
+  "put_out_ja": "収集日の当日の朝8時までに出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning.",
+  "categories": [
+    {
+      "id": "truck_a",
+      "label_ja": "A車の収集日",
+      "label_en": "Truck A day"
+    },
+    {
+      "id": "truck_b",
+      "label_ja": "B車の収集日",
+      "label_en": "Truck B day"
+    }
+  ],
+  "coverage_note_ja": "村の収集日程表には、字ごとにA車とB車が来る曜日だけが載っていて、どの車がどのごみを集めるかは書かれていません。そのため曜日は表示していません。品目ごとの日はE&Cセンター（0980-50-6550）で確認してください。",
+  "coverage_note_en": "The village table only lists which weekdays trucks A and B visit each district, not which kinds of garbage each truck takes, so we do not show days here. Ask the E&C Center (0980-50-6550) which kind goes out on which day.",
+  "notes_ja": "暴風時は収集しません。",
+  "notes_en": "No collection during storms.",
+  "areas": [
+    {
+      "id": "ie-a",
+      "name_ja": "東江上・阿良",
+      "days_raw": {
+        "truck_a": "月",
+        "truck_b": "木"
+      },
+      "sched": {}
+    },
+    {
+      "id": "ie-b",
+      "name_ja": "川平・西崎",
+      "days_raw": {
+        "truck_a": "木",
+        "truck_b": "月"
+      },
+      "sched": {}
+    },
+    {
+      "id": "ie-c",
+      "name_ja": "東江前・真謝",
+      "days_raw": {
+        "truck_a": "火",
+        "truck_b": "金"
+      },
+      "sched": {}
+    },
+    {
+      "id": "ie-d",
+      "name_ja": "西江上・西江前",
+      "days_raw": {
+        "truck_a": "金",
+        "truck_b": "火"
+      },
+      "sched": {},
+      "name_en": "Nishieue / Nishiemae"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 4
 }

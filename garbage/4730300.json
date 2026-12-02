@@ -2,14 +2,121 @@
   "code": "4730300",
   "name_en": "Higashi",
   "name_ja": "東村",
-  "source_url": "https://www.vill.higashi.okinawa.jp/kurashi_tetsuzuki/gomi_recycle/kateigomi/1/shushubi_search/index.html",
+  "source_url": "https://www.vill.higashi.okinawa.jp/kurashi_tetsuzuki/gomi_recycle/691.html",
+  "coverage": "full",
+  "source_updated": "2026-11-18",
+  "source_name_ja": "東村 ごみの分別方法と収集日",
+  "source_name_en": "Higashi Village sorting and collection days",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやせるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "cans",
+      "label_ja": "かん類",
+      "label_en": "Cans"
+    },
+    {
+      "id": "pet",
+      "label_ja": "ペットボトル",
+      "label_en": "PET bottles"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ",
+      "label_en": "Non-burnable"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "ビン類・古紙類・危険ごみ",
+      "label_en": "Glass bottles, paper and dangerous waste"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ゴミ・廃家電（有料・要予約）",
+      "label_en": "Oversized items and old appliances (paid, book first)"
+    }
+  ],
+  "notes_ja": "粗大ゴミと廃家電は、5日前までに建設環境課（0980-43-2205）で受付が必要です。年末年始などの休みは村のごみ出しカレンダーで確認してください。",
+  "notes_en": "Oversized items and old appliances need a booking with the village office at least 5 days ahead (0980-43-2205). Check holidays such as New Year in the village garbage calendar.",
+  "areas": [
+    {
+      "id": "higashi-all",
+      "name_ja": "村内全域",
+      "days_raw": {
+        "burn": "月・木",
+        "cans": "第1・3火",
+        "pet": "第2・4火",
+        "oversize": "第2・4水",
+        "unburn": "第1・3金",
+        "bottle": "第2・4金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole village"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "東村 家庭ごみ収集日検索",
-  "source_name_en": "Higashi Village household collection-day search",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 1
 }

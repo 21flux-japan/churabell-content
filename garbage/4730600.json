@@ -2,12 +2,369 @@
   "code": "4730600",
   "name_en": "Nakijin",
   "name_ja": "今帰仁村",
-  "source_url": "https://www.nakijin.jp/pagtop/kakuka/juminka/6/2/2/479.html",
+  "source_url": "https://www.nakijin.jp/material/files/group/1/r8posuta-.pdf",
+  "source_page": "https://www.nakijin.jp/pagtop/kakuka/juminka/6/2/2/479.html",
+  "coverage": "full",
+  "source_updated": "2026-08-04",
+  "source_name_ja": "今帰仁村 家庭ごみの正しい分け方・出し方（令和8年度印刷版）",
+  "source_name_en": "Nakijin Village household garbage sorting poster, FY2026",
+  "put_out_ja": "収集日の朝8時までに出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もえないごみ・鉄・アルミ類・有害・危険ごみ",
+      "label_en": "Non-burnable, metal and cans, hazardous and dangerous"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "ビン",
+      "label_en": "Bottles"
+    },
+    {
+      "id": "pet",
+      "label_ja": "ペットボトル",
+      "label_en": "PET bottles"
+    },
+    {
+      "id": "paper",
+      "label_ja": "古紙類・古着類",
+      "label_en": "Paper and old clothes"
+    },
+    {
+      "id": "tray",
+      "label_ja": "白色トレイ",
+      "label_en": "White food trays"
+    }
+  ],
+  "notes_ja": "1月1日から3日と、暴風警報が出ている日は収集しません。粗大ごみは処理券（300円）を購入し、電話で申し込みます。",
+  "notes_en": "No collection on 1 to 3 January or while a storm warning is in effect. For oversized items, buy a 300 yen ticket and book by phone.",
+  "areas": [
+    {
+      "id": "nakijin-a",
+      "name_ja": "今泊・兼次・諸志・与那嶺・仲尾次",
+      "days_raw": {
+        "burn": "水・土",
+        "pet": "水",
+        "paper": "水",
+        "unburn": "木",
+        "bottle": "木",
+        "tray": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Imadomari / Kaneshi / Shoshi / Yonamine / Nakaoshi"
+    },
+    {
+      "id": "nakijin-b",
+      "name_ja": "崎山・越地・平敷・謝名・玉城",
+      "days_raw": {
+        "burn": "火・金",
+        "pet": "火",
+        "paper": "火",
+        "unburn": "月",
+        "bottle": "月",
+        "tray": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Sakiyama / Koechi / Heshiki / Jana / Tamashiro"
+    },
+    {
+      "id": "nakijin-c",
+      "name_ja": "仲宗根・玉城1班・天底13班・14班・15班・勢理客・渡喜仁",
+      "days_raw": {
+        "burn": "水・土",
+        "pet": "水",
+        "paper": "水",
+        "unburn": "木",
+        "bottle": "木",
+        "tray": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nakijin-d",
+      "name_ja": "呉我山・湧川・天底・上運天・運天",
+      "days_raw": {
+        "burn": "火・金",
+        "pet": "火",
+        "paper": "火",
+        "unburn": "月",
+        "bottle": "月",
+        "tray": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Gogayama / Wakugawa / Amesoko / Kamiunten / Unten"
+    },
+    {
+      "id": "nakijin-e",
+      "name_ja": "古宇利",
+      "days_raw": {
+        "burn": "月・木",
+        "paper": "月",
+        "bottle": "月",
+        "tray": "月",
+        "unburn": "木",
+        "pet": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Kouri"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 5
 }

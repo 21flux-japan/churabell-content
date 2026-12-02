@@ -2,12 +2,220 @@
   "code": "4736200",
   "name_en": "Yaese",
   "name_ja": "八重瀬町",
-  "source_url": "https://www.town.yaese.lg.jp/docs/2016021900012/",
+  "source_url": "https://www.town.yaese.lg.jp/docs/2016021900012/file_contents/tikubetu.pdf",
+  "source_page": "https://www.town.yaese.lg.jp/docs/2016021900012/",
+  "coverage": "full",
+  "source_updated": "2026-11-11",
+  "source_name_ja": "八重瀬町 行政区別収集曜日の案内",
+  "source_name_en": "Yaese Town collection days by district",
+  "put_out_ja": "朝8時までに出してください。一戸建ては各家庭の門口、団地やアパートは敷地内の所定の場所です。",
+  "put_out_en": "Put it out by 8:00. Houses put it at their own gate; apartments use the set spot on the grounds.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ・有害・危険ごみ",
+      "label_en": "Non-burnable, hazardous and dangerous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "ペットボトル・白トレイ・紙・布類",
+      "label_en": "PET bottles, white trays, paper and cloth"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "びん類・かん類",
+      "label_en": "Bottles and cans"
+    }
+  ],
+  "notes_ja": "粗大ごみの受付はシルバー人材センター（098-998-4677）です。",
+  "notes_en": "For oversized items, contact the Silver Human Resources Center (098-998-4677).",
+  "areas": [
+    {
+      "id": "yaese-a",
+      "name_ja": "新城・後原・玻名城・安里・与座・仲座・南与座分屯地・八重瀬分屯地",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "月",
+        "recycle": "月",
+        "bottle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yaese-b",
+      "name_ja": "外間・県営外間高層住宅・宜次・白川ハイツ・県営外間団地・友寄・第一団地・大倉ハイツ・友寄東ハイツ・富盛・世名城・高良・志多伯・当銘",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "月",
+        "recycle": "月",
+        "bottle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yaese-c",
+      "name_ja": "具志頭・大頓・県営大頓団地・長毛・港川・県営長毛団地",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "木",
+        "recycle": "木",
+        "bottle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yaese-d",
+      "name_ja": "東風平・小城・伊覇・上田原・屋宜原・屋宜原団地・県営屋宜原団地",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "木",
+        "recycle": "木",
+        "bottle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 4
 }

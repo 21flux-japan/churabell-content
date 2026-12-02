@@ -2,12 +2,511 @@
   "code": "4734800",
   "name_en": "Yonabaru",
   "name_ja": "与那原町",
-  "source_url": "https://www.town.yonabaru.okinawa.jp/site/seikatu/130.html",
+  "source_url": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/33.pdf",
+  "source_page": "https://www.town.yonabaru.okinawa.jp/site/seikatu/130.html",
+  "coverage": "full",
+  "source_updated": "2022-04",
+  "source_name_ja": "与那原町 ごみの正しい分け方・出し方（地区別ごみ回収曜日表）",
+  "source_name_en": "Yonabaru Town garbage guide (collection days by district)",
+  "put_out_ja": "朝8時30分までに出してください。一戸建ては門口、共同住宅は管理者の指定する場所です。",
+  "put_out_en": "Put it out by 8:30 in the morning: at your gate for houses, or where the manager says for apartments.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "燃やすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃やさないごみ・危険ごみ・粗大ごみ",
+      "label_en": "Non-burnable, dangerous and oversized"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    }
+  ],
+  "notes_ja": "粗大ごみには粗大ごみ処理券が必要です。番地から行政区を調べるときは、町の「住所番地からの行政区検索」PDFを使ってください。",
+  "notes_en": "Oversized items need a town disposal sticker. To find your district from your address, use the town PDF that lists addresses by district.",
+  "areas": [
+    {
+      "id": "yonabaru-01",
+      "name_ja": "当添区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Tosoe"
+    },
+    {
+      "id": "yonabaru-02",
+      "name_ja": "板良敷区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Itarashiki"
+    },
+    {
+      "id": "yonabaru-03",
+      "name_ja": "江口区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "水",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-04",
+      "name_ja": "森下区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "水",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-05",
+      "name_ja": "港区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "土",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-06",
+      "name_ja": "中島区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "土",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-07",
+      "name_ja": "新島区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "土",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-08",
+      "name_ja": "浜田区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "土",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-09",
+      "name_ja": "与原区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "水",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Yobaru"
+    },
+    {
+      "id": "yonabaru-10",
+      "name_ja": "東浜区 A区域",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "土",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Agarihama area A",
+      "detail_ja": "東浜区のA区域とB区域の境目は、公式PDFの東浜収集区域図で確認してください。"
+    },
+    {
+      "id": "yonabaru-11",
+      "name_ja": "東浜区 B区域",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "土",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Agarihama area B",
+      "detail_ja": "東浜区のA区域とB区域の境目は、公式PDFの東浜収集区域図で確認してください。"
+    },
+    {
+      "id": "yonabaru-12",
+      "name_ja": "大見武区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "土",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yonabaru-13",
+      "name_ja": "上与那原区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "土",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Ueyonabaru"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 13
 }

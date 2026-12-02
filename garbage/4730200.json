@@ -2,12 +2,144 @@
   "code": "4730200",
   "name_en": "Ogimi",
   "name_ja": "大宜味村",
-  "source_url": "https://www.vill.ogimi.okinawa.jp/kurashi/gomi/index.html",
+  "source_url": "https://www.vill.ogimi.okinawa.jp/material/files/group/4/2016gomi_ogimi_web.pdf",
+  "source_page": "https://www.vill.ogimi.okinawa.jp/kurashi/gomi/428.html",
+  "coverage": "full",
+  "source_updated": "2026-06-17",
+  "source_name_ja": "大宜味村 ごみの正しい分け方・出し方",
+  "source_name_en": "Ogimi Village guide to sorting and putting out garbage",
+  "put_out_ja": "朝8時30分までに出してください。",
+  "put_out_en": "Put it out by 8:30 in the morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやせるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "cans",
+      "label_ja": "かん",
+      "label_en": "Cans"
+    },
+    {
+      "id": "pet",
+      "label_ja": "PETボトル",
+      "label_en": "PET bottles"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ・びん・古紙類・危険ごみ",
+      "label_en": "Non-burnable, bottles, paper and dangerous waste"
+    }
+  ],
+  "notes_ja": "住区は旧小学校区ごとです。収集日の表は2016年のパンフレットで、村のページ（2026年6月更新）で現在も案内されています。",
+  "notes_en": "Districts follow the old elementary school districts. The schedule is from the 2016 village pamphlet, still linked from the village page (updated June 2026).",
+  "areas": [
+    {
+      "id": "ogimi-north",
+      "name_ja": "喜如嘉住区・大宜味住区",
+      "days_raw": {
+        "burn": "月・木",
+        "cans": "第1・3水",
+        "pet": "第2・4水",
+        "unburn": "第2・4土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Kijoka and Ogimi school districts"
+    },
+    {
+      "id": "ogimi-south",
+      "name_ja": "塩屋住区・津波住区",
+      "days_raw": {
+        "burn": "火・金",
+        "cans": "第1・3水",
+        "pet": "第2・4水",
+        "unburn": "第2・4土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Shioya and Tsuha school districts"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 2
 }

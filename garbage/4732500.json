@@ -2,12 +2,456 @@
   "code": "4732500",
   "name_en": "Kadena",
   "name_ja": "嘉手納町",
-  "source_url": "https://www.town.kadena.okinawa.jp/life/kur2121.html",
+  "source_url": "https://www.town.kadena.okinawa.jp/life/8f8b3a5fc10032d1c7b5ebec91ed356e8ce42451.pdf",
+  "source_page": "https://www.town.kadena.okinawa.jp/life/kur2121.html",
+  "coverage": "full",
+  "source_updated": "2024-03-26",
+  "source_name_ja": "嘉手納町 ごみの出し方・分け方",
+  "source_name_en": "Kadena Town how to sort and put out garbage",
+  "put_out_ja": "どのごみも午前8時30分までに出してください。",
+  "put_out_en": "Put all garbage out by 8:30 in the morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやせるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "リサイクル（古紙・草木・植物油）",
+      "label_en": "Recycling: paper, garden waste and cooking oil"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないごみ",
+      "label_en": "Non-burnable"
+    },
+    {
+      "id": "hazard",
+      "label_ja": "有害ごみ（電池・蛍光灯）",
+      "label_en": "Hazardous: batteries and fluorescent lamps"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "ビン類・スプレー缶",
+      "label_en": "Glass bottles and spray cans"
+    },
+    {
+      "id": "pet",
+      "label_ja": "ペットボトル",
+      "label_en": "PET bottles"
+    }
+  ],
+  "areas": [
+    {
+      "id": "kadena-1",
+      "name_ja": "1. 東区",
+      "days_raw": {
+        "burn": "月・木",
+        "recycle": "月・木",
+        "unburn": "金",
+        "hazard": "金",
+        "bottle": "第1・3土",
+        "pet": "第1・3火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kadena-2",
+      "name_ja": "2. 中央区",
+      "days_raw": {
+        "burn": "月・木",
+        "recycle": "月・木",
+        "unburn": "水",
+        "hazard": "水",
+        "bottle": "第2・4土",
+        "pet": "第2・4火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kadena-3",
+      "name_ja": "3. 北区",
+      "days_raw": {
+        "burn": "火・金",
+        "recycle": "火・金",
+        "unburn": "水",
+        "hazard": "水",
+        "bottle": "第2・4土",
+        "pet": "第2・4火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kadena-4",
+      "name_ja": "4. 南区",
+      "days_raw": {
+        "burn": "火・金",
+        "recycle": "火・金",
+        "unburn": "水",
+        "hazard": "水",
+        "bottle": "第2・4土",
+        "pet": "第2・4火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kadena-5",
+      "name_ja": "5. 西区",
+      "days_raw": {
+        "burn": "月・木",
+        "recycle": "月・木",
+        "unburn": "火",
+        "hazard": "火",
+        "bottle": "第1・3土",
+        "pet": "第1・3火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kadena-6",
+      "name_ja": "6. 西浜区",
+      "days_raw": {
+        "burn": "火・金",
+        "recycle": "火・金",
+        "unburn": "木",
+        "hazard": "木",
+        "bottle": "第1・3土",
+        "pet": "第1・3火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 6
 }

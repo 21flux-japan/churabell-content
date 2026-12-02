@@ -2,12 +2,59 @@
   "code": "4737500",
   "name_en": "Tarama",
   "name_ja": "多良間村",
-  "source_url": "https://www.vill.tarama.okinawa.jp/kurashi/seikatsu_kankyou/gominodashikata/",
+  "source_url": "https://www.vill.tarama.okinawa.jp/common/uploads/gomidashi.pdf",
+  "source_page": "https://www.vill.tarama.okinawa.jp/kurashi/seikatsu_kankyou/gominodashikata/",
+  "coverage": "full",
+  "source_updated": "2021-03-12",
+  "source_name_ja": "多良間村 ゴミの正しい分け方・出し方",
+  "source_name_en": "Tarama Village garbage sorting guide",
+  "put_out_ja": "収集日の朝8時30分までに出してください。",
+  "put_out_en": "Put it out by 8:30 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もえないごみ（缶・ペットボトル・ビン・陶磁器）・危険ごみ（午後回収）",
+      "label_en": "Non-burnable (cans, PET bottles, bottles, pottery) and dangerous waste, collected in the afternoon"
+    }
+  ],
+  "notes_ja": "新聞紙・段ボール類は雨の日は出さないでください。粗大ごみは各自でクリーンセンターへ搬入します。",
+  "notes_en": "Do not put out newspaper or cardboard on rainy days. Take oversized items to the Clean Center yourself.",
+  "areas": [
+    {
+      "id": "tarama-all",
+      "name_ja": "村内全域",
+      "days_raw": {
+        "burn": "月・水・金",
+        "unburn": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole village"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 1
 }

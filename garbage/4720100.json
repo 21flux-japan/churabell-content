@@ -683,6 +683,7 @@
     {
       "id": "naha-010",
       "name_ja": "字真地",
+      "name_en": "Aza Maaji (Mawashi)",
       "days_raw": {
         "burn": "月曜日、木曜日",
         "unburn": "第2・4火曜日",
@@ -2382,6 +2383,7 @@
     {
       "id": "naha-034",
       "name_ja": "字田原",
+      "name_en": "Aza Tabaru (Oroku)",
       "days_raw": {
         "burn": "月曜日、木曜日",
         "unburn": "第2・4火曜日",
@@ -2523,6 +2525,7 @@
     {
       "id": "naha-036",
       "name_ja": "池端町",
+      "name_en": "Ikehata-cho (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",
@@ -2948,6 +2951,7 @@
     {
       "id": "naha-042",
       "name_ja": "大中町1〜2丁目",
+      "name_en": "Onaka-cho 1-2-chome (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",
@@ -3018,6 +3022,7 @@
     {
       "id": "naha-043",
       "name_ja": "大名町1〜3丁目",
+      "name_en": "Ona-cho 1-3-chome (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",
@@ -3301,6 +3306,7 @@
     {
       "id": "naha-047",
       "name_ja": "金城1〜5丁目",
+      "name_en": "Kanagusuku 1-5-chome (Oroku)",
       "days_raw": {
         "burn": "月曜日、木曜日",
         "unburn": "第2・4火曜日",
@@ -3371,6 +3377,7 @@
     {
       "id": "naha-048",
       "name_ja": "金城町1〜4丁目",
+      "name_en": "Kinjo-cho 1-4-chome (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",
@@ -3441,6 +3448,7 @@
     {
       "id": "naha-049",
       "name_ja": "鏡原町",
+      "name_en": "Kyohara-cho (Oroku)",
       "days_raw": {
         "burn": "月曜日、木曜日",
         "unburn": "第2・4火曜日",
@@ -4361,6 +4369,7 @@
     {
       "id": "naha-062",
       "name_ja": "寒川町1〜2丁目",
+      "name_en": "Samukawa-cho 1-2-chome (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",
@@ -4926,6 +4935,7 @@
     {
       "id": "naha-070",
       "name_ja": "高良1〜3丁目",
+      "name_en": "Takara 1-3-chome (Oroku)",
       "days_raw": {
         "burn": "月曜日、木曜日",
         "unburn": "第2・4火曜日",
@@ -4996,6 +5006,7 @@
     {
       "id": "naha-071",
       "name_ja": "田原1〜4丁目",
+      "name_en": "Tabaru 1-4-chome (Oroku)",
       "days_raw": {
         "burn": "月曜日、木曜日",
         "unburn": "第2・4火曜日",
@@ -5350,6 +5361,7 @@
     {
       "id": "naha-076",
       "name_ja": "汀良町1〜3丁目",
+      "name_en": "Tera-cho 1-3-chome (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",
@@ -5420,6 +5432,7 @@
     {
       "id": "naha-077",
       "name_ja": "当蔵町1〜3丁目",
+      "name_en": "Tonokura-cho 1-3-chome (Shuri)",
       "days_raw": {
         "burn": "火曜日、金曜日",
         "unburn": "第2・4月曜日",

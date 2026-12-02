@@ -2,12 +2,399 @@
   "code": "4732700",
   "name_en": "Kitanakagusuku",
   "name_ja": "北中城村",
-  "source_url": "https://www.vill.kitanakagusuku.lg.jp/kurashi/gomi/index.html",
+  "source_url": "https://www.vill.kitanakagusuku.lg.jp/kurashi/gomi/472.html",
+  "coverage": "full",
+  "source_updated": "2018-04-20",
+  "source_name_ja": "北中城村 ごみの収集日（収集区域と収集曜日の一覧）",
+  "source_name_en": "Kitanakagusuku Village collection days by area",
+  "put_out_ja": "収集日の朝8時30分までに門口に出してください。団地・アパートは敷地内の所定の場所です。",
+  "put_out_en": "Put it out at your gate by 8:30 on the collection morning. Apartments use the set spot on site.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "燃やすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃やさないごみ・有害・危険ごみ",
+      "label_en": "Non-burnable, hazardous and dangerous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    }
+  ],
+  "areas": [
+    {
+      "id": "kitanaka-01",
+      "name_ja": "島袋・比嘉",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "火",
+        "recycle": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Shimabuku / Higa"
+    },
+    {
+      "id": "kitanaka-02",
+      "name_ja": "熱田・和仁屋・瑞慶覧",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Atsuta / Waniya / Zukeran"
+    },
+    {
+      "id": "kitanaka-03",
+      "name_ja": "仲順・渡口・屋宜原・美崎",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "水",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Chunjun / Toguchi / Yagibaru / Misaki"
+    },
+    {
+      "id": "kitanaka-04",
+      "name_ja": "喜舎場",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kishaba"
+    },
+    {
+      "id": "kitanaka-05",
+      "name_ja": "荻道・大城",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "土",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Ogido / Ogusuku"
+    },
+    {
+      "id": "kitanaka-06",
+      "name_ja": "石平",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "木",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Ishihira"
+    },
+    {
+      "id": "kitanaka-07",
+      "name_ja": "安谷屋",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "金",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Adaniya"
+    },
+    {
+      "id": "kitanaka-08",
+      "name_ja": "県営団地",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "金",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kitanaka-09",
+      "name_ja": "ライカム・アワセカントリーハイツ・アワセハイツ・アワセレイクビュー",
+      "days_raw": {
+        "burn": "火・土",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kitanaka-10",
+      "name_ja": "パークサイド・ベルエアー・大西テラスハイツ",
+      "days_raw": {
+        "burn": "月・金",
+        "unburn": "水",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 10
 }

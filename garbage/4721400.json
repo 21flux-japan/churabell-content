@@ -2,14 +2,835 @@
   "code": "4721400",
   "name_en": "Miyakojima",
   "name_ja": "宮古島市",
-  "source_url": "https://www.city.miyakojima.lg.jp/kurashi/seikatsu/gomi/2021-0903-1022-263.html",
+  "source_url": "https://www.city.miyakojima.lg.jp/kurashi/seikatsu/gomi/files/iiiiii.pdf",
+  "source_page": "https://www.city.miyakojima.lg.jp/kurashi/seikatsu/gomi/2021-0903-1022-263.html",
+  "coverage": "partial",
+  "source_updated": "2026-04-01",
+  "source_name_ja": "宮古島市 家庭ごみの分け方・出し方（令和8年度版 地域別収集曜日一覧）",
+  "source_name_en": "Miyakojima City household garbage guide (FY2026 collection days by area)",
+  "put_out_ja": "夜から出さず、指定日の朝8時30分までに出してください。日曜と1月1日から3日は休みです。",
+  "put_out_en": "Do not put it out the night before. Put it out by 8:30 on the collection morning. No collection on Sundays or 1 to 3 January.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "燃やせるごみ（指定袋）",
+      "label_en": "Burnable (city bags)"
+    },
+    {
+      "id": "pet",
+      "label_ja": "資源ごみ（ペットボトル・廃食油）",
+      "label_en": "Recyclables: PET bottles and cooking oil"
+    },
+    {
+      "id": "paper",
+      "label_ja": "資源ごみ（新聞・雑誌・段ボール・牛乳パック・容器包装紙類）",
+      "label_en": "Recyclables: paper and cartons"
+    }
+  ],
+  "areas": [
+    {
+      "id": "miyako-hirara-a1",
+      "name_ja": "平良A1（南西里1区・南西里2区・北西里 他（地図参照））",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara A1"
+    },
+    {
+      "id": "miyako-hirara-a2",
+      "name_ja": "平良A2（神屋・大三俵1区・大三俵2区・上角・出口・前比屋 他（地図参照））",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara A2"
+    },
+    {
+      "id": "miyako-hirara-a3",
+      "name_ja": "平良A3（大原2区・馬場・東 他（地図参照））",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara A3"
+    },
+    {
+      "id": "miyako-hirara-a4",
+      "name_ja": "平良A4（公式の地図参照）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara A4"
+    },
+    {
+      "id": "miyako-hirara-a5",
+      "name_ja": "平良A5（公式の地図参照）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara A5"
+    },
+    {
+      "id": "miyako-hirara-b1",
+      "name_ja": "平良B1（西原・大浦・島尻・大神・狩俣・池間・南静園）",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara B1"
+    },
+    {
+      "id": "miyako-hirara-b2",
+      "name_ja": "平良B2（旭・高阿良・保里2区・東川根1区 他（地図参照））",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara B2"
+    },
+    {
+      "id": "miyako-hirara-b3",
+      "name_ja": "平良B3（七原・地盛・山中・野原越・盛加・細竹・宮原・高野・添道・福山 他（地図参照））",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara B3"
+    },
+    {
+      "id": "miyako-hirara-b4",
+      "name_ja": "平良B4（東川根2区・東川根4区 他（地図参照））",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara B4"
+    },
+    {
+      "id": "miyako-hirara-b5",
+      "name_ja": "平良B5（仲屋・仲保屋・荷川取・下崎・成川 他（地図参照））",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirara B5"
+    },
+    {
+      "id": "miyako-gusukube-a1",
+      "name_ja": "城辺A1（保良・七又・吉野・加治道・皆福・福東・福中）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Gusukube A1"
+    },
+    {
+      "id": "miyako-gusukube-a2",
+      "name_ja": "城辺A2（比嘉・長北・長中・長南・吉田・西西・西中）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Gusukube A2"
+    },
+    {
+      "id": "miyako-gusukube-b1",
+      "name_ja": "城辺B1（福西・福北・福南・西東・仲原・新城）",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Gusukube B1"
+    },
+    {
+      "id": "miyako-gusukube-b2",
+      "name_ja": "城辺B2（砂川・友利・上区・下南（花切））",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Gusukube B2"
+    },
+    {
+      "id": "miyako-irabu-a",
+      "name_ja": "伊良部A地区（伊良部・仲地・国仲・長浜・佐和田・サシバの里）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Irabu A"
+    },
+    {
+      "id": "miyako-irabu-b",
+      "name_ja": "伊良部B地区（池間添・前里添）",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Irabu B"
+    },
+    {
+      "id": "miyako-shimoji-a",
+      "name_ja": "下地A地区（与那覇・上地・洲鎌・来間）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Shimoji A"
+    },
+    {
+      "id": "miyako-shimoji-b",
+      "name_ja": "下地B地区（入江・嘉手苅・高千穂・川満）",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Shimoji B"
+    },
+    {
+      "id": "miyako-ueno-a",
+      "name_ja": "上野A地区（上野・名加山・宮国・大嶺）",
+      "days_raw": {
+        "burn": "月・水・金",
+        "cans": "火（第1・3・5週）",
+        "metal": "火（第2・4・6週）",
+        "pet": "木",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Ueno A"
+    },
+    {
+      "id": "miyako-ueno-b",
+      "name_ja": "上野B地区（新里・高田・豊原・野原・千代田）",
+      "days_raw": {
+        "burn": "火・木・土",
+        "cans": "月（第1・3・5週）",
+        "metal": "月（第2・4・6週）",
+        "pet": "水",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Ueno B"
+    }
+  ],
+  "coverage_note_ja": "カンと、金物・ビン・危険ごみ・乾電池は、市のカレンダーの「第1・3・5週」「第2・4・6週」で決まるため、ここでは表示していません。市の収集曜日カレンダーで確認してください。粗大ごみ・有害ごみ・剪定枝葉の曜日も公式PDFで確認してください。平良地区の区分は公式の地図で確認してください。",
+  "coverage_note_en": "Cans, and metal, bottles, dangerous waste and batteries, follow the city calendar weeks (weeks 1, 3, 5 or 2, 4, 6), so they are not shown here. Check the city collection calendar. Check oversized, hazardous and garden waste days in the official PDF too. For Hirara, the area split is shown on the official map.",
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "宮古島市 ごみの分別・収集日",
-  "source_name_en": "Miyakojima City sorting and collection days",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 20
 }

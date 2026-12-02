@@ -3,13 +3,179 @@
   "name_en": "Tomigusuku",
   "name_ja": "豊見城市",
   "source_url": "https://www.city.tomigusuku.lg.jp/material/files/group/13/tomigusukucity_garbage_guidebook.pdf",
+  "coverage": "full",
+  "source_updated": "2025-04-14",
+  "source_name_ja": "豊見城市 ごみガイドブック（収集日と区域）",
+  "source_name_en": "Tomigusuku City garbage guidebook (collection days and areas)",
+  "put_out_ja": "夜から出さず、指定日の朝8時30分までに出してください。",
+  "put_out_en": "Do not put it out the night before. Put it out by 8:30 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ・危険ごみ",
+      "label_en": "Non-burnable and dangerous"
+    },
+    {
+      "id": "cans",
+      "label_ja": "資源ごみ（缶類・びん類）",
+      "label_en": "Recyclables: cans and bottles"
+    },
+    {
+      "id": "paper",
+      "label_ja": "資源ごみ（紙類・ペットボトル類）",
+      "label_en": "Recyclables: paper and PET bottles"
+    }
+  ],
+  "areas": [
+    {
+      "id": "tomi-a",
+      "name_ja": "A地区 豊見城（県道7号線東側）、高安の一部、根差部、嘉数、豊見城ニュータウン、真玉橋、金良、長堂、饒波の一部",
+      "days_raw": {
+        "burn": "月・木曜日",
+        "unburn": "第1・第3火曜日",
+        "cans": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tomi-b",
+      "name_ja": "B地区 高安の一部、饒波の一部、豊見城団地、県営豊見城団地、平良、高嶺、上田（市道25号線東側）、渡嘉敷、保栄茂、翁長、渡橋名の一部、豊崎",
+      "days_raw": {
+        "burn": "火・金曜日",
+        "unburn": "第1・第3水曜日",
+        "cans": "水曜日",
+        "paper": "土曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tomi-c",
+      "name_ja": "C地区 豊見城（県道7号線西側）、宜保、我那覇、名嘉地、田頭、瀬長、与根、伊良波、座安、渡橋名の一部、上田（市道25号線西側）",
+      "days_raw": {
+        "burn": "水・土曜日",
+        "unburn": "第1・第3月曜日",
+        "cans": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "coverage_note_ja": "「一部」とある地域は、地区が分かれています。どちらか分からない場合は環境課（098-850-5520）に確認してください。",
+  "coverage_note_en": "Places marked as split (\"一部\") belong to more than one district. If unsure, ask the city environment section (098-850-5520).",
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "豊見城市 ごみガイドブック",
-  "source_name_en": "Tomigusuku City garbage guidebook",
-  "coverage_note_ja": "公式ガイドブックにA・B・C区域の表がありますが、PDFの列がこちらでははっきり分かれず、曜日は掲載していません。公式ガイドブックを見てください。",
-  "coverage_note_en": "The official guidebook has an A, B and C area table, but the PDF columns could not be split reliably here, so days are not listed. Use the official guidebook."
+  "area_count": 3
 }

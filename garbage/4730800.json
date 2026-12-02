@@ -2,12 +2,271 @@
   "code": "4730800",
   "name_en": "Motobu",
   "name_ja": "本部町",
-  "source_url": "https://www.town.motobu.okinawa.jp/doc/2024082800011/",
+  "source_url": "https://www.town.motobu.okinawa.jp/doc/2024082800011/file_contents/gomi.pdf",
+  "source_page": "https://www.town.motobu.okinawa.jp/doc/2024082800011/",
+  "coverage": "full",
+  "source_updated": "2024-08-28",
+  "source_name_ja": "本部町 各区ゴミ出し日・分別の仕方",
+  "source_name_en": "Motobu Town collection days by district and sorting guide",
+  "put_out_ja": "収集日の朝8時までに出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないごみ",
+      "label_en": "Non-burnable"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ（申込み制）",
+      "label_en": "Oversized (apply first)"
+    },
+    {
+      "id": "hazard",
+      "label_ja": "有害・危険ごみ",
+      "label_en": "Hazardous and dangerous"
+    },
+    {
+      "id": "metal",
+      "label_ja": "資源化物（鉄・アルミ類・ビン・ガラス）",
+      "label_en": "Recyclables: metal, cans, bottles and glass"
+    },
+    {
+      "id": "pet",
+      "label_ja": "資源化物（ペットボトル・古紙類・古着等）",
+      "label_en": "Recyclables: PET bottles, paper and old clothes"
+    },
+    {
+      "id": "tray",
+      "label_ja": "資源化物（食品トレイ 白色）",
+      "label_en": "Recyclables: white food trays"
+    }
+  ],
+  "areas": [
+    {
+      "id": "motobu-a",
+      "name_ja": "A区域（浦崎・古島・謝花・北里・嘉津宇・具志堅・新里・備瀬・石川・山川・豊原）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "oversize": "火",
+        "hazard": "木",
+        "metal": "木",
+        "pet": "火",
+        "tray": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "metal": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Area A: Urasaki / Furujima / Jahana / Kitazato / Katsuu / Gushiken / Shinzato / Bise / Ishikawa / Yamagawa / Toyohara"
+    },
+    {
+      "id": "motobu-b",
+      "name_ja": "B区域（谷茶・渡久地・東・大嘉陽・伊豆味・並里・伊野波・山里・野原・浜元・大堂・瀬底の一部（水納島））",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "月",
+        "oversize": "水",
+        "hazard": "月",
+        "metal": "月",
+        "pet": "水",
+        "tray": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "metal": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "motobu-c",
+      "name_ja": "C区域（瀬底・崎本部・健堅・辺名地・大浜）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "oversize": "金",
+        "hazard": "木",
+        "metal": "木",
+        "pet": "火",
+        "tray": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "metal": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "pet": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "tray": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Area C: Sesoko / Sakimotobu / Kenken / Henachi / Ohama"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 3
 }

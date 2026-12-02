@@ -3,13 +3,1323 @@
   "name_en": "Uruma",
   "name_ja": "うるま市",
   "source_url": "https://www.city.uruma.lg.jp/1006004000/contents/9240.html",
-  "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
+  "coverage": "full",
+  "source_updated": "2023-12-07",
   "source_name_ja": "うるま市 地域別ごみ収集曜日一覧表",
   "source_name_en": "Uruma City collection days by area",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "put_out_ja": "収集日当日の朝8時までに出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もえないごみ・有害ごみ",
+      "label_en": "Non-burnable and hazardous"
+    },
+    {
+      "id": "petcan",
+      "label_ja": "缶・ペットボトル",
+      "label_en": "Cans and PET bottles"
+    },
+    {
+      "id": "paper",
+      "label_ja": "古紙・衣類・ビン",
+      "label_en": "Paper, clothing and glass bottles"
+    }
+  ],
+  "areas": [
+    {
+      "id": "uruma-001",
+      "name_ja": "A地区 平良川一部、兼箇段、上平良川一部、喜屋武一部、志林川一部、赤道一部、新赤道、江洲一部、栄野比一部、川崎一部、西原一部、安慶名一部、米原、高江洲一部",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第2・4火",
+        "petcan": "火",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "具志川地域",
+      "office_en": "Gushikawa",
+      "detail_ja": "同じ字でも県道を境に収集地域が分かれている地域があります（「一部」）。詳しくは環境課（098-973-5594）に確認してください。"
+    },
+    {
+      "id": "uruma-002",
+      "name_ja": "B地区 前原、喜仲、上平良川一部、平良川一部、具志川一部、志林川一部、喜屋武一部、田場一部、川田、塩屋、大田一部、上江洲一部、豊原、高江洲一部、赤道一部、宮里、江洲一部、仲嶺",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・4水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "office": "具志川地域",
+      "office_en": "Gushikawa",
+      "detail_ja": "同じ字でも県道を境に収集地域が分かれている地域があります（「一部」）。詳しくは環境課（098-973-5594）に確認してください。"
+    },
+    {
+      "id": "uruma-003",
+      "name_ja": "C地区 具志川一部、西原一部、大田一部、みどり町1丁目～6丁目、田場一部、昆布、天願、栄野比一部、安慶名一部、平良川一部、川崎一部、宇堅、赤野",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第2・4木",
+        "petcan": "木",
+        "paper": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "office": "具志川地域",
+      "office_en": "Gushikawa",
+      "detail_ja": "同じ字でも県道を境に収集地域が分かれている地域があります（「一部」）。詳しくは環境課（098-973-5594）に確認してください。"
+    },
+    {
+      "id": "uruma-004",
+      "name_ja": "A地区 東山2丁目、港区（赤崎1.2.3丁目、白浜1丁目）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第2・4水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-005",
+      "name_ja": "B地区 東山1丁目、東山本町",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・4水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Ishikawa B: Agariyama 1-chome / Agariyamamotomachi",
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-006",
+      "name_ja": "C地区 宮前区（石川1丁目）、松島区",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第1・3火",
+        "petcan": "火",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-007",
+      "name_ja": "D地区 中央区、城北（南栄通り北側）、南栄区（南栄通り北側、白浜2丁目）",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第2・4月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-008",
+      "name_ja": "E地区 南栄区（南栄通り南側）、城北区（南栄通り南側）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第2・4月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-009",
+      "name_ja": "F地区 曙区（曙1.2.3丁目）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-010",
+      "name_ja": "G地区 美原区、東恩納区、前原区（サンエー前わかば通りより東側）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-011",
+      "name_ja": "H地区 前原区（サンエー前わかば通りより西側）、伊波区（福祉センター消防坂通り～山城サワフジ東側）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-012",
+      "name_ja": "I地区 伊波区（福祉センター消防坂通り～山城サワフジ西側）、山城区、嘉手苅区、県営伊波団地",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第1・3月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "石川地域",
+      "office_en": "Ishikawa"
+    },
+    {
+      "id": "uruma-013",
+      "name_ja": "A地区 屋慶名（東）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro A: Yakena (east)",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-014",
+      "name_ja": "A地区 屋慶名（西下）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第1・3月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro A: Yakena (west, lower)",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-015",
+      "name_ja": "A地区 屋慶名（西上）",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第1・3月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro A: Yakena (west, upper)",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-016",
+      "name_ja": "B地区 饒辺、安勢理",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3火",
+        "petcan": "火",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro B: Nohen / Aseri",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-017",
+      "name_ja": "B地区 西原、与那城",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第1・3火",
+        "petcan": "火",
+        "paper": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro B: Nishihara / Yonashiro",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-018",
+      "name_ja": "C地区 桃原、上原、平安座",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro C: Tobaru / Uehara / Henza",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-019",
+      "name_ja": "C地区 照間、宮城、池味、伊計",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonashiro C: Teruma / Miyagi / Ikemi / Ikei",
+      "office": "与那城地域",
+      "office_en": "Yonashiro"
+    },
+    {
+      "id": "uruma-020",
+      "name_ja": "D地区 平敷屋（上）",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren D: Heshikiya (upper)",
+      "office": "勝連地域",
+      "office_en": "Katsuren",
+      "detail_ja": "新里商店、平敷屋売店向かいの真栄里商店の通り、旧盛根商店までは平敷屋（上）の区域です。"
+    },
+    {
+      "id": "uruma-021",
+      "name_ja": "D地区 平敷屋（下）",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第1・3水",
+        "petcan": "水",
+        "paper": "土"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren D: Heshikiya (lower)",
+      "office": "勝連地域",
+      "office_en": "Katsuren"
+    },
+    {
+      "id": "uruma-022",
+      "name_ja": "E地区 南風原",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "第1・3月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren E: Haebaru",
+      "office": "勝連地域",
+      "office_en": "Katsuren"
+    },
+    {
+      "id": "uruma-023",
+      "name_ja": "E地区 浜・比嘉",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第1・3月",
+        "petcan": "月",
+        "paper": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren E: Hama / Higa",
+      "office": "勝連地域",
+      "office_en": "Katsuren"
+    },
+    {
+      "id": "uruma-024",
+      "name_ja": "F地区 内間",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "第1・3金",
+        "petcan": "金",
+        "paper": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren F: Uchima",
+      "office": "勝連地域",
+      "office_en": "Katsuren",
+      "detail_ja": "与勝高校、BG海洋センター周辺と、旧勝連幼稚園の通り及び周辺は内間区域です。"
+    },
+    {
+      "id": "uruma-025",
+      "name_ja": "F地区 平安名",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "第1・3金",
+        "petcan": "金",
+        "paper": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren F: Henna",
+      "office": "勝連地域",
+      "office_en": "Katsuren"
+    },
+    {
+      "id": "uruma-026",
+      "name_ja": "G地区 津堅",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水（月2回、どの週かは公式表に記載なし）",
+        "petcan": "水",
+        "paper": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Katsuren G: Tsuken",
+      "office": "勝連地域",
+      "office_en": "Katsuren",
+      "detail_ja": "津堅のもえないごみ・有害ごみは「月2回・水曜」とだけ書かれています。どの週かは環境課（098-973-5594）に確認してください。"
+    }
+  ],
+  "notes_ja": "古紙類は紙ひもで十字にしばって出してください。ペットボトルはふたとラベルを外してください。",
+  "notes_en": "Tie old paper in a cross with paper string. Take caps and labels off PET bottles.",
+  "checked": "2026-12-02",
+  "area_count": 26
 }

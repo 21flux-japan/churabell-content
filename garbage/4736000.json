@@ -3,11 +3,71 @@
   "name_en": "Izena",
   "name_ja": "伊是名村",
   "source_url": "https://vill.izena.okinawa.jp/userfiles/files/page/lifeevent/residence/gomi_poster.pdf",
+  "coverage": "full",
+  "source_updated": "2026-10-28",
+  "source_name_ja": "伊是名村 家庭ごみの正しい分け方・出し方",
+  "source_name_en": "Izena Village household garbage sorting poster",
+  "put_out_ja": "朝8時30分までに出してください。",
+  "put_out_en": "Put it out by 8:30 in the morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないごみ・粗大ごみ・有害・危険ごみ",
+      "label_en": "Non-burnable, oversized, hazardous and dangerous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源化物（ダンボール・缶・ペットボトル・ビン類）",
+      "label_en": "Recyclables: cardboard, cans, PET bottles and bottles"
+    }
+  ],
+  "notes_ja": "どのごみも村指定のシールを貼って出します。土曜・日曜と年末年始（12月30日から1月3日）は収集しません。台風の時は出さないでください。ダンボールは雨の日は次回に出してください。草木はリサイクルセンターへ持ち込みます。",
+  "notes_en": "Every bag needs the village sticker. No collection on Saturdays, Sundays or from 30 December to 3 January. Do not put garbage out during typhoons. Keep cardboard for the next collection if it rains. Take grass and branches to the recycling center.",
+  "areas": [
+    {
+      "id": "izena-all",
+      "name_ja": "村内全域",
+      "days_raw": {
+        "burn": "月・水・金",
+        "unburn": "火",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole village"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 1
 }

@@ -2,14 +2,86 @@
   "code": "4735300",
   "name_en": "Tokashiki",
   "name_ja": "渡嘉敷村",
-  "source_url": "https://www.vill.tokashiki.okinawa.jp/gomi_search/chikubetsu/index.html",
+  "source_url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/3/202605gomi.pdf",
+  "source_page": "https://www.vill.tokashiki.okinawa.jp/gomi_search/chikubetsu/index.html",
+  "coverage": "full",
+  "source_updated": "2026-04-16",
+  "source_name_ja": "渡嘉敷村ゴミの正しい分け方・出し方（2026年5月版）",
+  "source_name_en": "Tokashiki Village garbage sorting poster, May 2026",
+  "put_out_ja": "朝8時30分までに出してください。",
+  "put_out_en": "Put it out by 8:30 in the morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "paper",
+      "label_ja": "資源ごみ（布・古着・紙類）",
+      "label_en": "Recyclables: cloth, old clothes and paper"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "資源ごみ（缶・ペットボトル・ビン）・もやさないごみ",
+      "label_en": "Recyclables (cans, PET bottles, bottles) and non-burnable"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ（処理券が必要）",
+      "label_en": "Oversized items (ticket needed)"
+    }
+  ],
+  "notes_ja": "布・紙類は雨の日は次回に出してください。粗大ごみは処理券（300円または600円）を貼って出します。0のつく日（村民清掃活動日）の翌平日も収集日です。問い合わせはクリーンセンター（098-987-3610）です。",
+  "notes_en": "On rainy days, keep cloth and paper for the next collection. Oversized items need a 300 or 600 yen ticket. The weekday after each day ending in 0 (village clean-up day) is also a collection day. Contact the Clean Center (098-987-3610).",
+  "areas": [
+    {
+      "id": "tokashiki-all",
+      "name_ja": "村内全域",
+      "days_raw": {
+        "burn": "月・金",
+        "paper": "火",
+        "unburn": "水",
+        "oversize": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole village"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "渡嘉敷村 地域別収集日検索",
-  "source_name_en": "Tokashiki Village collection-day search by area",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 1
 }

@@ -2,14 +2,118 @@
   "code": "4731300",
   "name_en": "Ginoza",
   "name_ja": "宜野座村",
-  "source_url": "https://www.vill.ginoza.okinawa.jp/mokuteki/gomidashi/index.html",
+  "source_url": "https://www.vill.ginoza.okinawa.jp/material/files/group/5/77830761.pdf",
+  "source_page": "https://www.vill.ginoza.okinawa.jp/mokuteki/gomidashi/shushubi/search.html",
+  "coverage": "full",
+  "source_updated": "2025-04-01",
+  "source_name_ja": "宜野座村 令和7年度版 家庭ごみ収集カレンダー",
+  "source_name_en": "Ginoza Village household garbage calendar, FY2025",
+  "put_out_ja": "収集日の午前8時までに出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "可燃ごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "不燃ごみ（缶・鉄・陶器類）",
+      "label_en": "Non-burnable: cans, metal and pottery"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "ビン・ペットボトル・電池・蛍光灯・紙類",
+      "label_en": "Bottles, PET bottles, batteries, fluorescent tubes and paper"
+    }
+  ],
+  "notes_ja": "日曜日と1月1日から3日は収集しません。令和8年度からの村の収集運搬業務仕様書でも同じ曜日です。粗大ごみは村民生活課で申し込み、処理券（300円）を貼って出します。午前8時に暴風警報が出ている日は収集しません。",
+  "notes_en": "No collection on Sundays or 1 to 3 January. The village collection contract from FY2026 lists the same days. For oversized items, apply at the village office and attach a 300 yen ticket. No collection if a storm warning is still in effect at 8:00.",
+  "areas": [
+    {
+      "id": "ginoza-a",
+      "name_ja": "松田・宜野座",
+      "days_raw": {
+        "burn": "月・金",
+        "unburn": "第1・3・5水",
+        "bottle": "第2・4水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Matsuda / Ginoza"
+    },
+    {
+      "id": "ginoza-b",
+      "name_ja": "惣慶・福山・漢那・城原",
+      "days_raw": {
+        "burn": "火・土",
+        "unburn": "第1・3・5木",
+        "bottle": "第2・4木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "source_name_ja": "宜野座村 ごみの出し方を検索する",
-  "source_name_en": "Ginoza Village how-to-put-out search",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 2
 }

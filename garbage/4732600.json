@@ -2,12 +2,733 @@
   "code": "4732600",
   "name_en": "Chatan",
   "name_ja": "北谷町",
-  "source_url": "https://www.chatan.jp/seikatsuguide/gomi_recycle/shushu/shushubi.html",
+  "source_url": "https://www.chatan.jp/seikatsuguide/gomi_recycle/bumbetsu/bumbetsu_dashikata.files/R8all.pdf",
+  "source_page": "https://www.chatan.jp/seikatsuguide/gomi_recycle/bumbetsu/bumbetsu_dashikata.html",
+  "coverage": "full",
+  "source_updated": "2026-03",
+  "source_name_ja": "北谷町 ごみパンフレット（令和8年3月第10版）家庭ごみ収集曜日",
+  "source_name_en": "Chatan Town garbage pamphlet (March 2026) household collection days",
+  "put_out_ja": "収集日の午前8時30分までに、戸建ては門前、集合住宅は指定の場所に出してください。",
+  "put_out_en": "Put it out by 8:30 on the collection day: at your gate for houses, or at the set spot for apartments.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "燃やせるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃やせないごみ・有害ごみ",
+      "label_en": "Non-burnable and hazardous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    }
+  ],
+  "notes_ja": "粗大ごみと草木は申込制です。指定された日に出してください。場所によっては、お住まいの行政区と異なる曜日に収集することがあります。",
+  "notes_en": "Oversized items and garden waste need an application. Put them out on the day you are given. Some spots near district borders have different days.",
+  "areas": [
+    {
+      "id": "chatan-01",
+      "name_ja": "上勢区",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "金",
+        "recycle": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chatan-02",
+      "name_ja": "桃原区",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "金",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Tobaru"
+    },
+    {
+      "id": "chatan-03",
+      "name_ja": "栄口区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "火",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chatan-04",
+      "name_ja": "桑江区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Kuwae"
+    },
+    {
+      "id": "chatan-05",
+      "name_ja": "謝苅区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "月",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Jagaru"
+    },
+    {
+      "id": "chatan-06",
+      "name_ja": "北玉区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "水",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chatan-07",
+      "name_ja": "宇地原区",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chatan-08",
+      "name_ja": "北前区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Kitamae"
+    },
+    {
+      "id": "chatan-09",
+      "name_ja": "宮城区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "火",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Miyagi"
+    },
+    {
+      "id": "chatan-10",
+      "name_ja": "砂辺区",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "月",
+        "recycle": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Sunabe"
+    },
+    {
+      "id": "chatan-11",
+      "name_ja": "美浜区、桑江1丁目、伊平1、2丁目",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Mihama / Kuwae 1-chome / Ihei 1-2-chome",
+      "detail_ja": "役場周辺の桑江伊平区画整理地区は美浜区になります。"
+    },
+    {
+      "id": "chatan-12",
+      "name_ja": "美浜ハイツ",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "月",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Mihama Heights"
+    },
+    {
+      "id": "chatan-13",
+      "name_ja": "町営栄口",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chatan-14",
+      "name_ja": "町営砂辺",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Sunabe town housing"
+    },
+    {
+      "id": "chatan-15",
+      "name_ja": "県営砂辺",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Sunabe prefectural housing"
+    },
+    {
+      "id": "chatan-16",
+      "name_ja": "県営北谷",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Chatan prefectural housing"
+    },
+    {
+      "id": "chatan-17",
+      "name_ja": "県営桑江",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kuwae prefectural housing"
+    },
+    {
+      "id": "chatan-18",
+      "name_ja": "県営美浜",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Mihama prefectural housing"
+    },
+    {
+      "id": "chatan-19",
+      "name_ja": "アルトゥーレ美浜",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "木",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 19
 }

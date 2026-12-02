@@ -2,12 +2,86 @@
   "code": "4735900",
   "name_en": "Iheya",
   "name_ja": "伊平屋村",
-  "source_url": "https://www.vill.iheya.okinawa.jp/soshiki/5/3642.html",
+  "source_url": "https://www.vill.iheya.okinawa.jp/uploaded/life/3642_6527_misc.pdf",
+  "source_page": "https://www.vill.iheya.okinawa.jp/soshiki/5/3642.html",
+  "coverage": "full",
+  "source_updated": "2026-05-01",
+  "source_name_ja": "伊平屋村 家庭ゴミの正しい分け方・出し方（2026年4月から）",
+  "source_name_en": "Iheya Village household garbage guide, from April 2026",
+  "put_out_ja": "朝9時までに出してください。もやすゴミは各家庭の玄関前、もやさないゴミは各ゴミステーションです。",
+  "put_out_en": "Put it out by 9:00. Burnable goes at your front door; non-burnable goes to the garbage station.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすゴミ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないゴミ",
+      "label_en": "Non-burnable"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ゴミ",
+      "label_en": "Recyclables"
+    },
+    {
+      "id": "hazard",
+      "label_ja": "ゆうがい・きけんゴミ",
+      "label_en": "Hazardous and dangerous"
+    }
+  ],
+  "notes_ja": "年末年始（12月31日から1月3日）、祝日、台風や暴風時は収集しません。月曜が祝日の場合は木曜日が次の収集日です。粗大ゴミは収集せず、クリーンセンター（0980-46-2807）へ持ち込みます。",
+  "notes_en": "No collection from 31 December to 3 January, on public holidays, or during typhoons and storms. If Monday is a holiday, the next collection is Thursday. Oversized items are not collected; take them to the Clean Center (0980-46-2807).",
+  "areas": [
+    {
+      "id": "iheya-all",
+      "name_ja": "村内全域",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水",
+        "recycle": "水",
+        "hazard": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole village"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 1
 }

@@ -2,12 +2,327 @@
   "code": "4732800",
   "name_en": "Nakagusuku",
   "name_ja": "中城村",
-  "source_url": "https://www.vill.nakagusuku.okinawa.jp/kurashi/gomi/bunbetsu/kateigomi/",
+  "source_url": "https://www.vill.nakagusuku.okinawa.jp/userfiles/files/autoupload/page/2026/02/VkxUpYr3Ukjn.pdf",
+  "source_page": "https://www.vill.nakagusuku.okinawa.jp/kurashi/gomi/bunbetsu/kateigomi/",
+  "coverage": "full",
+  "source_updated": "2026-02-21",
+  "source_name_ja": "中城村 家庭ごみの正しい分け方・出し方（ごみの収集区域と収集日）",
+  "source_name_en": "Nakagusuku Village garbage guide (collection areas and days)",
+  "put_out_ja": "収集日の朝8時までに、一戸建ては門口、団地・アパートは敷地内の所定の場所に出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning: at your gate for houses, or at the set spot on site for apartments.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もえないごみ・危険ごみ",
+      "label_en": "Non-burnable and dangerous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    }
+  ],
+  "notes_ja": "粗大ごみは申込制です。収集日の前日午後4時までに住民生活課 生活環境係（098-895-2132）へ申し込んでください。回収は月1回の木曜日で、第1木曜は伊集・和宇慶・南浜・北浜・津覇、第2木曜は浜・奥間・県営団地・安里・当間、第3木曜は屋宜・添石・伊舎堂・県営第2団地・泊・久場、第4木曜は登又・サンヒルズタウン・新垣・北上原・南上原です。",
+  "notes_en": "Oversized items need an application by 16:00 the day before (village office, 098-895-2132). Pickup is one Thursday a month, set by district. See the official flyer for your Thursday.",
+  "areas": [
+    {
+      "id": "nakagusuku-01",
+      "name_ja": "伊集・和宇慶・南浜・北浜",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "火",
+        "recycle": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Iju / Wauke / Minamihama / Kitahama"
+    },
+    {
+      "id": "nakagusuku-02",
+      "name_ja": "津覇・浜",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "水",
+        "recycle": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nakagusuku-03",
+      "name_ja": "奥間・当間・屋宜・添石・県営団地",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "月",
+        "recycle": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nakagusuku-04",
+      "name_ja": "安里",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "水",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Asato"
+    },
+    {
+      "id": "nakagusuku-05",
+      "name_ja": "伊舎堂・泊・県営第2団地・久場",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "木",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nakagusuku-06",
+      "name_ja": "登又・サンヒルズタウン",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "木",
+        "recycle": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nakagusuku-07",
+      "name_ja": "新垣・北上原・南上原一部地域（資源ごみが木曜日の地域）",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "金",
+        "recycle": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "detail_ja": "南上原のうち資源ごみが木曜日の一部地域は、この区分です。境目は公式チラシの地図で確認してください。"
+    },
+    {
+      "id": "nakagusuku-08",
+      "name_ja": "南上原",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "金",
+        "recycle": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Minamiuebaru"
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 8
 }

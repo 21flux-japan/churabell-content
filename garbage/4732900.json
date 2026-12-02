@@ -3,13 +3,1213 @@
   "name_en": "Nishihara",
   "name_ja": "西原町",
   "source_url": "https://www.town.nishihara.okinawa.jp/garbage-day/search/search.php",
-  "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
+  "coverage": "full",
   "source_name_ja": "西原町 ごみの持ち出し日検索",
-  "source_name_en": "Nishihara Town collection-day search",
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "source_name_en": "Nishihara Town collection day search",
+  "put_out_ja": "指定日の朝8時30分までに、一戸建ては門口前、共同住宅は管理者の指定する場所に出してください。",
+  "put_out_en": "Put it out by 8:30 on the collection morning: at your gate for houses, or where the manager says for apartments.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もえない・危険ごみ",
+      "label_en": "Non-burnable and dangerous"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables"
+    }
+  ],
+  "notes_ja": "祝日も収集します。年始や一部のごみ収集はお休みします。",
+  "notes_en": "Collection continues on public holidays, except over New Year and for some types.",
+  "areas": [
+    {
+      "id": "nishihara-01",
+      "name_ja": "東崎",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Agarizaki"
+    },
+    {
+      "id": "nishihara-02",
+      "name_ja": "安室",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Amuro"
+    },
+    {
+      "id": "nishihara-03",
+      "name_ja": "池田",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Ikeda"
+    },
+    {
+      "id": "nishihara-04",
+      "name_ja": "上原",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Uehara"
+    },
+    {
+      "id": "nishihara-05",
+      "name_ja": "内間",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "月曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Uchima"
+    },
+    {
+      "id": "nishihara-06",
+      "name_ja": "内間団地",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "月曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Uchima housing complex"
+    },
+    {
+      "id": "nishihara-07",
+      "name_ja": "翁長",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Onaga"
+    },
+    {
+      "id": "nishihara-08",
+      "name_ja": "小那覇",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Onaha"
+    },
+    {
+      "id": "nishihara-09",
+      "name_ja": "掛保久",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kakeboku"
+    },
+    {
+      "id": "nishihara-10",
+      "name_ja": "嘉手苅",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kadekaru"
+    },
+    {
+      "id": "nishihara-11",
+      "name_ja": "兼久",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Kaneku"
+    },
+    {
+      "id": "nishihara-12",
+      "name_ja": "我謝",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Gaja"
+    },
+    {
+      "id": "nishihara-13",
+      "name_ja": "幸地",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Kochi"
+    },
+    {
+      "id": "nishihara-14",
+      "name_ja": "幸地高層住宅",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Kochi high-rise housing"
+    },
+    {
+      "id": "nishihara-15",
+      "name_ja": "幸地ハイツ",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Kochi Heights"
+    },
+    {
+      "id": "nishihara-16",
+      "name_ja": "小波津",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Kohatsu"
+    },
+    {
+      "id": "nishihara-17",
+      "name_ja": "小波津団地",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Kohatsu housing complex"
+    },
+    {
+      "id": "nishihara-18",
+      "name_ja": "小橋川",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "月曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Kobashigawa"
+    },
+    {
+      "id": "nishihara-19",
+      "name_ja": "呉屋",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Goya"
+    },
+    {
+      "id": "nishihara-20",
+      "name_ja": "坂田",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Sakata"
+    },
+    {
+      "id": "nishihara-21",
+      "name_ja": "坂田高層住宅",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Sakata high-rise housing"
+    },
+    {
+      "id": "nishihara-22",
+      "name_ja": "千原",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Senbaru"
+    },
+    {
+      "id": "nishihara-23",
+      "name_ja": "棚原",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Tanabaru"
+    },
+    {
+      "id": "nishihara-24",
+      "name_ja": "津花波",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "月曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Tsuhanaha"
+    },
+    {
+      "id": "nishihara-25",
+      "name_ja": "桃原",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Tobaru"
+    },
+    {
+      "id": "nishihara-26",
+      "name_ja": "徳佐田",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "火曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Tokusada"
+    },
+    {
+      "id": "nishihara-27",
+      "name_ja": "西原台団地",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "月曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Nishiharadai housing complex"
+    },
+    {
+      "id": "nishihara-28",
+      "name_ja": "西原団地",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "水曜日",
+        "recycle": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nishihara-29",
+      "name_ja": "西原ハイツ",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nishihara-30",
+      "name_ja": "平園",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "月曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Hirazono"
+    },
+    {
+      "id": "nishihara-31",
+      "name_ja": "美咲",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nishihara-32",
+      "name_ja": "与那城",
+      "days_raw": {
+        "burn": "火曜日・金曜日",
+        "unburn": "土曜日",
+        "recycle": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Yonagusuku"
+    }
+  ],
+  "checked": "2026-12-02",
+  "area_count": 32
 }

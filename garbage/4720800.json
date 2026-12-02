@@ -3,8 +3,6 @@
   "name_en": "Urasoe",
   "name_ja": "浦添市",
   "source_url": "https://www.city.urasoe.lg.jp/doc/61c1758f19e07b69c6d47df4/file_contents/file_20251211152818_1.pdf",
-  "checked": "2026-12-02",
-  "coverage": "partial",
   "source_page": "https://www.city.urasoe.lg.jp/doc/61c1758f19e07b69c6d47df4/",
   "source_name_ja": "浦添市 収集曜日一覧PDF",
   "source_name_en": "Urasoe City collection-day PDF",
@@ -12,8 +10,7 @@
   "put_out_en": "Put it out by 8:00 at your own front door.",
   "notes_ja": "公式PDFによると、日曜と1月1日から3日は収集しません。祝日は収集します。粗大ごみは予約が必要です。",
   "notes_en": "The official PDF says there is no collection on Sundays or 1 to 3 January. Collection continues on public holidays. Book oversized items first.",
-  "coverage_note_ja": "公式PDFから、4つの欄をはっきり読み取れた住所だけを掲載しています。同じ丁目でも通りや番地で曜日が違う場合があります。一覧にない場合は公式PDFを見てください。",
-  "coverage_note_en": "Only address rows where all four official columns could be read clearly from the city PDF are listed. Some streets in the same chome have different days. If your address is missing, use the official PDF.",
+  "coverage": "full",
   "categories": [
     {
       "id": "burn",
@@ -36,10 +33,12 @@
       "label_en": "Oversized (book first)"
     }
   ],
+  "coverage_note_ja": "市の「ごみ収集地域 住所別一覧表」の全行を掲載しています。同じ丁目でも番地や道路で曜日が分かれる所があります。一覧にない住所は市の環境保全課（876-1250）で確認してください。",
+  "coverage_note_en": "Every row of the city table of collection areas by address is listed. Some chome are split by block number or road. For addresses not in the table, ask the city environment office (876-1250).",
   "areas": [
     {
       "id": "ur-001",
-      "name_ja": "字仲間・3丁目",
+      "name_ja": "字仲間・仲間3丁目",
       "days_raw": {
         "oversize": "木",
         "unburn": "第1・3木",
@@ -83,10 +82,60 @@
           }
         ]
       },
-      "name_en": "Aza Nakama / 3-chome"
+      "name_en": "Aza Nakama, Nakama 3-chome",
+      "office": "仲間"
     },
     {
       "id": "ur-002",
+      "name_ja": "仲間1丁目・2丁目",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第2・4金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Nakama 1-chome, 2-chome",
+      "office": "仲間"
+    },
+    {
+      "id": "ur-003",
       "name_ja": "安波茶1丁目・3丁目",
       "days_raw": {
         "oversize": "木",
@@ -131,249 +180,12 @@
           }
         ]
       },
-      "name_en": "Ahacha 1-chome / 3-chome"
-    },
-    {
-      "id": "ur-003",
-      "name_ja": "内間1丁目",
-      "days_raw": {
-        "oversize": "火",
-        "unburn": "第2・4火",
-        "burn": "月・木",
-        "recycle": "金"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              2
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 2,
-            "weeks": [
-              2,
-              4
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              1,
-              4
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              5
-            ]
-          }
-        ]
-      },
-      "name_en": "Uchima 1-chome"
+      "name_en": "Ahacha 1-chome, 3-chome",
+      "office": "安波茶"
     },
     {
       "id": "ur-004",
-      "name_ja": "字沢岻・沢岻1丁目、沢岻2丁目1〜17番地",
-      "days_raw": {
-        "oversize": "木",
-        "unburn": "第2・4木",
-        "burn": "水・土",
-        "recycle": "火"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              4
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 4,
-            "weeks": [
-              2,
-              4
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3,
-              6
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              2
-            ]
-          }
-        ]
-      },
-      "name_en": "Aza Takushi, Takushi 1-chome, Takushi 2-chome 1-17"
-    },
-    {
-      "id": "ur-005",
-      "name_ja": "字経塚（県道153号線より東側・経塚郵便局・県営経塚団地側）",
-      "days_raw": {
-        "oversize": "木",
-        "unburn": "第1・3木",
-        "burn": "水・土",
-        "recycle": "火"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              4
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 4,
-            "weeks": [
-              1,
-              3
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3,
-              6
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              2
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "ur-006",
-      "name_ja": "前田2丁目・3丁目（浦添消防署・前田市営住宅側、中央紫雲閣周辺）",
-      "days_raw": {
-        "oversize": "金",
-        "unburn": "第1・3金",
-        "burn": "水・土",
-        "recycle": "月"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              5
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 5,
-            "weeks": [
-              1,
-              3
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3,
-              6
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              1
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "ur-007",
-      "name_ja": "西原1〜6丁目",
-      "days_raw": {
-        "oversize": "金",
-        "unburn": "第1・3金",
-        "burn": "水・土",
-        "recycle": "月"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              5
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 5,
-            "weeks": [
-              1,
-              3
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3,
-              6
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              1
-            ]
-          }
-        ]
-      },
-      "name_en": "Nishihara 1-6-chome"
-    },
-    {
-      "id": "ur-008",
-      "name_ja": "当山1〜3丁目",
+      "name_ja": "安波茶2丁目",
       "days_raw": {
         "oversize": "金",
         "unburn": "第2・4金",
@@ -417,77 +229,31 @@
           }
         ]
       },
-      "name_en": "Toyama 1-3-chome"
+      "name_en": "Ahacha 2-chome",
+      "office": "安波茶"
     },
     {
-      "id": "ur-009",
-      "name_ja": "字大平・大平3丁目（バイパスより東側）",
+      "id": "ur-005",
+      "name_ja": "伊祖1丁目・2丁目・4丁目",
       "days_raw": {
-        "oversize": "木",
-        "unburn": "第2・4木",
-        "burn": "水・土",
-        "recycle": "火"
+        "oversize": "水",
+        "unburn": "第1・3水",
+        "burn": "火・金",
+        "recycle": "土"
       },
       "sched": {
         "oversize": [
           {
             "kind": "weekly",
             "dow": [
-              4
+              3
             ]
           }
         ],
         "unburn": [
           {
             "kind": "nth",
-            "dow": 4,
-            "weeks": [
-              2,
-              4
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3,
-              6
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              2
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "ur-010",
-      "name_ja": "大平1丁目",
-      "days_raw": {
-        "oversize": "火",
-        "unburn": "第1・3火",
-        "burn": "月・木",
-        "recycle": "金"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              2
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 2,
+            "dow": 3,
             "weeks": [
               1,
               3
@@ -498,8 +264,8 @@
           {
             "kind": "weekly",
             "dow": [
-              1,
-              4
+              2,
+              5
             ]
           }
         ],
@@ -507,14 +273,212 @@
           {
             "kind": "weekly",
             "dow": [
-              5
+              6
             ]
           }
         ]
-      }
+      },
+      "name_en": "Iso 1-chome, 2-chome, 4-chome",
+      "office": "伊祖"
     },
     {
-      "id": "ur-011",
+      "id": "ur-006",
+      "name_ja": "伊祖3丁目",
+      "days_raw": {
+        "oversize": "水",
+        "unburn": "第2・4水",
+        "burn": "火・金",
+        "recycle": "土"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Iso 3-chome",
+      "office": "伊祖"
+    },
+    {
+      "id": "ur-007",
+      "name_ja": "伊祖5丁目",
+      "days_raw": {
+        "oversize": "月",
+        "unburn": "第2・4月",
+        "burn": "火・金",
+        "recycle": "木"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Iso 5-chome",
+      "office": "伊祖"
+    },
+    {
+      "id": "ur-008",
+      "name_ja": "字牧港・牧港2丁目・5丁目",
+      "days_raw": {
+        "oversize": "月",
+        "unburn": "第2・4月",
+        "burn": "火・金",
+        "recycle": "木"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Aza Makiminato, Makiminato 2-chome, 5-chome",
+      "office": "牧港"
+    },
+    {
+      "id": "ur-009",
+      "name_ja": "牧港1丁目・3丁目・4丁目",
+      "days_raw": {
+        "oversize": "月",
+        "unburn": "第1・3月",
+        "burn": "火・金",
+        "recycle": "木"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Makiminato 1-chome, 3-chome, 4-chome",
+      "office": "牧港"
+    },
+    {
+      "id": "ur-010",
       "name_ja": "字港川",
       "days_raw": {
         "oversize": "月",
@@ -559,7 +523,57 @@
           }
         ]
       },
-      "name_en": "Aza Minatogawa"
+      "name_en": "Aza Minatogawa",
+      "office": "港川"
+    },
+    {
+      "id": "ur-011",
+      "name_ja": "港川1丁目・2丁目",
+      "days_raw": {
+        "oversize": "水",
+        "unburn": "第2・4水",
+        "burn": "火・金",
+        "recycle": "土"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Minatogawa 1-chome, 2-chome",
+      "office": "港川"
     },
     {
       "id": "ur-012",
@@ -606,11 +620,61 @@
             ]
           }
         ]
-      }
+      },
+      "office": "城間"
     },
     {
       "id": "ur-013",
-      "name_ja": "伊祖1丁目・2丁目・4丁目",
+      "name_ja": "城間1丁目・2丁目",
+      "days_raw": {
+        "oversize": "水",
+        "unburn": "第2・4水",
+        "burn": "火・金",
+        "recycle": "土"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      },
+      "name_en": "Gusukuma 1-chome, 2-chome",
+      "office": "城間"
+    },
+    {
+      "id": "ur-014",
+      "name_ja": "城間3丁目・4丁目",
       "days_raw": {
         "oversize": "水",
         "unburn": "第1・3水",
@@ -654,10 +718,11 @@
           }
         ]
       },
-      "name_en": "Iso 1-chome / 2-chome / 4-chome"
+      "name_en": "Gusukuma 3-chome, 4-chome",
+      "office": "城間"
     },
     {
-      "id": "ur-014",
+      "id": "ur-015",
       "name_ja": "屋富祖4丁目",
       "days_raw": {
         "oversize": "水",
@@ -702,11 +767,12 @@
           }
         ]
       },
-      "name_en": "Yafuso 4-chome"
+      "name_en": "Yafuso 4-chome",
+      "office": "屋富祖"
     },
     {
-      "id": "ur-015",
-      "name_ja": "屋富祖1丁目・2丁目",
+      "id": "ur-016",
+      "name_ja": "屋富祖1丁目・2丁目・3丁目",
       "days_raw": {
         "oversize": "火",
         "unburn": "第1・3火",
@@ -750,106 +816,11 @@
           }
         ]
       },
-      "name_en": "Yafuso 1-chome / 2-chome"
-    },
-    {
-      "id": "ur-016",
-      "name_ja": "仲西1〜3丁目",
-      "days_raw": {
-        "oversize": "土",
-        "unburn": "第1・3土",
-        "burn": "月・木",
-        "recycle": "水"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              6
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 6,
-            "weeks": [
-              1,
-              3
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              1,
-              4
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3
-            ]
-          }
-        ]
-      },
-      "name_en": "Nakanishi 1-3-chome"
+      "name_en": "Yafuso 1-chome, 2-chome, 3-chome",
+      "office": "屋富祖"
     },
     {
       "id": "ur-017",
-      "name_ja": "勢理客1〜4丁目",
-      "days_raw": {
-        "oversize": "土",
-        "unburn": "第2・4土",
-        "burn": "月・木",
-        "recycle": "水"
-      },
-      "sched": {
-        "oversize": [
-          {
-            "kind": "weekly",
-            "dow": [
-              6
-            ]
-          }
-        ],
-        "unburn": [
-          {
-            "kind": "nth",
-            "dow": 6,
-            "weeks": [
-              2,
-              4
-            ]
-          }
-        ],
-        "burn": [
-          {
-            "kind": "weekly",
-            "dow": [
-              1,
-              4
-            ]
-          }
-        ],
-        "recycle": [
-          {
-            "kind": "weekly",
-            "dow": [
-              3
-            ]
-          }
-        ]
-      },
-      "name_en": "Jitchaku 1-4-chome"
-    },
-    {
-      "id": "ur-018",
       "name_ja": "宮城1丁目",
       "days_raw": {
         "oversize": "火",
@@ -894,30 +865,31 @@
           }
         ]
       },
-      "name_en": "Miyagi 1-chome"
+      "name_en": "Miyagi 1-chome",
+      "office": "宮城"
     },
     {
-      "id": "ur-019",
-      "name_ja": "字牧港",
+      "id": "ur-018",
+      "name_ja": "宮城2〜4丁目（下の例外を除く）",
       "days_raw": {
-        "oversize": "月",
-        "unburn": "第2・4月",
-        "burn": "火・金",
-        "recycle": "木"
+        "oversize": "火",
+        "unburn": "第2・4火",
+        "burn": "月・木",
+        "recycle": "金"
       },
       "sched": {
         "oversize": [
           {
             "kind": "weekly",
             "dow": [
-              1
+              2
             ]
           }
         ],
         "unburn": [
           {
             "kind": "nth",
-            "dow": 1,
+            "dow": 2,
             "weeks": [
               2,
               4
@@ -928,8 +900,8 @@
           {
             "kind": "weekly",
             "dow": [
-              2,
-              5
+              1,
+              4
             ]
           }
         ],
@@ -937,13 +909,890 @@
           {
             "kind": "weekly",
             "dow": [
-              4
+              5
             ]
           }
         ]
       },
-      "name_en": "Aza Makiminato"
+      "office": "宮城"
+    },
+    {
+      "id": "ur-019",
+      "name_ja": "宮城2丁目40〜41・3丁目14〜18・4丁目19〜23、宮城5丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第1・3土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "宮城"
+    },
+    {
+      "id": "ur-020",
+      "name_ja": "宮城6丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第2・4火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Miyagi 6-chome",
+      "office": "宮城"
+    },
+    {
+      "id": "ur-021",
+      "name_ja": "仲西1〜3丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第1・3土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Nakanishi 1-3-chome",
+      "office": "仲西"
+    },
+    {
+      "id": "ur-022",
+      "name_ja": "勢理客1〜4丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第2・4土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Jitchaku 1-4-chome",
+      "office": "勢理客"
+    },
+    {
+      "id": "ur-023",
+      "name_ja": "内間1丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第2・4火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Uchima 1-chome",
+      "office": "内間"
+    },
+    {
+      "id": "ur-024",
+      "name_ja": "内間2丁目・3丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第2・4土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Uchima 2-chome, 3-chome",
+      "office": "内間"
+    },
+    {
+      "id": "ur-025",
+      "name_ja": "内間4丁目・5丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第1・3土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Uchima 4-chome, 5-chome",
+      "office": "内間"
+    },
+    {
+      "id": "ur-026",
+      "name_ja": "字沢岻・沢岻1丁目・2丁目1〜17番地",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第2・4木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Aza Takushi, Takushi 1-chome, Takushi 2-chome 1-17",
+      "office": "沢岻"
+    },
+    {
+      "id": "ur-027",
+      "name_ja": "沢岻2丁目18番地以降（スポーツクラブジスタス周辺）",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第2・4土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "沢岻"
+    },
+    {
+      "id": "ur-028",
+      "name_ja": "字経塚（県道153号線より東側、経塚郵便局・県営経塚団地側）",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第1・3木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "office": "経塚"
+    },
+    {
+      "id": "ur-029",
+      "name_ja": "字経塚・経塚1丁目（県道153号線より西側、浦添工業高校・ゆいまーるセンター側）",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第2・4木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "office": "経塚"
+    },
+    {
+      "id": "ur-030",
+      "name_ja": "前田2丁目・3丁目（浦添消防署・前田市営住宅側、中央紫雲閣周辺）",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第1・3金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "office": "前田"
+    },
+    {
+      "id": "ur-031",
+      "name_ja": "字前田・前田1丁目・4丁目（前田小学校周辺）",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第1・3木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "name_en": "Aza Maeda, Maeda 1-chome, 4-chome",
+      "office": "前田"
+    },
+    {
+      "id": "ur-032",
+      "name_ja": "西原1〜6丁目",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第1・3金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Nishihara 1-6-chome",
+      "office": "西原"
+    },
+    {
+      "id": "ur-033",
+      "name_ja": "当山1〜3丁目",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第2・4金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      },
+      "name_en": "Toyama 1-3-chome",
+      "office": "当山"
+    },
+    {
+      "id": "ur-034",
+      "name_ja": "字大平・大平3丁目（バイパスより東側）",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第2・4木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      },
+      "office": "大平"
+    },
+    {
+      "id": "ur-035",
+      "name_ja": "大平1丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第1・3火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Ohira 1-chome",
+      "office": "大平"
+    },
+    {
+      "id": "ur-036",
+      "name_ja": "大平2丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第2・4火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "name_en": "Ohira 2-chome",
+      "office": "大平"
     }
   ],
-  "area_count": 19
+  "checked": "2026-12-02",
+  "area_count": 36
 }

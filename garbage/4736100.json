@@ -2,12 +2,107 @@
   "code": "4736100",
   "name_en": "Kumejima",
   "name_ja": "久米島町",
-  "source_url": "https://www.town.kumejima.okinawa.jp/docs/2020021800012/",
+  "source_url": "https://www.town.kumejima.okinawa.jp/docs/2020021800012/file_contents/bunnbetuhyou.pdf",
+  "source_page": "https://www.town.kumejima.okinawa.jp/docs/2020021800012/",
+  "coverage": "partial",
+  "source_updated": "2026-01-16",
+  "source_name_ja": "久米島町 家庭ごみの正しい分け方・出し方",
+  "source_name_en": "Kumejima Town household garbage sorting guide",
+  "put_out_ja": "朝8時30分までに出してください。",
+  "put_out_en": "Put it out by 8:30 in the morning.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable"
+    }
+  ],
+  "coverage_note_ja": "もえるごみの曜日だけを表示しています。分別表では、もえないごみ・しげんごみの欄の横に週1回の曜日（地区ごとに火・水・木・金）が並んでいますが、どの品目の曜日かがはっきり書かれていないため表示していません。きけん・ゆうがいごみは「毎月第1週・3週の各もえないごみ収集日」です。",
+  "coverage_note_en": "Only burnable days are shown. The town chart lists one weekday per district (Tuesday to Friday) next to the non-burnable and recyclables rows, but does not clearly say which kind it is for, so we leave it out. Dangerous and hazardous waste goes out on the non-burnable day in the 1st and 3rd week of each month.",
+  "notes_ja": "粗大ごみは申込制で、処理券（1枚500円）が必要です（久米島清掃協同組合 896-8822）。",
+  "notes_en": "Oversized items need a booking and a 500 yen ticket (Kumejima Seiso Cooperative, 896-8822).",
+  "areas": [
+    {
+      "id": "kumejima-a",
+      "name_ja": "仲村渠・具志川・仲地・山里・大田・グリーンビュー阿里・兼城・嘉手苅・山田原",
+      "days_raw": {
+        "burn": "月・水・金",
+        "other": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kumejima-b",
+      "name_ja": "儀間・山城・銭田・島尻・真我里・比嘉",
+      "days_raw": {
+        "burn": "月・水・金",
+        "other": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kumejima-c",
+      "name_ja": "上江洲・西銘・久間地・北原・大原・鳥島・仲泊",
+      "days_raw": {
+        "burn": "火・木・土",
+        "other": "火"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kumejima-d",
+      "name_ja": "謝名堂・イーフ・泊・奥武・真泊・宇根・真謝・阿嘉・比屋定・宇江城",
+      "days_raw": {
+        "burn": "火・木・土",
+        "other": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              4,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
   "checked": "2026-12-02",
-  "coverage": "link_only",
-  "areas": [],
-  "area_count": 0,
-  "categories": [],
-  "coverage_note_ja": "公式の収集曜日を、地区の分かれ方までこちらで確実に読み取れませんでした。推測はせず、市町村の公式ページで確認してください。",
-  "coverage_note_en": "We could not reliably read the official collection days and area splits. We have not guessed. Check your town's official page."
+  "area_count": 4
 }
