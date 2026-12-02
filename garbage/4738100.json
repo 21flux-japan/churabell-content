@@ -1,0 +1,91 @@
+{
+  "code": "4738100",
+  "name_en": "Taketomi",
+  "name_ja": "竹富町",
+  "name_ko": "다케토미",
+  "source_url": "https://www.town.taketomi.lg.jp/guide/gomi_recycle/1531132126/",
+  "checked": "2026-12-02",
+  "coverage": "full",
+  "source_name_ja": "竹富町 家庭ごみの分け方・出し方",
+  "source_name_en": "Taketomi Town how to sort and put out household waste",
+  "categories": [
+    {
+      "id": "unburn",
+      "label_ja": "燃やさないごみ・びん類・有害ごみ",
+      "label_en": "Non-burnable, glass bottles and hazardous waste",
+      "label_ko": "타지 않는 쓰레기, 병, 유해 쓰레기"
+    },
+    {
+      "id": "burn",
+      "label_ja": "燃やすごみ・古紙類等",
+      "label_en": "Burnable waste and paper",
+      "label_ko": "타는 쓰레기와 헌 종이 등"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ（プラスチック・ペットボトル・空き缶）",
+      "label_en": "Recyclables (plastic, PET bottles, cans)",
+      "label_ko": "자원 쓰레기(플라스틱, 페트병, 캔)"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ（申込み制）",
+      "label_en": "Oversized (by request)",
+      "label_ko": "대형 쓰레기(신청제)"
+    }
+  ],
+  "areas": [
+    {
+      "id": "taketomi-published",
+      "name_ja": "公式ページに掲載の収集曜日",
+      "days_raw": {
+        "unburn": "月曜日",
+        "burn": "水曜日",
+        "recycle": "金曜日",
+        "oversize": "第2・第4木曜日"
+      },
+      "sched": {
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      "name_en": "Schedule published on the official page",
+      "name_ko": "공식 페이지에 실린 수거 요일"
+    }
+  ],
+  "area_count": 1,
+  "notes_ja": "公式ページは町としてこの曜日を掲載しています。離島ごとに違う案内がある場合は、公式ページを確認してください。",
+  "notes_en": "The official page publishes these days for the town. If an island has a separate notice, follow the official page.",
+  "notes_ko": "공식 페이지는 이 요일을 町의 안내로 실어 두었습니다. 섬마다 다른 안내가 있으면 공식 페이지를 확인하세요."
+}

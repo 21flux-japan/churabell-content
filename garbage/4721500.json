@@ -1,0 +1,1064 @@
+{
+  "code": "4721500",
+  "name_en": "Nanjo",
+  "name_ja": "南城市",
+  "name_ko": "난조",
+  "source_url": "https://www.city.nanjo.okinawa.jp/userfiles/files/gomihenko20250701.pdf",
+  "checked": "2026-12-02",
+  "coverage": "full",
+  "source_updated": "2025-07-01",
+  "source_name_ja": "南城市 行政区別ごみ収集曜日一覧（R7.10.1～）",
+  "source_name_en": "Nanjo City collection days by administrative district (from 1 Oct 2025)",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "燃えるごみ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "燃えないごみ",
+      "label_en": "Non-burnable",
+      "label_ko": "타지 않는 쓰레기"
+    },
+    {
+      "id": "cans",
+      "label_ja": "カン・ビン",
+      "label_en": "Cans and glass bottles",
+      "label_ko": "캔과 병"
+    },
+    {
+      "id": "petpaper",
+      "label_ja": "ペットボトル・紙・布類",
+      "label_en": "PET bottles, paper and cloth",
+      "label_ko": "페트병, 종이, 천"
+    },
+    {
+      "id": "hazard",
+      "label_ja": "有害危険ごみ",
+      "label_en": "Hazardous and dangerous waste",
+      "label_ko": "유해·위험 쓰레기"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ",
+      "label_en": "Oversized",
+      "label_ko": "대형 쓰레기"
+    }
+  ],
+  "areas": [
+    {
+      "id": "nanjo-01",
+      "name_ja": "津波古、仲伊保、新開第２団地、仲伊保団地",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "cans": "木",
+        "petpaper": "月",
+        "hazard": "木",
+        "oversize": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-02",
+      "name_ja": "兼久、新開、新開団地",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "金",
+        "cans": "金",
+        "petpaper": "火",
+        "hazard": "金",
+        "oversize": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-03",
+      "name_ja": "小谷、新里、佐敷、手登根、伊原、屋比久、外間、冨祖崎、自衛隊",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "土",
+        "cans": "土",
+        "petpaper": "水",
+        "hazard": "土",
+        "oversize": "木"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-04",
+      "name_ja": "つきしろ",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "土",
+        "cans": "土",
+        "petpaper": "水",
+        "hazard": "土",
+        "oversize": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-05",
+      "name_ja": "海野、久原、久高",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "cans": "木",
+        "petpaper": "月",
+        "hazard": "木",
+        "oversize": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-06",
+      "name_ja": "志喜屋、具志堅、知念、吉富、久手堅、安座真、知名、知念団地、自衛隊、刑務所",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "金",
+        "cans": "金",
+        "petpaper": "火",
+        "hazard": "金",
+        "oversize": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-07",
+      "name_ja": "山里",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "土",
+        "cans": "土",
+        "petpaper": "水",
+        "hazard": "土",
+        "oversize": "金"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-08",
+      "name_ja": "仲村渠、百名、新原、玉城、中山、屋嘉部、糸数、喜良原",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "月",
+        "cans": "月",
+        "petpaper": "木",
+        "hazard": "月",
+        "oversize": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-09",
+      "name_ja": "奥武、志堅原、富里、當山、船越",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "火",
+        "cans": "火",
+        "petpaper": "金",
+        "hazard": "火",
+        "oversize": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-10",
+      "name_ja": "堀川、愛地、前川",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "水",
+        "cans": "水",
+        "petpaper": "土",
+        "hazard": "水",
+        "oversize": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-11",
+      "name_ja": "親慶原、垣花、親慶原団地",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "cans": "木",
+        "petpaper": "月",
+        "hazard": "木",
+        "oversize": "水"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-12",
+      "name_ja": "福原、当間、銭又、平川、大城、稲福、真境名、大里第２団地",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "月",
+        "cans": "月",
+        "petpaper": "木",
+        "hazard": "月",
+        "oversize": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-13",
+      "name_ja": "西原、南風原",
+      "days_raw": {
+        "burn": "月・木",
+        "unburn": "木",
+        "cans": "木",
+        "petpaper": "月",
+        "hazard": "木",
+        "oversize": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-14",
+      "name_ja": "平良、古堅、大里ニュータウン",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "金",
+        "cans": "金",
+        "petpaper": "火",
+        "hazard": "金",
+        "oversize": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-15",
+      "name_ja": "嶺井、嶺井団地、島袋、仲程、高宮城、大里団地",
+      "days_raw": {
+        "burn": "火・金",
+        "unburn": "火",
+        "cans": "火",
+        "petpaper": "金",
+        "hazard": "火",
+        "oversize": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjo-16",
+      "name_ja": "稲嶺、大里グリーンタウン、目取真、湧稲国、第２大里グリーンタウン",
+      "days_raw": {
+        "burn": "水・土",
+        "unburn": "水",
+        "cans": "水",
+        "petpaper": "土",
+        "hazard": "水",
+        "oversize": "月"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "cans": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "petpaper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "hazard": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "area_count": 16,
+  "notes_ja": "公式PDFに「移動予定行政区は赤文字」とあります。色はこちらの一覧には反映していません。最新の公式PDFを見てください。",
+  "notes_en": "The official PDF marks some districts planned to move in red. That colour is not shown here. Check the latest official PDF.",
+  "notes_ko": "공식 PDF에는 이동 예정 행정구가 빨간 글씨로 표시되어 있습니다. 그 색은 여기 목록에 반영하지 않았습니다. 최신 공식 PDF를 확인하세요."
+}

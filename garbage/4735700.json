@@ -1,0 +1,65 @@
+{
+  "code": "4735700",
+  "name_en": "Minamidaito",
+  "name_ja": "南大東村",
+  "name_ko": "미나미다이토",
+  "source_url": "https://www.vill.minamidaito.okinawa.jp/page/467.html",
+  "checked": "2026-12-02",
+  "coverage": "partial",
+  "source_updated": "2026-01-27",
+  "source_name_ja": "南大東村 家庭ごみの収集・分別",
+  "source_name_en": "Minamidaito Village household waste collection and sorting",
+  "put_out_ja": "それぞれの収集日当日の朝8時までに、各家庭の指定された場所に出してください。",
+  "put_out_en": "Put it out by 8:00 on the collection morning, at the place set for your household.",
+  "put_out_ko": "각 수거일 당일 오전 8시까지, 가정에 정해진 장소에 내어 주세요.",
+  "coverage_note_ja": "公式ページに曜日が書いてあるのは可燃ゴミだけです。燃えないゴミ・有害ゴミ・資源ゴミ・粗大ゴミの曜日は掲載されていないため、ここには入れていません。公式の分別表を見てください。",
+  "coverage_note_en": "The official page only states days for burnable waste. Days for non-burnable, hazardous, recyclable and oversized waste are not published there, so they are not listed here. Use the official sorting chart.",
+  "coverage_note_ko": "공식 페이지에 요일이 적혀 있는 것은 타는 쓰레기뿐입니다. 타지 않는 쓰레기, 유해 쓰레기, 자원 쓰레기, 대형 쓰레기의 요일은 실려 있지 않아 여기에도 넣지 않았습니다. 공식 분리 표를 확인하세요.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "可燃ゴミ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    }
+  ],
+  "areas": [
+    {
+      "id": "md-north",
+      "name_ja": "北・在所",
+      "days_raw": {
+        "burn": "月曜日・木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "md-south",
+      "name_ja": "旧東・新東・池之沢・南",
+      "days_raw": {
+        "burn": "火曜日・金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "area_count": 2
+}

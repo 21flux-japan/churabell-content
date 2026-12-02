@@ -1,0 +1,90 @@
+{
+  "code": "4738200",
+  "name_en": "Yonaguni",
+  "name_ja": "与那国町",
+  "name_ko": "요나구니",
+  "source_url": "https://www.town.yonaguni.okinawa.jp/docs/2018041100014/gomi.html",
+  "checked": "2026-12-02",
+  "coverage": "full",
+  "source_name_ja": "与那国町 ごみ収集曜日の変更について（令和3年4月1日～）",
+  "source_name_en": "Yonaguni Town collection-day calendar (from 1 April 2021)",
+  "source_updated": "2021-04-01",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ（PETボトル・かん類・びん類）",
+      "label_en": "Recyclables (PET bottles, cans, glass bottles)",
+      "label_ko": "자원 쓰레기(페트병, 캔, 병)"
+    },
+    {
+      "id": "paper",
+      "label_ja": "古紙類",
+      "label_en": "Paper",
+      "label_ko": "헌 종이"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないごみ・有害危険ごみ・粗大ごみ",
+      "label_en": "Non-burnable, hazardous and oversized",
+      "label_ko": "타지 않는 쓰레기, 유해·위험 쓰레기, 대형 쓰레기"
+    }
+  ],
+  "areas": [
+    {
+      "id": "yonaguni-all",
+      "name_ja": "町内全域",
+      "days_raw": {
+        "burn": "月・木曜日",
+        "recycle": "火・金曜日",
+        "paper": "火・金曜日",
+        "unburn": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole town",
+      "name_ko": "마을 전체"
+    }
+  ],
+  "area_count": 1
+}

@@ -1,0 +1,75 @@
+{
+  "code": "4735500",
+  "name_en": "Aguni",
+  "name_ja": "粟国村",
+  "name_ko": "아구니",
+  "source_url": "https://www.vill.aguni.okinawa.jp/soshiki/minsei/minseika/gomi_risaikuru/334.html",
+  "checked": "2026-12-02",
+  "coverage": "full",
+  "source_name_ja": "粟国村 家庭ごみの正しい分け方・出し方",
+  "source_name_en": "Aguni Village how to sort and put out household waste",
+  "put_out_ja": "朝8時30分までに出してください。一戸建ては各家庭の門口、団地・アパートは敷地内の所定の場所です。",
+  "put_out_en": "Put it out by 8:30. Houses: at your own front door. Apartment buildings: at the place set on the grounds.",
+  "put_out_ko": "오전 8시 30분까지 내어 주세요. 단독주택은 집 앞, 단지·아파트는 부지 내 정해진 장소입니다.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もえるごみ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もえないごみ",
+      "label_en": "Non-burnable",
+      "label_ko": "타지 않는 쓰레기"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables",
+      "label_ko": "자원 쓰레기"
+    }
+  ],
+  "areas": [
+    {
+      "id": "aguni-all",
+      "name_ja": "村内全域",
+      "days_raw": {
+        "burn": "月曜日・木曜日",
+        "unburn": "火曜日",
+        "recycle": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "name_en": "Whole village",
+      "name_ko": "마을 전체"
+    }
+  ],
+  "area_count": 1
+}

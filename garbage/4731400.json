@@ -1,0 +1,114 @@
+{
+  "code": "4731400",
+  "name_en": "Kin",
+  "name_ja": "金武町",
+  "name_ko": "긴",
+  "source_url": "https://www.town.kin.okinawa.jp/soshiki/juminseikatsuka/1_1/2/637.html",
+  "checked": "2026-12-02",
+  "coverage": "full",
+  "source_updated": "2026-09-09",
+  "source_name_ja": "金武町 ごみの分け方・出し方（収集日）",
+  "source_name_en": "Kin Town how to sort and collection days",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやせるごみ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ",
+      "label_en": "Non-burnable",
+      "label_ko": "타지 않는 쓰레기"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables",
+      "label_ko": "자원 쓰레기"
+    }
+  ],
+  "areas": [
+    {
+      "id": "kin-1",
+      "name_ja": "一区・二区・三区・四区",
+      "days_raw": {
+        "burn": "月曜日・金曜日",
+        "unburn": "水曜日",
+        "recycle": "第1・3土曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kin-2",
+      "name_ja": "浜田・新開地・中川区・伊芸区・屋嘉区",
+      "days_raw": {
+        "burn": "火曜日・土曜日",
+        "unburn": "木曜日",
+        "recycle": "第2・4土曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "area_count": 2,
+  "notes_ja": "粗大ごみと草木ごみは、事前に生活環境係で受け付けたうえで、各自で粗大ごみ置き場へ搬入します。",
+  "notes_en": "Oversized items and garden waste are not kerbside collection. Book with the town, then take them to the drop-off site yourself.",
+  "notes_ko": "대형 쓰레기와 풀·나뭇가지는 문앞 수거가 아닙니다. 마을에 접수한 뒤 직접 반입장으로 가져갑니다."
+}

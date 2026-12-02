@@ -10,6 +10,10 @@ Edit (and push to `main`):
 - `evacuation.json`, `shelters_rain.json`, `shelters_stay.json`: official shelter lists (GSI, Okinawa Prefecture).
   Optional `el` is ground elevation in whole metres from the official GSI elevation API,
   looked up at build time. It is omitted when GSI has no value (`-----`).
+- `garbage/`: one official JSON file per Okinawa municipality (41 files). Collection days are
+  copied only from official municipal pages, with the source URL and the date last checked.
+  Area lists follow official collection splits. If a schedule is unpublished or cannot be
+  read reliably, the file is `link_only` (no days are invented).
 
 Published at https://21flux-japan.github.io/churabell-content/ :
 - `content.json` - as is (app + website)
@@ -17,6 +21,7 @@ Published at https://21flux-japan.github.io/churabell-content/ :
 - `safety.json` - medical, phone lines, holidays, kids rotation, generated (website Medical & Safety page)
 - `traffic.json` - checked and published (website + app)
 - `evacuation.json`, `shelters_rain.json`, `shelters_stay.json` - checked and published (website Medical & Safety page)
+- `garbage.json` - merged from `garbage/`, checked and published (website Garbage day page)
 
 How publishing works: every push to `main` runs **Validate and publish**
 (`.github/workflows/publish.yml`): `validate.py` checks `content.json`, then

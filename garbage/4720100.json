@@ -1,0 +1,7992 @@
+{
+  "code": "4720100",
+  "name_en": "Naha",
+  "name_ja": "那覇市",
+  "name_ko": "나하",
+  "source_url": "https://www.city.naha.okinawa.jp/kurasitetuduki/gomi-recycling/1001934/1008614.html",
+  "checked": "2026-12-02",
+  "coverage": "full",
+  "source_updated": "2026-01-21",
+  "source_name_ja": "那覇市 ごみ収集日検索",
+  "source_name_en": "Naha City garbage collection day search",
+  "sort_url": "https://www.city.naha.okinawa.jp/kurasitetuduki/gomi-recycling/1001934/1001935.html",
+  "put_out_ja": "指定日の夜明けから朝8時30分までに出してください。",
+  "put_out_en": "Put it out from dawn to 8:30 on the collection morning.",
+  "put_out_ko": "수거일 당일 해 뜰 때부터 오전 8시 30분까지 내어 주세요.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやすごみ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやさないごみ・有害・危険ごみ・乾電池",
+      "label_en": "Non-burnable, hazardous, dangerous waste and dry batteries",
+      "label_ko": "타지 않는 쓰레기, 유해·위험 쓰레기, 건전지"
+    },
+    {
+      "id": "plants",
+      "label_ja": "草木",
+      "label_en": "Garden waste",
+      "label_ko": "풀과 나뭇가지"
+    },
+    {
+      "id": "petcan",
+      "label_ja": "ペットボトル・かん",
+      "label_en": "PET bottles and cans",
+      "label_ko": "페트병과 캔"
+    },
+    {
+      "id": "bottle",
+      "label_ja": "びん",
+      "label_en": "Glass bottles",
+      "label_ko": "병"
+    },
+    {
+      "id": "paper",
+      "label_ja": "紙・布",
+      "label_en": "Paper and cloth",
+      "label_ko": "종이와 천"
+    }
+  ],
+  "areas": [
+    {
+      "id": "naha-001",
+      "name_ja": "赤田町1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-002",
+      "name_ja": "赤平町1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-003",
+      "name_ja": "字安里388〜410番地（安里交番の南側と安里橋通り北側の間）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-004",
+      "name_ja": "字大道県道29号線（大道通り）より南側、（128〜129、172〜172-8、172-10〜173番地を除く）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-005",
+      "name_ja": "字松川295〜542、600、601、602、700〜800番地を除く",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-006",
+      "name_ja": "字上間",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-007",
+      "name_ja": "字国場与儀国場北線より寄宮側を除く",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-008",
+      "name_ja": "字識名",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-009",
+      "name_ja": "字仲井真",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-010",
+      "name_ja": "字真地",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-011",
+      "name_ja": "字与儀372番地以上",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-012",
+      "name_ja": "字安里県道29号線（崇元寺通り〜大道通り）より北側",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-013",
+      "name_ja": "安里1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-014",
+      "name_ja": "字大道県道29号線（大道通り）より北側",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-015",
+      "name_ja": "字古島",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-016",
+      "name_ja": "字松川295〜542、600、601、602、700〜800番地",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-017",
+      "name_ja": "字安里379〜420番地（安里交番の北側と大道大通り南側の間）",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-018",
+      "name_ja": "字国場与儀国場北線より寄宮側",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-019",
+      "name_ja": "字大道128〜129、172〜172-8、172-10〜173番地",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-020",
+      "name_ja": "字与儀1〜371番地",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-021",
+      "name_ja": "字寄宮",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-022",
+      "name_ja": "曙1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-023",
+      "name_ja": "字安謝",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-024",
+      "name_ja": "安謝1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-025",
+      "name_ja": "字天久",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-026",
+      "name_ja": "天久1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-027",
+      "name_ja": "字上之屋",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-028",
+      "name_ja": "字銘苅",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-029",
+      "name_ja": "旭町",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-030",
+      "name_ja": "赤嶺1〜2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-031",
+      "name_ja": "安次嶺",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-032",
+      "name_ja": "字宇栄原",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-033",
+      "name_ja": "字小禄",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-034",
+      "name_ja": "字田原",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-035",
+      "name_ja": "石嶺町1〜4丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-036",
+      "name_ja": "池端町",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-037",
+      "name_ja": "泉崎1丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-038",
+      "name_ja": "泉崎2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-039",
+      "name_ja": "上間1丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-040",
+      "name_ja": "上之屋1丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-041",
+      "name_ja": "宇栄原1〜6丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-042",
+      "name_ja": "大中町1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-043",
+      "name_ja": "大名町1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-044",
+      "name_ja": "おもろまち1〜4丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-045",
+      "name_ja": "奥武山町",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-046",
+      "name_ja": "小禄1〜5丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-047",
+      "name_ja": "金城1〜5丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-048",
+      "name_ja": "金城町1〜4丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-049",
+      "name_ja": "鏡原町",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-050",
+      "name_ja": "儀保町1丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-051",
+      "name_ja": "儀保町2丁目（1〜6番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-052",
+      "name_ja": "儀保町3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-053",
+      "name_ja": "儀保町4丁目（石嶺本通りより東側）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-054",
+      "name_ja": "儀保町2丁目（1〜6番地を除く）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-055",
+      "name_ja": "儀保町4丁目（石嶺町本通りより東側を除く）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-056",
+      "name_ja": "久場川町1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-057",
+      "name_ja": "久米1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-058",
+      "name_ja": "久茂地1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-059",
+      "name_ja": "具志1〜3丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-060",
+      "name_ja": "古波蔵1〜4丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-061",
+      "name_ja": "崎山町1〜4丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-062",
+      "name_ja": "寒川町1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-063",
+      "name_ja": "識名1〜4丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-064",
+      "name_ja": "末吉町1〜4丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-065",
+      "name_ja": "楚辺1〜3丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-066",
+      "name_ja": "平良町1丁目（県道241号線より城北小学校側）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-067",
+      "name_ja": "平良町2丁目（9〜18番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-068",
+      "name_ja": "平良町1丁目（県道241号線より大名側）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-069",
+      "name_ja": "平良町2丁目（9〜18番地を除く）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-070",
+      "name_ja": "高良1〜3丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-071",
+      "name_ja": "田原1〜4丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-072",
+      "name_ja": "壺屋2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-073",
+      "name_ja": "辻1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-074",
+      "name_ja": "壺屋1丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-075",
+      "name_ja": "壺川1〜3丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-076",
+      "name_ja": "汀良町1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-077",
+      "name_ja": "当蔵町1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-078",
+      "name_ja": "桃原町1丁目（1〜7番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-079",
+      "name_ja": "桃原町1丁目（10〜25番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-080",
+      "name_ja": "鳥堀町1〜5丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-081",
+      "name_ja": "桃原町1丁目（8〜9番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-082",
+      "name_ja": "桃原町1丁目（26番地以上）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-083",
+      "name_ja": "桃原町2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-084",
+      "name_ja": "泊1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-085",
+      "name_ja": "長田1〜2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-086",
+      "name_ja": "西1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-087",
+      "name_ja": "繁多川1〜5丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-088",
+      "name_ja": "東町",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-089",
+      "name_ja": "樋川1〜2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-090",
+      "name_ja": "古島1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-091",
+      "name_ja": "真和志町1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-092",
+      "name_ja": "松川1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-093",
+      "name_ja": "真嘉比1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-094",
+      "name_ja": "松島1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-095",
+      "name_ja": "前島1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-096",
+      "name_ja": "牧志1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-097",
+      "name_ja": "松尾1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-098",
+      "name_ja": "松山1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-099",
+      "name_ja": "三原1〜2丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-100",
+      "name_ja": "三原3丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-101",
+      "name_ja": "港町1〜4丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-102",
+      "name_ja": "宮城1丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "小禄"
+    },
+    {
+      "id": "naha-103",
+      "name_ja": "銘苅1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-104",
+      "name_ja": "山川町1丁目（1〜63番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-105",
+      "name_ja": "山川町2丁目（1、6、7-1・5・10番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-106",
+      "name_ja": "山川町3丁目（1、4、7、56、57、61番地）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "木曜日",
+        "bottle": "木曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-107",
+      "name_ja": "山川町1丁目（64番地以上）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-108",
+      "name_ja": "山川町2丁目（1、6、7-1・5・10番地を除く）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-109",
+      "name_ja": "山川町3丁目（1、4、7、56、57、61番地を除く）",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "首里"
+    },
+    {
+      "id": "naha-110",
+      "name_ja": "山下町",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    },
+    {
+      "id": "naha-111",
+      "name_ja": "与儀2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-112",
+      "name_ja": "寄宮3丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "金曜日",
+        "bottle": "金曜日",
+        "paper": "水曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-113",
+      "name_ja": "与儀1丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-114",
+      "name_ja": "寄宮1〜2丁目",
+      "days_raw": {
+        "burn": "月曜日、木曜日",
+        "unburn": "第2・4火曜日",
+        "plants": "第1・3・5火曜日",
+        "petcan": "水曜日",
+        "bottle": "火曜日",
+        "paper": "金曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      },
+      "office": "真和志"
+    },
+    {
+      "id": "naha-115",
+      "name_ja": "若狭1〜3丁目",
+      "days_raw": {
+        "burn": "火曜日、金曜日",
+        "unburn": "第2・4月曜日",
+        "plants": "第1・3・5月曜日",
+        "petcan": "水曜日",
+        "bottle": "月曜日",
+        "paper": "木曜日"
+      },
+      "sched": {
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "plants": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "petcan": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "bottle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "paper": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      },
+      "office": "本庁"
+    }
+  ],
+  "area_count": 115
+}

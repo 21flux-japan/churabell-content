@@ -1,0 +1,943 @@
+{
+  "code": "4720800",
+  "name_en": "Urasoe",
+  "name_ja": "浦添市",
+  "name_ko": "우라소에",
+  "source_url": "https://www.city.urasoe.lg.jp/doc/61c1758f19e07b69c6d47df4/file_contents/file_20251211152818_1.pdf",
+  "checked": "2026-12-02",
+  "coverage": "partial",
+  "source_page": "https://www.city.urasoe.lg.jp/doc/61c1758f19e07b69c6d47df4/",
+  "source_name_ja": "浦添市 収集曜日一覧PDF",
+  "source_name_en": "Urasoe City collection-day PDF",
+  "put_out_ja": "朝8時までに、自宅の玄関先に出してください。",
+  "put_out_en": "Put it out by 8:00 at your own front door.",
+  "put_out_ko": "오전 8시까지 집 현관 앞에 내어 주세요.",
+  "notes_ja": "公式PDFによると、日曜と1月1日から3日は収集しません。祝日は収集します。粗大ごみは予約が必要です。",
+  "notes_en": "The official PDF says there is no collection on Sundays or 1 to 3 January. Collection continues on public holidays. Book oversized items first.",
+  "notes_ko": "공식 PDF에 따르면 일요일과 1월 1일부터 3일에는 수거하지 않습니다. 공휴일에는 수거합니다. 대형 쓰레기는 먼저 예약하세요.",
+  "coverage_note_ja": "公式PDFから、4つの欄をはっきり読み取れた住所だけを掲載しています。同じ丁目でも通りや番地で曜日が違う場合があります。一覧にない場合は公式PDFを見てください。",
+  "coverage_note_en": "Only address rows where all four official columns could be read clearly from the city PDF are listed. Some streets in the same chome have different days. If your address is missing, use the official PDF.",
+  "coverage_note_ko": "공식 PDF에서 네 칸을 분명히 읽을 수 있었던 주소만 실었습니다. 같은 정목에서도 거리나 번지에 따라 요일이 다를 수 있습니다. 목록에 없으면 공식 PDF를 확인하세요.",
+  "categories": [
+    {
+      "id": "burn",
+      "label_ja": "もやせるごみ",
+      "label_en": "Burnable",
+      "label_ko": "타는 쓰레기"
+    },
+    {
+      "id": "unburn",
+      "label_ja": "もやせないごみ・有害ごみ",
+      "label_en": "Non-burnable and hazardous",
+      "label_ko": "타지 않는 쓰레기와 유해 쓰레기"
+    },
+    {
+      "id": "recycle",
+      "label_ja": "資源ごみ",
+      "label_en": "Recyclables",
+      "label_ko": "자원 쓰레기"
+    },
+    {
+      "id": "oversize",
+      "label_ja": "粗大ごみ（要予約）",
+      "label_en": "Oversized (book first)",
+      "label_ko": "대형 쓰레기(사전 예약)"
+    }
+  ],
+  "areas": [
+    {
+      "id": "ur-001",
+      "name_ja": "字仲間・3丁目",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第1・3木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-002",
+      "name_ja": "安波茶1丁目・3丁目",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第2・4木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-003",
+      "name_ja": "内間1丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第2・4火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-004",
+      "name_ja": "字沢岻・沢岻1丁目、沢岻2丁目1〜17番地",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第2・4木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-005",
+      "name_ja": "字経塚（県道153号線より東側・経塚郵便局・県営経塚団地側）",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第1・3木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-006",
+      "name_ja": "前田2丁目・3丁目（浦添消防署・前田市営住宅側、中央紫雲閣周辺）",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第1・3金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-007",
+      "name_ja": "西原1〜6丁目",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第1・3金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-008",
+      "name_ja": "当山1〜3丁目",
+      "days_raw": {
+        "oversize": "金",
+        "unburn": "第2・4金",
+        "burn": "水・土",
+        "recycle": "月"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 5,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-009",
+      "name_ja": "字大平・大平3丁目（バイパスより東側）",
+      "days_raw": {
+        "oversize": "木",
+        "unburn": "第2・4木",
+        "burn": "水・土",
+        "recycle": "火"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 4,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3,
+              6
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-010",
+      "name_ja": "大平1丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第1・3火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-011",
+      "name_ja": "字港川",
+      "days_raw": {
+        "oversize": "月",
+        "unburn": "第2・4月",
+        "burn": "火・金",
+        "recycle": "木"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-012",
+      "name_ja": "字城間（国道58号線より西側）",
+      "days_raw": {
+        "oversize": "月",
+        "unburn": "第2・4月",
+        "burn": "火・金",
+        "recycle": "木"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-013",
+      "name_ja": "伊祖1丁目・2丁目・4丁目",
+      "days_raw": {
+        "oversize": "水",
+        "unburn": "第1・3水",
+        "burn": "火・金",
+        "recycle": "土"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-014",
+      "name_ja": "屋富祖4丁目",
+      "days_raw": {
+        "oversize": "水",
+        "unburn": "第2・4水",
+        "burn": "火・金",
+        "recycle": "土"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 3,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-015",
+      "name_ja": "屋富祖1丁目・2丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第1・3火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-016",
+      "name_ja": "仲西1〜3丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第1・3土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-017",
+      "name_ja": "勢理客1〜4丁目",
+      "days_raw": {
+        "oversize": "土",
+        "unburn": "第2・4土",
+        "burn": "月・木",
+        "recycle": "水"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              6
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 6,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-018",
+      "name_ja": "宮城1丁目",
+      "days_raw": {
+        "oversize": "火",
+        "unburn": "第1・3火",
+        "burn": "月・木",
+        "recycle": "金"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 2,
+            "weeks": [
+              1,
+              3
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1,
+              4
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ur-019",
+      "name_ja": "字牧港",
+      "days_raw": {
+        "oversize": "月",
+        "unburn": "第2・4月",
+        "burn": "火・金",
+        "recycle": "木"
+      },
+      "sched": {
+        "oversize": [
+          {
+            "kind": "weekly",
+            "dow": [
+              1
+            ]
+          }
+        ],
+        "unburn": [
+          {
+            "kind": "nth",
+            "dow": 1,
+            "weeks": [
+              2,
+              4
+            ]
+          }
+        ],
+        "burn": [
+          {
+            "kind": "weekly",
+            "dow": [
+              2,
+              5
+            ]
+          }
+        ],
+        "recycle": [
+          {
+            "kind": "weekly",
+            "dow": [
+              4
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "area_count": 19
+}
