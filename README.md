@@ -14,6 +14,11 @@ Edit (and push to `main`):
   copied only from official municipal pages, with the source URL and the date last checked.
   Area lists follow official collection splits. If a schedule is unpublished or cannot be
   read reliably, the file is `link_only` (no days are invented).
+- `repair.json`: hand-checked repair and renovation shops (plumber, electrician, painter,
+  concrete, carpentry, car, motorbike, bicycle). Every phone number is read on the shop's
+  own website (or a permitted official source), stored with `phone_source_url` and the
+  `checked` date. Nothing is copied from Google Maps or other directories. `name_en` only
+  when confirmed (with `name_en_source`); `english_spoken` only as `true` with `english_source`.
 
 Published at https://21flux-japan.github.io/churabell-content/ :
 - `content.json` - as is (app + website)
@@ -22,6 +27,7 @@ Published at https://21flux-japan.github.io/churabell-content/ :
 - `traffic.json` - checked and published (website + app)
 - `evacuation.json`, `shelters_rain.json`, `shelters_stay.json` - checked and published (website Medical & Safety page)
 - `garbage.json` - merged from `garbage/`, checked and published (website Garbage day page)
+- `repair.json` - checked and published (website Repairs page)
 
 How publishing works: every push to `main` runs **Validate and publish**
 (`.github/workflows/publish.yml`): `validate.py` checks `content.json`, then

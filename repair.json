@@ -1,0 +1,706 @@
+{
+ "schema": "churabell-repair-v1",
+ "updated": "2026-12-06",
+ "about": "Repair and renovation shops. Every phone number was read on the shop's own website (phone_source_url) on the checked date. Nothing is copied from Google or other directories. english_spoken is only set (true, with english_source) when a source confirms it.",
+ "official_lists": [
+  {
+   "town": "4720100",
+   "kind": "water",
+   "url": "https://www.city.naha.okinawa.jp/water/pax/1006941/index.html"
+  },
+  {
+   "town": "4720800",
+   "kind": "water",
+   "url": "https://www.city.urasoe.lg.jp/doc/65ead137eeb7983721486ca1/file_contents/file_20251083163538_1.pdf"
+  },
+  {
+   "town": "4720500",
+   "kind": "water",
+   "url": "https://www.city.ginowan.lg.jp/material/files/group/44/shiteitenitiran.pdf"
+  },
+  {
+   "town": "4720900",
+   "kind": "water",
+   "url": "https://www.city.nago.okinawa.jp/soshiki/kankyousuidou-nav/2020092900024/"
+  },
+  {
+   "town": "4721400",
+   "kind": "water",
+   "url": "https://miyakojimajyouge.jp/download/meibo_kyuusuiR80806.pdf"
+  },
+  {
+   "town": "4720700",
+   "kind": "water",
+   "url": "https://www.city.ishigaki.okinawa.jp/soshiki/suido_somu/1_1/5883.html"
+  }
+ ],
+ "shops": [
+  {
+   "id": "plumber-01",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "合資会社 大進工業",
+   "town": "4720100",
+   "address_ja": "〒900-0012 沖縄県那覇市泊1丁目24-14",
+   "phone": "098-867-5862",
+   "phone_source_url": "https://www.taishinkougyou.info/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-02",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "株式会社 栄建",
+   "town": "4720100",
+   "address_ja": "〒902-0074 沖縄県那覇市字仲井真243-4",
+   "phone": "098-835-3296",
+   "phone_source_url": "https://www.eiken-naha.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-03",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "宮里商店",
+   "town": "4720100",
+   "address_ja": "沖縄県那覇市字寄宮162-4",
+   "phone": "090-3792-0131",
+   "mobile": true,
+   "phone_source_url": "https://miyazato.org/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-04",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "株式会社 琉水サービス社",
+   "town": "4720100",
+   "address_ja": "〒903-0801 沖縄県那覇市首里末吉町3丁目50-1 末吉共同住宅2号棟107号",
+   "phone": "098-917-5987",
+   "phone_source_url": "https://www.ryusui.net/company.php",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-05",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "有限会社 ゆいまーる水道",
+   "town": "4720500",
+   "address_ja": "〒901-2206 沖縄県宜野湾市愛知3丁目2-17-1F",
+   "phone": "098-892-4039",
+   "phone_source_url": "https://www.yuimarusuidou.net/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-06",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "有限会社 喜友名総合設備",
+   "town": "4720500",
+   "address_ja": "〒901-2222 沖縄県宜野湾市喜友名1丁目29",
+   "phone": "098-892-6862",
+   "phone_source_url": "https://www.kiyunasougou.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-07",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "有限会社 大城水道工事社",
+   "town": "4721100",
+   "address_ja": "〒904-2143 沖縄県沖縄市知花6丁目15-5",
+   "phone": "098-938-4538",
+   "phone_source_url": "https://oshiro-suido.com/about_us/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-08",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "仲眞水道設備",
+   "town": "4721100",
+   "address_ja": "〒904-0035 沖縄県沖縄市南桃原3-28-3",
+   "phone": "098-927-2490",
+   "phone_source_url": "https://nakamasuidou.com/aboutus/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-09",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "結水道メンテナンス",
+   "town": "4721500",
+   "address_ja": "〒901-1414 沖縄県南城市佐敷津波古1438",
+   "phone": "098-975-7801",
+   "phone_source_url": "https://yuisui.okinawa/company/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-10",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "大南建設工業",
+   "town": "4721500",
+   "address_ja": "〒901-0612 沖縄県南城市玉城字當山61",
+   "phone": "098-948-2610",
+   "phone_source_url": "https://dainan.okinawa/company/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-11",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "合同会社 我那覇技研",
+   "town": "4720900",
+   "address_ja": "〒905-1152 沖縄県名護市字伊差川158番地1",
+   "phone": "0980-59-5282",
+   "phone_source_url": "https://www.ganahagiken.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-12",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "株式会社 宮古島設備工事",
+   "town": "4721400",
+   "address_ja": "〒906-0011 沖縄県宮古島市平良字東仲宗根添1753-133",
+   "phone": "0980-72-4647",
+   "phone_source_url": "https://www.miyakojimasetsubikouji.com/project-2",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-13",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "株式会社 みなせ商会",
+   "town": "4721400",
+   "address_ja": "〒906-0012 沖縄県宮古島市平良字西里895-3",
+   "phone": "0980-72-3839",
+   "phone_source_url": "https://www.minase-s.co.jp/profile.html",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-14",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "株式会社 アイランドエコロジー",
+   "town": "4720700",
+   "address_ja": "〒907-0001 沖縄県石垣市大浜415-11",
+   "phone": "0980-87-5680",
+   "phone_source_url": "https://island-ecology.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "plumber-15",
+   "category": "plumber",
+   "group": "house",
+   "name_ja": "パイプ高水圧洗浄工業",
+   "town": "4720700",
+   "address_ja": "沖縄県石垣市新栄町79-17",
+   "phone": "0980-88-8824",
+   "phone_source_url": "https://www.pipe-kousuiatu.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-01",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "比嘉電気工事合同会社",
+   "town": "4720100",
+   "address_ja": "〒902-0074 沖縄県那覇市字仲井真51-3",
+   "phone": "098-853-9431",
+   "phone_source_url": "https://www.higa-denki.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-02",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "有限会社 神原三洋",
+   "town": "4720100",
+   "address_ja": "〒902-0065 沖縄県那覇市壺屋1-18-36",
+   "phone": "098-863-3106",
+   "phone_source_url": "https://kamisan39.wixsite.com/website",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-03",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "シンデンキサービス",
+   "town": "4720100",
+   "address_ja": "〒902-0075 沖縄県那覇市国場200 101号",
+   "phone": "098-851-8120",
+   "phone_source_url": "https://shindk.jp/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-04",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "株式会社 松電",
+   "town": "4720900",
+   "address_ja": "〒905-1155 沖縄県名護市我部祖河1205-21",
+   "phone": "0980-43-6504",
+   "phone_source_url": "https://www.matsuden-oki.com/company.php",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-05",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "サン電気",
+   "town": "4720900",
+   "address_ja": "〒905-0011 沖縄県名護市宮里5丁目12-37-1",
+   "phone": "0980-43-8595",
+   "phone_source_url": "https://www.sundenki-okinawa.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-06",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "株式会社 崎浜電気商会",
+   "town": "4730600",
+   "address_ja": "〒905-0422 沖縄県国頭郡今帰仁村崎山1263",
+   "phone": "0980-56-3473",
+   "phone_source_url": "https://www.sakihamadenki.com/denki.php",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "electrician-07",
+   "category": "electrician",
+   "group": "house",
+   "name_ja": "株式会社 基電",
+   "town": "4720700",
+   "address_ja": "〒907-0002 沖縄県石垣市字真栄里483-1",
+   "phone": "0980-82-2899",
+   "phone_source_url": "https://www.kiden2013.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "painter-01",
+   "category": "painter",
+   "group": "house",
+   "name_ja": "日成塗装",
+   "town": "4720800",
+   "address_ja": "〒901-2121 沖縄県浦添市内間3-23-21",
+   "phone": "098-876-2800",
+   "phone_source_url": "https://nisseitosou.okinawa/company/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "painter-02",
+   "category": "painter",
+   "group": "house",
+   "name_ja": "株式会社 ペイントハウス太陽",
+   "town": "4720800",
+   "address_ja": "〒901-2132 沖縄県浦添市伊祖4-18-2",
+   "phone": "098-878-6008",
+   "phone_source_url": "https://www.ph-taiyo.com/company",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "painter-03",
+   "category": "painter",
+   "group": "house",
+   "name_ja": "株式会社 ペイントマン",
+   "town": "4720800",
+   "address_ja": "〒901-2132 沖縄県浦添市伊祖2-24-3-101",
+   "phone": "098-878-1835",
+   "phone_source_url": "https://paintman-okinawa.com/%e4%bc%9a%e7%a4%be%e6%a6%82%e8%a6%81/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "painter-04",
+   "category": "painter",
+   "group": "house",
+   "name_ja": "ティーダペイント",
+   "town": "4720900",
+   "address_ja": "〒905-0021 沖縄県名護市東江5丁目9-5-1",
+   "phone": "098-972-5188",
+   "phone_source_url": "https://www.thidapaint.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "painter-05",
+   "category": "painter",
+   "group": "house",
+   "name_ja": "がんばるペイント",
+   "town": "4720900",
+   "address_ja": "〒905-0009 沖縄県名護市宇茂佐の森4-2-3",
+   "phone": "080-3942-1418",
+   "mobile": true,
+   "phone_source_url": "https://ganbarupaint.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "painter-06",
+   "category": "painter",
+   "group": "house",
+   "name_ja": "株式会社 エース",
+   "town": "4720900",
+   "address_ja": "沖縄県名護市為又856-4 さくらビル1A",
+   "phone": "0980-43-6144",
+   "phone_source_url": "https://www.ace-okinawa.com/gyoumu/gaiheki/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "concrete-01",
+   "category": "concrete",
+   "group": "house",
+   "name_ja": "株式会社 山内総業",
+   "town": "4721100",
+   "address_ja": "〒904-0033 沖縄県沖縄市山里2-11-3",
+   "phone": "098-927-8045",
+   "phone_source_url": "https://www.yamauchi-sogyo.com/company.php",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "concrete-02",
+   "category": "concrete",
+   "group": "house",
+   "name_ja": "株式会社 琉健企画",
+   "town": "4732500",
+   "address_ja": "〒904-0204 沖縄県中頭郡嘉手納町水釜504 ハウスNo.7402",
+   "phone": "098-989-6126",
+   "phone_source_url": "https://www.ryuken-bousui.jp/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "concrete-03",
+   "category": "concrete",
+   "group": "house",
+   "name_ja": "有限会社 大城左官工業",
+   "town": "4720100",
+   "address_ja": "〒900-0037 沖縄県那覇市辻1丁目14番9号",
+   "phone": "098-917-5632",
+   "phone_source_url": "https://www.ohshirosakan.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-01",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "有限会社 赤嶺光一材木",
+   "town": "4720100",
+   "address_ja": "〒900-0025 沖縄県那覇市壺川2-13-34",
+   "phone": "098-853-1383",
+   "phone_source_url": "http://www.aka-moku.sakura.ne.jp/company.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "carpentry-02",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "中部修繕センター",
+   "town": "4720500",
+   "address_ja": "〒901-2201 沖縄県宜野湾市新城2-36-11",
+   "phone": "098-893-1199",
+   "phone_source_url": "https://www.chubu-shuzen.com/company.php",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-03",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "タイホウ建設",
+   "town": "4720100",
+   "address_ja": "〒902-0067 沖縄県那覇市字安里15-4",
+   "phone": "080-6441-8754",
+   "mobile": true,
+   "phone_source_url": "https://taihou55.com/contact/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-04",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "株式会社 サービング沖縄",
+   "town": "4720900",
+   "address_ja": "〒905-0013 沖縄県名護市城1-14-11 比嘉店舗106",
+   "phone": "0980-43-6441",
+   "phone_source_url": "https://www.serving-okinawa.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-05",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "株式会社 喜神サービス 名護ショウルーム",
+   "town": "4720900",
+   "address_ja": "〒905-0016 沖縄県名護市大東3-21-8 パラティーノ名護301",
+   "phone": "0980-54-9125",
+   "phone_source_url": "https://www.kishinservice.co.jp/about/access/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-06",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "株式会社 IKEMA",
+   "town": "4721400",
+   "address_ja": "〒906-0013 沖縄県宮古島市平良字下里1105-7",
+   "phone": "0980-79-7935",
+   "phone_source_url": "https://www.ikemagroup.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-07",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "しまの工務店",
+   "town": "4721400",
+   "address_ja": "〒906-0015 沖縄県宮古島市平良久貝884",
+   "phone": "0980-79-0109",
+   "phone_source_url": "https://shimanoco.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "carpentry-08",
+   "category": "carpentry",
+   "group": "house",
+   "name_ja": "合同会社 たいら工務店",
+   "town": "4721400",
+   "address_ja": "沖縄県宮古島市平良西仲宗根1599-9",
+   "phone": "0980-79-5417",
+   "phone_source_url": "https://tairakt.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-01",
+   "category": "car",
+   "name_ja": "高幸自動車鈑金工場",
+   "town": "4720100",
+   "address_ja": "〒901-0152 沖縄県那覇市字小禄1185",
+   "phone": "098-857-9627",
+   "phone_source_url": "http://takayuki-bankin.com/about_us",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "car-02",
+   "category": "car",
+   "name_ja": "みなと自動車",
+   "town": "4720100",
+   "address_ja": "〒902-0064 沖縄県那覇市寄宮3-12-6",
+   "phone": "098-861-4848",
+   "phone_source_url": "https://www.minato8614848.com/company.html",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-03",
+   "category": "car",
+   "name_ja": "株式会社 東町自動車サービス",
+   "town": "4720100",
+   "address_ja": "〒900-0034 沖縄県那覇市東町9-11",
+   "phone": "098-868-7391",
+   "phone_source_url": "https://higashimachi-jidousha-service.com/company/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-04",
+   "category": "car",
+   "name_ja": "有限会社 末松モービル",
+   "town": "4720900",
+   "address_ja": "〒905-1152 沖縄県名護市字伊差川246-1",
+   "phone": "0980-53-3993",
+   "phone_source_url": "https://www.suematsu.biz/company.html",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-05",
+   "category": "car",
+   "name_ja": "株式会社 ヨザ自動車",
+   "town": "4720900",
+   "address_ja": "〒905-0006 沖縄県名護市宇茂佐157番地",
+   "phone": "0980-53-2530",
+   "phone_source_url": "https://yozajidousya.ryukyu/about/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-06",
+   "category": "car",
+   "name_ja": "株式会社 北部自動車工業",
+   "town": "4720900",
+   "address_ja": "〒905-0006 沖縄県名護市字宇茂佐1607番地",
+   "phone": "0980-52-0393",
+   "phone_source_url": "https://hokubujikou.co.jp/company",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-07",
+   "category": "car",
+   "name_ja": "株式会社 ひが自動車",
+   "town": "4720900",
+   "address_ja": "〒905-0001 沖縄県名護市安和880-1",
+   "phone": "0980-53-8344",
+   "phone_source_url": "https://higa-car.com/company/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-08",
+   "category": "car",
+   "name_ja": "株式会社 新孝自動車",
+   "town": "4721400",
+   "address_ja": "〒906-0202 沖縄県宮古島市上野字新里88-1",
+   "phone": "0980-76-6644",
+   "phone_source_url": "https://shinkojidousya.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-09",
+   "category": "car",
+   "name_ja": "ガレージR&D",
+   "town": "4721400",
+   "address_ja": "〒906-0012 沖縄県宮古島市平良西里1672-4",
+   "phone": "0980-75-5535",
+   "phone_source_url": "https://r-d2006garage.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-10",
+   "category": "car",
+   "name_ja": "合同会社 新里板金塗装工場",
+   "town": "4721400",
+   "address_ja": "〒906-0003 沖縄県宮古島市平良島尻300",
+   "phone": "0980-72-5582",
+   "phone_source_url": "https://shinzatobankin.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-11",
+   "category": "car",
+   "name_ja": "株式会社 富士自動車",
+   "town": "4721400",
+   "address_ja": "〒906-0012 沖縄県宮古島市平良西里912-1",
+   "phone": "0980-72-3632",
+   "phone_source_url": "https://www.fuji-jidosya.net/company.html",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-12",
+   "category": "car",
+   "name_ja": "ガレージカズ",
+   "town": "4720700",
+   "address_ja": "〒907-0023 沖縄県石垣市石垣527-35",
+   "phone": "0980-83-9778",
+   "phone_source_url": "https://www.garage-kazu.net/company",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "car-13",
+   "category": "car",
+   "name_ja": "サザンオート",
+   "town": "4720700",
+   "address_ja": "〒907-0002 沖縄県石垣市字真栄里831-1",
+   "phone": "0980-83-5533",
+   "phone_source_url": "https://www.sazan-shaken.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "motorbike-01",
+   "category": "motorbike",
+   "name_ja": "ホンダsports池原",
+   "town": "4720100",
+   "address_ja": "〒900-0006 沖縄県那覇市おもろまち4丁目20-19",
+   "phone": "098-863-3356",
+   "phone_source_url": "https://www.sports-ikehara.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "motorbike-02",
+   "category": "motorbike",
+   "name_ja": "GRIT",
+   "town": "4720800",
+   "address_ja": "〒901-2131 沖縄県浦添市牧港1-11-18",
+   "phone": "098-874-2460",
+   "phone_source_url": "https://www.grit-moto.com/access/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "motorbike-03",
+   "category": "motorbike",
+   "name_ja": "MOTOR'S SHOP トラスト",
+   "town": "4720800",
+   "address_ja": "〒901-2113 沖縄県浦添市大平1-6-5",
+   "phone": "098-969-8013",
+   "phone_source_url": "https://www.motors-shop-trust.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "motorbike-04",
+   "category": "motorbike",
+   "name_ja": "バイクショップクラフト",
+   "town": "4720500",
+   "address_ja": "〒901-2206 沖縄県宜野湾市愛知3-6-23",
+   "phone": "098-963-7566",
+   "phone_source_url": "https://www.bikeshop-craft.com/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "motorbike-05",
+   "category": "motorbike",
+   "name_ja": "名護ホンダ",
+   "town": "4720900",
+   "address_ja": "沖縄県名護市大東3-22-29",
+   "phone": "0980-52-3370",
+   "phone_source_url": "https://nagobike-honda.wixsite.com/nagohondatop",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "motorbike-06",
+   "category": "motorbike",
+   "name_ja": "MotoShop丸玉",
+   "town": "4721400",
+   "address_ja": "沖縄県宮古島市平良字下里751-1",
+   "phone": "0980-72-3393",
+   "phone_source_url": "https://marutama.crayonsite.net/",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bicycle-01",
+   "category": "bicycle",
+   "name_ja": "BICYCLE KIDS",
+   "town": "4720100",
+   "address_ja": "〒900-0026 沖縄県那覇市奥武山町26-24 奥武山マンションビル1階",
+   "phone": "098-891-8220",
+   "phone_source_url": "https://kids1.ti-da.net/contact",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bicycle-02",
+   "category": "bicycle",
+   "name_ja": "沖縄輪業 南風原店",
+   "town": "4735000",
+   "address_ja": "〒901-1111 沖縄県南風原町兼城517-3",
+   "phone": "098-888-0064",
+   "phone_source_url": "https://okirin.ti-da.net/e1101670.html",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bicycle-03",
+   "category": "bicycle",
+   "name_ja": "バイシクルショップ マイヨ",
+   "name_en": "Bicycle Shop MAIYO",
+   "name_en_source": "https://www.maiyo.org/",
+   "town": "4720500",
+   "address_ja": "〒901-2221 沖縄県宜野湾市伊佐2-4-19",
+   "phone": "098-927-6999",
+   "phone_source_url": "https://www.maiyo.org/access",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bicycle-04",
+   "category": "bicycle",
+   "name_ja": "ハブサイクル沖縄",
+   "name_en": "HUBCYCLE OKINAWA",
+   "name_en_source": "https://www.hubcycleokinawa.com/",
+   "town": "4720900",
+   "address_ja": "〒905-0014 沖縄県名護市港1丁目15-14-1",
+   "phone": "0980-59-7356",
+   "phone_source_url": "https://www.hubcycleokinawa.com/",
+   "checked": "2026-12-06"
+  }
+ ],
+ "count": 62
+}

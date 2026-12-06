@@ -10,12 +10,13 @@
   shelters_rain.json  GSI/Okinawa Pref rain & flood shelters (website Safety page), checked + copied
   shelters_stay.json  GSI designated indoor shelters / 指定避難所 (website Safety page), checked + copied
   garbage.json        official municipal garbage collection days (website /garbage), merged from garbage/
+  repair.json         hand-checked repair and renovation shops (website /repairs), checked + copied
 
 Usage: python3 scripts/build_derived.py OUT_DIR
 Never edit the generated files; edit content.json / traffic.json and push.
 """
 from __future__ import annotations
-import json, shutil, sys
+import json, re, shutil, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -118,6 +119,75 @@ def check_garbage_file(name: str, rec) -> None:
         raise SystemExit(f"{name}: areas[{i}] {cid} sched must be a non-empty list")
 
 
+REPAIR_CATS = ("plumber", "electrician", "painter", "concrete", "carpentry", "car", "motorbike", "bicycle")
+REPAIR_HOUSE = {"plumber", "electrician", "painter", "concrete", "carpentry"}
+REPAIR_KEYS = {"id", "category", "group", "name_ja", "name_en", "name_en_source", "town", "address_ja",
+               "phone", "mobile", "phone_source_url", "checked", "english_spoken", "english_source",
+               "lat", "lng"}
+PHONE_RE = re.compile(r"^0\d{1,4}-\d{1,4}-\d{4}$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def check_repair(rec) -> None:
+  """repair.json: every shop needs a phone read on the shop's own site (or a permitted
+  official source), with the URL and the date it was checked. English only when confirmed."""
+  name = "repair.json"
+  if not isinstance(rec, dict) or rec.get("schema") != "churabell-repair-v1":
+    raise SystemExit(f"{name}: needs schema churabell-repair-v1")
+  shops = rec.get("shops")
+  if not isinstance(shops, list) or not shops:
+    raise SystemExit(f"{name}: needs a non-empty \"shops\" list")
+  if rec.get("count") != len(shops):
+    raise SystemExit(f"{name}: count {rec.get('count')} does not match {len(shops)} shops")
+  for i, o in enumerate(rec.get("official_lists") or []):
+    if not isinstance(o, dict) or o.get("town") not in OKINAWA_CODES or not str(o.get("url", "")).startswith("https://"):
+      raise SystemExit(f"{name}: official_lists[{i}] needs a town code and an https url")
+  ids, phones = set(), set()
+  for i, s in enumerate(shops):
+    w = f"{name}: shops[{i}]"
+    if not isinstance(s, dict):
+      raise SystemExit(f"{w} needs to be an object")
+    extra = set(s) - REPAIR_KEYS
+    if extra:
+      raise SystemExit(f"{w} unknown field(s): {', '.join(sorted(extra))}")
+    for k in ("id", "category", "name_ja", "town", "address_ja", "phone", "phone_source_url", "checked"):
+      if s.get(k) in (None, ""):
+        raise SystemExit(f"{w} missing {k}")
+    if not re.fullmatch(r"[a-z0-9][a-z0-9\-]*", s["id"]) or s["id"] in ids:
+      raise SystemExit(f"{w} id must be unique lowercase letters, digits and dashes")
+    ids.add(s["id"])
+    if s["category"] not in REPAIR_CATS:
+      raise SystemExit(f"{w} category must be one of {', '.join(REPAIR_CATS)}")
+    want_group = "house" if s["category"] in REPAIR_HOUSE else None
+    if s.get("group") != want_group:
+      raise SystemExit(f"{w} group must be {want_group!r} for {s['category']}")
+    if s["town"] not in OKINAWA_CODES:
+      raise SystemExit(f"{w} town must be an Okinawa municipality code")
+    if not PHONE_RE.match(s["phone"]):
+      raise SystemExit(f"{w} phone must look like 098-123-4567")
+    if s["phone"] in phones:
+      raise SystemExit(f"{w} duplicate phone {s['phone']}")
+    phones.add(s["phone"])
+    is_mobile = s["phone"].startswith(("090-", "080-", "070-"))
+    if bool(s.get("mobile")) != is_mobile:
+      raise SystemExit(f"{w} mobile must be true exactly when the phone is a 090/080/070 number")
+    if not str(s["phone_source_url"]).startswith(("https://", "http://")):
+      raise SystemExit(f"{w} phone_source_url must be the shop's own page")
+    if not DATE_RE.match(str(s["checked"])):
+      raise SystemExit(f"{w} checked must be YYYY-MM-DD")
+    if s.get("name_en") and not s.get("name_en_source"):
+      raise SystemExit(f"{w} name_en needs name_en_source")
+    if "english_spoken" in s:
+      if s["english_spoken"] is not True or not str(s.get("english_source", "")).startswith("http"):
+        raise SystemExit(f"{w} english_spoken is only set as true, with an english_source URL")
+    elif s.get("english_source"):
+      raise SystemExit(f"{w} english_source without english_spoken")
+    if ("lat" in s) != ("lng" in s):
+      raise SystemExit(f"{w} needs both lat and lng, or neither")
+    if "lat" in s and not (24.0 <= float(s["lat"]) <= 28.0 and 122.0 <= float(s["lng"]) <= 132.0):
+      raise SystemExit(f"{w} coordinates outside Okinawa range")
+
+
 def build_garbage() -> dict:
   folder = ROOT / "garbage"
   if not folder.is_dir():
@@ -166,9 +236,12 @@ def main() -> int:
     shutil.copyfile(ROOT / name, out / name)
   g = build_garbage()
   dump(out / "garbage.json", g)
+  rp = json.loads((ROOT / "repair.json").read_text())
+  check_repair(rp)
+  dump(out / "repair.json", rp)
   print(f"built {out}: places={len(idx['places'])} restaurants={len(idx['restaurants'])} "
         f"medical={len(safety.get('medical') or [])} traffic_items={len(t['items'])} "
-        f"garbage={g['count']}")
+        f"garbage={g['count']} repair={rp['count']}")
   return 0
 
 
