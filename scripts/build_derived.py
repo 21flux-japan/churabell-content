@@ -123,9 +123,30 @@ REPAIR_CATS = ("plumber", "electrician", "painter", "concrete", "carpentry", "ca
 REPAIR_HOUSE = {"plumber", "electrician", "painter", "concrete", "carpentry"}
 REPAIR_KEYS = {"id", "category", "group", "name_ja", "name_en", "name_en_source", "town", "address_ja",
                "phone", "mobile", "phone_source_url", "checked", "english_spoken", "english_source",
-               "lat", "lng"}
+               "lat", "lng", "brands_only", "brands_source_url", "dealer_of", "dealer_source_url"}
+REPAIR_BRANDS = (
+    "Toyota", "Honda", "Nissan", "Mazda", "Subaru", "Suzuki", "Daihatsu", "Mitsubishi",
+    "Yamaha", "Kawasaki", "Triumph",
+)
 PHONE_RE = re.compile(r"^0\d{1,4}-\d{1,4}-\d{4}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def check_repair_brands(s, w, key, src_key) -> None:
+  """brands_only / dealer_of: only when the shop's own site says so, with a source URL."""
+  if key not in s and src_key not in s:
+    return
+  val, src = s.get(key), s.get(src_key)
+  if not isinstance(val, list) or not val or any(not isinstance(b, str) for b in val):
+    raise SystemExit(f"{w} {key} must be a non-empty list of brand names")
+  if len(set(val)) != len(val):
+    raise SystemExit(f"{w} {key} has a repeated brand")
+  for b in val:
+    if b not in REPAIR_BRANDS:
+      raise SystemExit(f"{w} {key} unknown brand {b!r}")
+  if not str(src or "").startswith(("https://", "http://")):
+    raise SystemExit(f"{w} {key} needs {src_key} on the shop's own site")
+
 
 
 def check_repair(rec) -> None:
@@ -186,6 +207,8 @@ def check_repair(rec) -> None:
       raise SystemExit(f"{w} needs both lat and lng, or neither")
     if "lat" in s and not (24.0 <= float(s["lat"]) <= 28.0 and 122.0 <= float(s["lng"]) <= 132.0):
       raise SystemExit(f"{w} coordinates outside Okinawa range")
+    check_repair_brands(s, w, "brands_only", "brands_source_url")
+    check_repair_brands(s, w, "dealer_of", "dealer_source_url")
 
 
 def build_garbage() -> dict:

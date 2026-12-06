@@ -18,7 +18,7 @@ Edit (and push to `main`):
   concrete, carpentry, car, motorbike, bicycle). Every phone number is read on the shop's
   own website (or a permitted official source), stored with `phone_source_url` and the
   `checked` date. Nothing is copied from Google Maps or other directories. `name_en` only
-  when confirmed (with `name_en_source`); `english_spoken` only as `true` with `english_source`.
+  when confirmed (with `name_en_source`); `english_spoken` only as `true` with `english_source`. `dealer_of` and `brands_only` (with a source URL) only when the shop's own site says it is an authorised dealer or repairs only those makes.
 
 Published at https://21flux-japan.github.io/churabell-content/ :
 - `content.json` - as is (app + website)

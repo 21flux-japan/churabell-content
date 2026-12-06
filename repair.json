@@ -1,7 +1,7 @@
 {
  "schema": "churabell-repair-v1",
  "updated": "2026-12-06",
- "about": "Repair and renovation shops. Every phone number was read on the shop's own website (phone_source_url) on the checked date. Nothing is copied from Google or other directories. english_spoken is only set (true, with english_source) when a source confirms it.",
+ "about": "Repair and renovation shops. Every phone number was read on the shop's own website (phone_source_url) on the checked date. Nothing is copied from Google or other directories. english_spoken is only set (true, with english_source) when a source confirms it. brands_only and dealer_of are set only when the shop's own website says so, with a source URL.",
  "official_lists": [
   {
    "town": "4720100",
@@ -525,7 +525,11 @@
    "address_ja": "〒905-0006 沖縄県名護市字宇茂佐1607番地",
    "phone": "0980-52-0393",
    "phone_source_url": "https://hokubujikou.co.jp/company",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "dealer_of": [
+    "Mazda"
+   ],
+   "dealer_source_url": "https://hokubujikou.co.jp/company"
   },
   {
    "id": "car-07",
@@ -605,7 +609,11 @@
    "address_ja": "〒900-0006 沖縄県那覇市おもろまち4丁目20-19",
    "phone": "098-863-3356",
    "phone_source_url": "https://www.sports-ikehara.com/",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "dealer_of": [
+    "Honda"
+   ],
+   "dealer_source_url": "https://www.sports-ikehara.com/company.php"
   },
   {
    "id": "motorbike-02",
@@ -615,7 +623,13 @@
    "address_ja": "〒901-2131 沖縄県浦添市牧港1-11-18",
    "phone": "098-874-2460",
    "phone_source_url": "https://www.grit-moto.com/access/",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "dealer_of": [
+    "Honda",
+    "Yamaha",
+    "Triumph"
+   ],
+   "dealer_source_url": "https://www.grit-moto.com/"
   },
   {
    "id": "motorbike-03",
@@ -635,7 +649,11 @@
    "address_ja": "〒901-2206 沖縄県宜野湾市愛知3-6-23",
    "phone": "098-963-7566",
    "phone_source_url": "https://www.bikeshop-craft.com/",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "dealer_of": [
+    "Honda"
+   ],
+   "dealer_source_url": "https://www.bikeshop-craft.com/service.php"
   },
   {
    "id": "motorbike-05",
@@ -645,7 +663,15 @@
    "address_ja": "沖縄県名護市大東3-22-29",
    "phone": "0980-52-3370",
    "phone_source_url": "https://nagobike-honda.wixsite.com/nagohondatop",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "dealer_of": [
+    "Honda"
+   ],
+   "dealer_source_url": "https://nagobike-honda.wixsite.com/nagohondatop",
+   "brands_only": [
+    "Honda"
+   ],
+   "brands_source_url": "https://nagobike-honda.wixsite.com/nagohondatop/nagohonda-service"
   },
   {
    "id": "motorbike-06",
