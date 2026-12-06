@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Build transit.json (bus, monorail, ferry timetables) from OTTOP GTFS-JP feeds.
+"""Build monorail.json (Yui Rail timetable and fares) from the OTTOP GTFS-JP feed.
 
 Source: OTTOP (Okinawa Transportation Open Data), https://www.ottop.org/gtfs-opendata
-Licence: CC BY 4.0 for every feed (checked per agency from the OTTOP agency list).
-Only OTTOP data is used. Naha Bus and Ryukyu Bus are not published as open data.
+Licence: CC BY 4.0 (checked from the OTTOP agency list).
+Only the Yui Rail feed (沖縄都市モノレール, agency 4360001000447) is used. Bus times are
+not shown on the site; the page links to each bus company's own site instead.
 
-  python3 scripts/build_transit.py OUT_DIR [--raw DIR] [--prev URL_BASE]
+  python3 scripts/build_monorail.py OUT_DIR [--raw DIR] [--prev URL_BASE]
 
-Writes OUT_DIR/transit.json (timetables for the website /bus page) and
-OUT_DIR/transit-meta.json (per-feed content hashes, dates, attribution).
+Writes OUT_DIR/monorail.json (timetables for the website /monorail page) and
+OUT_DIR/monorail-meta.json (feed content hash, dates, attribution).
 
 Download key: env OTTOP_GTFS_KEY (GitHub secret, the key OTTOP publishes on its
 own page). Without it the download links are read from the OTTOP page.
 The key is never printed. --raw DIR reads DIR/<agency>.zip instead (local test).
-If downloads fail, the last published transit files are reused (--prev).
+If downloads fail, the last published monorail files are reused (--prev).
 
 What is kept: stops (Japanese name, official kana and English from the feed's
 translations only, never machine translated), routes, trips folded into stop
@@ -21,7 +22,7 @@ patterns, service calendars (calendar + calendar_dates, so holidays and special
 days follow the operator), fares from fare_rules. Shapes are dropped.
 
 Also writes "changed=true|false" to $GITHUB_OUTPUT when set, comparing the
-feed content hashes with the published transit-meta.json.
+feed content hashes with the published monorail-meta.json.
 """
 from __future__ import annotations
 
@@ -43,7 +44,8 @@ AGENCIES_URL = "https://api3.ottop.org/agencies"
 OTTOP_PAGE = "https://www.ottop.org/gtfs-opendata"
 DL_RE = re.compile(r"https://api3\.ottop\.org/download/gtfs/([A-Za-z0-9_\-]+)/([0-9_]+)")
 PAGES_BASE = "https://21flux-japan.github.io/churabell-content/"
-UA = "ChuraBell-transit-build/1.0 (+https://churabell.com/about)"
+ONLY = ("4360001000447",)  # Yui Rail
+UA = "ChuraBell-monorail-build/1.0 (+https://churabell.com/about)"
 JST = dt.timezone(dt.timedelta(hours=9))
 FORMAT = 1
 
@@ -87,7 +89,7 @@ def download_urls(codes: list[str]) -> dict[str, str]:
     found[m.group(2)] = m.group(0)
   if not found:
     raise RuntimeError("no download links on the OTTOP page")
-  # Same key for every agency (also those not linked on the page).
+  # Same key for every agency.
   some_key = DL_RE.match(next(iter(found.values()))).group(1)
   return {c: found.get(c) or f"https://api3.ottop.org/download/gtfs/{some_key}/{c}" for c in codes}
 
@@ -96,13 +98,14 @@ def fetch_feeds(raw_dir: Path | None) -> tuple[list[dict], dict[str, bytes]]:
   if raw_dir:
     agencies = json.loads((raw_dir.parent / "agencies.json").read_text())["agencies"] \
       if (raw_dir.parent / "agencies.json").is_file() else json.loads(http_get(AGENCIES_URL))["agencies"]
+    agencies = [a for a in agencies if a["code"] in ONLY]
     zips = {}
     for a in agencies:
       p = raw_dir / f"{a['code']}.zip"
       if p.is_file():
         zips[a["code"]] = p.read_bytes()
     return agencies, zips
-  agencies = json.loads(http_get(AGENCIES_URL))["agencies"]
+  agencies = [a for a in json.loads(http_get(AGENCIES_URL))["agencies"] if a["code"] in ONLY]
   urls = download_urls([a["code"] for a in agencies])
   zips = {}
   for a in agencies:
@@ -407,8 +410,8 @@ def build(agencies: list[dict], zips: dict[str, bytes], today: dt.date) -> tuple
     r.pop()  # route_id
   built = dt.datetime.now(JST).replace(microsecond=0).isoformat()
   attribution = {
-    "ja": "このサイトは以下の著作物を改変して利用しています。沖縄県内の公共交通機関の標準的なバス情報フォーマット（GTFS-JP）データ、OTTOP・各交通事業者、クリエイティブ・コモンズ・ライセンス表示4.0国際 (https://creativecommons.org/licenses/by/4.0/deed.ja)",
-    "en": "This site uses the following works in modified form: GTFS-JP timetable data for public transport in Okinawa, OTTOP and each operator, Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/)",
+    "ja": "このサイトは以下の著作物を改変して利用しています。沖縄都市モノレール（ゆいレール）GTFS-JPデータ、OTTOP・沖縄都市モノレール株式会社、クリエイティブ・コモンズ・ライセンス表示4.0国際 (https://creativecommons.org/licenses/by/4.0/deed.ja)",
+    "en": "This site uses the following works in modified form: Okinawa Urban Monorail (Yui Rail) GTFS-JP data, OTTOP and Okinawa Urban Monorail, Inc., Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/)",
     "source": OTTOP_PAGE,
   }
   data = {"v": FORMAT, "built": built, "attr": attribution, "ag": A, "st": stops_out, "rt": RT,
@@ -421,32 +424,55 @@ def build(agencies: list[dict], zips: dict[str, bytes], today: dt.date) -> tuple
 
 # ---------------------------------------------------------------- checks
 
+def add_line(data: dict) -> None:
+  """Station order along the line and a full station-to-station fare matrix (yen)."""
+  pt, st = data["pt"], data["st"]
+  longest = max(pt, key=lambda p: len(p["s"]))
+  line = list(longest["s"])
+  if st[line[0]][0] != "那覇空港駅":
+    line.reverse()
+  ag = data["ag"][0]
+  B = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_"
+  n = len(line)
+  fm = [[0] * n for _ in range(n)]
+  for p in pt:
+    if "f" not in p:
+      continue
+    s_, m = p["s"], len(p["s"])
+    for i in range(m - 1):
+      for j in range(i + 1, m):
+        c = p["f"][(i * (2 * m - i - 1)) // 2 + (j - i - 1)]
+        if c == ".":
+          continue
+        a, b = line.index(s_[i]), line.index(s_[j])
+        fm[a][b] = fm[a][b] or ag["fares"][B.index(c)]
+  for a in range(n):
+    for b in range(n):
+      if a != b and not fm[a][b] and fm[b][a]:
+        fm[a][b] = fm[b][a]
+  data["line"] = line
+  data["fm"] = fm
+
+
 def check(data: dict, meta: dict) -> None:
   def fail(msg):
-    raise SystemExit("transit.json: " + msg)
+    raise SystemExit("monorail.json: " + msg)
   ag, st, rt, sv, hs, pt = (data[k] for k in ("ag", "st", "rt", "sv", "hs", "pt"))
-  live = [a for a in ag if not a.get("expired")]
-  if len(live) < 25:
-    fail(f"only {len(live)} current operators (expected 25+)")
-  if len(st) < 1500 or len(pt) < 300:
-    fail(f"too small: {len(st)} stops, {len(pt)} patterns")
-  ids = {a["id"] for a in live}
-  for must in ("4360001000447", "2360001000457"):  # Yui Rail, Okinawa Bus
-    if must not in ids:
-      fail(f"missing operator {must}")
+  if len(ag) != 1 or ag[0]["id"] != ONLY[0] or ag[0].get("expired"):
+    fail("Yui Rail feed missing or ended")
+  if len(st) != 19 or sum(1 for s in st if s[2]) != 19:
+    fail(f"expected 19 stations with official English names, got {len(st)}")
   for i, s in enumerate(st):
-    if not (2_400_000 <= s[3] <= 3_200_000 and 12_200_000 <= s[4] <= 13_200_000):
-      fail(f"stop {i} {s[0]} outside the expected range")
-    if not s[0]:
-      fail(f"stop {i} has no name")
-    if s[2] and re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", s[2]):
-      fail(f"stop {i} English name has Japanese text")
+    if not (2_610_000 <= s[3] <= 2_630_000 and 12_760_000 <= s[4] <= 12_780_000):
+      fail(f"station {i} {s[0]} outside Naha / Urasoe")
+    if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", s[2]):
+      fail(f"station {i} English name has Japanese text")
+  if not pt or sum(len(p["t"]) // 3 for p in pt) < 500:
+    fail("too few trains")
   for i, p in enumerate(pt):
     n = len(p["s"])
-    if not (0 <= p["r"] < len(rt)) or not (0 <= p["h"] < len(hs)):
-      fail(f"pattern {i} bad route or headsign")
     if any(not (0 <= s < len(st)) for s in p["s"]):
-      fail(f"pattern {i} bad stop index")
+      fail(f"pattern {i} bad station index")
     for prof in p["p"]:
       if len(prof) not in (n, 2 * n):
         fail(f"pattern {i} profile length")
@@ -454,22 +480,16 @@ def check(data: dict, meta: dict) -> None:
       if deps[0] != 0 or any(b < a for a, b in zip(deps, deps[1:])):
         fail(f"pattern {i} times go backwards")
     t = p["t"]
-    if len(t) % 3:
-      fail(f"pattern {i} trip list")
     for k in range(0, len(t), 3):
       if not (0 <= t[k] < 48 * 60) or not (0 <= t[k + 1] < len(sv)) or not (0 <= t[k + 2] < len(p["p"])):
         fail(f"pattern {i} trip {k // 3}")
-    if "f" in p:
-      w = ag[rt[p["r"]][0]]["fw"]
-      if len(p["f"]) != n * (n - 1) // 2 * w:
-        fail(f"pattern {i} fare string length")
-  # Yui Rail sanity: 19 stations with official English names and fares.
-  yi = next(i for i, a in enumerate(ag) if a["id"] == "4360001000447")
-  ys = [s for s in st if s[5] == yi]
-  if len(ys) < 19 or sum(1 for s in ys if s[2]) < 19:
-    fail("Yui Rail stations or English names missing")
-  if not ag[yi]["fares"] or min(ag[yi]["fares"]) < 100:
-    fail("Yui Rail fares missing")
+  line, fm = data.get("line"), data.get("fm")
+  if not line or len(line) != 19 or sorted(line) != list(range(19)):
+    fail("station order")
+  for a in range(19):
+    for b in range(19):
+      if a != b and not (150 <= fm[a][b] <= 600):
+        fail(f"fare {st[line[a]][0]} to {st[line[b]][0]} missing or odd: {fm[a][b]}")
 
 
 def main() -> int:
@@ -484,35 +504,36 @@ def main() -> int:
   today = dt.datetime.now(JST).date()
   prev_meta = None
   try:
-    prev_meta = json.loads(http_get(prev + "transit-meta.json", 30))
+    prev_meta = json.loads(http_get(prev + "monorail-meta.json", 30))
   except Exception:  # noqa: BLE001
-    log("no published transit-meta.json yet")
+    log("no published monorail-meta.json yet")
   try:
     agencies, zips = fetch_feeds(raw)
-    if len(zips) < 0.8 * len(agencies):
-      raise RuntimeError(f"only {len(zips)} of {len(agencies)} feeds")
+    if ONLY[0] not in zips:
+      raise RuntimeError("Yui Rail feed not downloaded")
     data, meta = build(agencies, zips, today)
+    add_line(data)
     check(data, meta)
   except Exception as e:  # noqa: BLE001
-    log(f"transit build failed ({type(e).__name__}: {str(e)[:200]}); reusing the published files")
+    log(f"monorail build failed ({type(e).__name__}: {str(e)[:200]}); reusing the published files")
     try:
-      body = http_get(prev + "transit.json", 60)
-      mbody = http_get(prev + "transit-meta.json", 30)
+      body = http_get(prev + "monorail.json", 60)
+      mbody = http_get(prev + "monorail-meta.json", 30)
       check(json.loads(body), json.loads(mbody))
     except SystemExit:
       raise
     except Exception:
-      raise SystemExit("transit: build failed and no published copy to fall back to")
-    (out / "transit.json").write_bytes(body)
-    (out / "transit-meta.json").write_bytes(mbody)
+      raise SystemExit("monorail: build failed and no published copy to fall back to")
+    (out / "monorail.json").write_bytes(body)
+    (out / "monorail-meta.json").write_bytes(mbody)
     _output("changed", "false")
     return 0
-  (out / "transit.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
-  (out / "transit-meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":"), indent=None))
+  (out / "monorail.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+  (out / "monorail-meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":"), indent=None))
   changed = not prev_meta or prev_meta.get("hash") != meta["hash"] or prev_meta.get("v") != meta["v"]
   _output("changed", "true" if changed else "false")
-  size = (out / "transit.json").stat().st_size
-  log(f"transit.json: {size:,} bytes, {len(data['st'])} stops, {len(data['pt'])} patterns, "
+  size = (out / "monorail.json").stat().st_size
+  log(f"monorail.json: {size:,} bytes, {len(data['st'])} stops, {len(data['pt'])} patterns, "
       f"{sum(len(p['t']) // 3 for p in data['pt'])} trips, {sum(1 for a in data['ag'] if not a.get('expired'))} operators; changed={changed}")
   return 0
 
