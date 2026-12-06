@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Weekly bus and monorail refresh (Sunday 03:17 JST): rebuilds transit.json from the OTTOP
+  # feeds and republishes only when a feed's content hash changed.
+  schedule:
+    - cron: "17 18 * * 6"
 permissions:
   contents: read
   pages: write
@@ -24,9 +28,17 @@ jobs:
       - run: python3 validate.py content.json
       # content.json + derived files (places-index.json, safety.json) + traffic.json
       - run: python3 scripts/build_derived.py site
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # Bus, monorail and ferry timetables from OTTOP GTFS-JP (CC BY 4.0). Key never printed.
+      - id: transit
+        run: python3 scripts/build_transit.py site
+        env:
+          OTTOP_GTFS_KEY: ${{ secrets.OTTOP_GTFS_KEY }}
+      - if: github.event_name != 'schedule' || steps.transit.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+      - if: github.event_name != 'schedule' || steps.transit.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deploy
+        if: github.event_name != 'schedule' || steps.transit.outputs.changed == 'true'
         uses: actions/deploy-pages@v4

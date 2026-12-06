@@ -11,6 +11,7 @@
   shelters_stay.json  GSI designated indoor shelters / 指定避難所 (website Safety page), checked + copied
   garbage.json        official municipal garbage collection days (website /garbage), merged from garbage/
   repair.json         hand-checked repair and renovation shops (website /repairs), checked + copied
+  (transit.json and transit-meta.json are built by scripts/build_transit.py, a separate step)
 
 Usage: python3 scripts/build_derived.py OUT_DIR
 Never edit the generated files; edit content.json / traffic.json and push.
